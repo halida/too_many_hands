@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "title": "太多手了",
+    "genre": "都市异能+悬疑灵异+诡异复苏+规则怪谈",
+    "created_at": "2026-06-02",
+    "target_words": 100000,
+    "target_chapters": 50,
+    "golden_finger_name": "拾手",
+    "golden_finger_type": "诡异污染回收型异能",
+    "golden_finger_style": "黑色幽默、怪诞、克制",
+    "core_selling_points": "雾港市开始实行夜间垃圾分类：可回收、不可回收、曾经是人；主角靠拾手分类、封存、转运诡异垃圾，错误处理的东西会进入失物招领处",
+    "protagonist_structure": "单主角",
+    "heroine_config": "无女主",
+    "heroine_names": "",
+    "heroine_role": "",
+    "co_protagonists": "",
+    "co_protagonist_roles": "",
+    "antagonist_tiers": "前期：利用诡异残留牟利的黑袋商人；中期：把诡异灾难合法垃圾化的夜间环卫处上层；后期：逃跑的手组成的失物招领处",
+    "world_scale": "单城：雾港市",
+    "factions": "夜间环卫处；市政异常管理局；黑袋商人；失物招领处；普通市民",
+    "power_system_type": "异常污染/遗留物/清洁规则/诡异等级",
+    "social_class": "普通人被保护也被欺瞒；官方掌握封锁权；夜间环卫工处在底层且最接近真相；黑市掌握异常残留物流通",
+    "resource_distribution": "诡异残留物既是污染也是资源；官方优先掌握高危污染物；底层清洁工承担最高风险",
+    "gf_visibility": "普通人看不见；异能者、诡异、污染物能感知",
+    "gf_irreversible_cost": "每只手都绑定一件遗留物或遗愿；若只使用能力不处理遗留物，手会产生意识并逃跑，进入失物招领处",
+    "target_reader": "番茄脑洞读者：喜欢快节奏强钩子、黑色幽默、单元诡异案件、规则破解爽点",
+    "platform": "番茄脑洞",
+    "currency_system": "现实货币+污点券",
+    "currency_exchange": "异常圈内部以可回收污染物评级兑换污点券",
+    "sect_hierarchy": "无宗门；市政异常管理局高层-夜间环卫处-外包清洁工-黑市回收商",
+    "cultivation_chain": "污染等级：灰尘级-污渍级-垃圾级-堆填级-城市级",
+    "cultivation_subtiers": "每级按污染扩散范围、规则强度、可回收性划分低/中/高危"
+  },
+  "progress": {
+    "current_chapter": 0,
+    "total_words": 0,
+    "last_updated": "2026-06-02 23:21:19",
+    "volumes_completed": [],
+    "current_volume": 1,
+    "volumes_planned": []
+  },
+  "protagonist_state": {
+    "name": "周拣",
+    "power": {
+      "realm": "",
+      "layer": 1,
+      "bottleneck": ""
+    },
+    "location": {
+      "current": "",
+      "last_chapter": 0
+    },
+    "golden_finger": {
+      "name": "拾手",
+      "level": 1,
+      "cooldown": 0,
+      "skills": []
+    },
+    "attributes": {}
+  },
+  "relationships": {},
+  "disambiguation_warnings": [],
+  "disambiguation_pending": [],
+  "world_settings": {
+    "power_system": [],
+    "factions": [],
+    "locations": []
+  },
+  "plot_threads": {
+    "active_threads": [],
+    "foreshadowing": []
+  },
+  "review_checkpoints": [],
+  "chapter_meta": {},
+  "strand_tracker": {
+    "last_quest_chapter": 0,
+    "last_fire_chapter": 0,
+    "last_constellation_chapter": 0,
+    "current_dominant": "quest",
+    "chapters_since_switch": 0,
+    "history": []
+  }
+}
