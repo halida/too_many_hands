@@ -1,0 +1,102 @@
+[
+  {
+    "event_id": "evt-ch001-001",
+    "chapter": 1,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "occupation",
+      "old": null,
+      "new": "雾港市夜间环卫异常处置人员；所属夜间环卫服务外包三队",
+      "evidence": "周拣接收雾港市夜间环境异常处置平台工单，驾驶夜间环卫服务外包三队转运车前往处置。"
+    }
+  },
+  {
+    "event_id": "evt-ch001-002",
+    "chapter": 1,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "identity.work_id",
+      "old": null,
+      "new": "YH-0713",
+      "evidence": "油墨从第一袋标签下被拾荒手取出，排列成YH-0713；许灯确认该工号通常对应周拣。"
+    }
+  },
+  {
+    "event_id": "evt-ch001-003",
+    "chapter": 1,
+    "event_type": "world_rule_revealed",
+    "subject": "wugang_night_env_platform",
+    "payload": {
+      "rule_content": "袋内发声不得回应；袋体规律起伏不视为活体，不启动救援流程；未完成分类前不得称呼处置对象为人、尸体、伤员等身份词；听见本人姓名时确认录音权限关闭并继续封存。",
+      "rule_category": "异常垃圾处置守则",
+      "scope": "雾港市夜间环境异常处置平台派发的现场处置任务"
+    }
+  },
+  {
+    "event_id": "evt-ch001-004",
+    "chapter": 1,
+    "event_type": "world_rule_revealed",
+    "subject": "shihuangshou",
+    "payload": {
+      "rule_content": "拾荒手可复核被遮蔽或伪装的标签信息，但低阶使用存在额度限制，超额使用需由周拣自行承担代价。",
+      "rule_category": "异常能力/工具代价",
+      "scope": "周拣使用拾荒手执行现场复核时"
+    }
+  },
+  {
+    "event_id": "evt-ch001-005",
+    "chapter": 1,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "ability_usage.low_tier_quota",
+      "old": "今日已预支一次低阶使用额度",
+      "new": "再次申请拾荒手复核，代价由自己承担/记账",
+      "evidence": "许灯提醒周拣今天已经预支一次低阶使用额度，再用代价自己担；周拣回答先记账。"
+    }
+  },
+  {
+    "event_id": "evt-ch001-006",
+    "chapter": 1,
+    "event_type": "open_loop_created",
+    "subject": "breathing_garbage_bags_ch001",
+    "payload": {
+      "content": "三只异常垃圾袋被工单标记为其他垃圾与低危封存，但第一袋标签底下隐藏着工单未记录的“待复核”。",
+      "loop_type": "任务异常",
+      "unanswered_question": "是谁或什么篡改了现场标签与工单信息，三袋垃圾真实分类是什么？",
+      "urgency": 75,
+      "planted_chapter": 1,
+      "expected_payoff": "后续复核三袋真实来源与分类。"
+    }
+  },
+  {
+    "event_id": "evt-ch001-007",
+    "chapter": 1,
+    "event_type": "open_loop_created",
+    "subject": "zhoujian",
+    "payload": {
+      "content": "第一袋标签下被拾荒手掏出的油墨组成周拣胸牌工号YH-0713，且油墨无法擦掉并开始发热。",
+      "loop_type": "身份异常",
+      "unanswered_question": "YH-0713为何藏在垃圾标签下，周拣的工号与这起异常是否被绑定或替换？",
+      "urgency": 90,
+      "planted_chapter": 1,
+      "expected_payoff": "许灯查询工号与周拣真实身份/工牌来源。"
+    }
+  },
+  {
+    "event_id": "evt-ch001-008",
+    "chapter": 1,
+    "event_type": "open_loop_created",
+    "subject": "breathing_garbage_bags_ch001",
+    "payload": {
+      "content": "第三袋垃圾发出与工单App相同的提示音，复述周拣十几分钟前的玩笑，并用周拣自己的声音叫出“周拣”。",
+      "loop_type": "危机钩/模仿污染",
+      "unanswered_question": "第三袋如何记录并复刻周拣的声音，它叫出名字后会触发什么后果？",
+      "urgency": 100,
+      "planted_chapter": 1,
+      "loop_deadline": "下一章应立即处理现场风险。"
+    }
+  }
+]

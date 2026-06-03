@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "REVIEW_CONTRACT",
+    "generator_version": "phase2",
+    "source_trace": []
+  },
+  "must_check": [],
+  "blocking_rules": [],
+  "genre_specific_risks": [
+    "规则动物园"
+  ],
+  "anti_patterns": [
+    "谜底提前透光",
+    "规则写得像背景板",
+    "处罚没有代价",
+    "双方来回指责却没有证据推进，最后突然靠作者宣布真相。",
+    "理性等于没脑子不会做人",
+    "关键证据摆面前还强拗",
+    "最后突然情绪化到像换人",
+    "答案没有前文依据",
+    "推理过程只靠主角解释",
+    "线索多但互不关联",
+    "线索堆很多但没有推进",
+    "每轮讨论重复旧内容",
+    "真相突然从天而降",
+    "公告过长像设定说明",
+    "宣告后无即时后果",
+    "主角和旁观者都反应过慢",
+    "主角突然神启",
+    "证据只支持答案不支持过程",
+    "没有错误分支导致推理太假",
+    "结论先行没有证据",
+    "证据只在最后空降",
+    "推理跳过关键步骤",
+    "线索不公平",
+    "侦探神启",
+    "规则没有惩罚"
+  ],
+  "system_constraints": [
+    "高压克制"
+  ],
+  "review_thresholds": {
+    "blocking_count": 0,
+    "missed_nodes": 0
+  },
+  "overrides": {
+    "locked": {},
+    "append_only": {},
+    "override_allowed": {}
+  }
+}

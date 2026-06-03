@@ -32,12 +32,21 @@
     "cultivation_subtiers": "每级按污染扩散范围、规则强度、可回收性划分低/中/高危"
   },
   "progress": {
-    "current_chapter": 0,
-    "total_words": 0,
-    "last_updated": "2026-06-02 23:21:19",
+    "current_chapter": 1,
+    "total_words": 3753,
+    "last_updated": "2026-06-03 23:46:21",
     "volumes_completed": [],
     "current_volume": 1,
-    "volumes_planned": []
+    "volumes_planned": [
+      {
+        "volume": 1,
+        "chapters_range": "1-50",
+        "planned_at": "2026-06-03"
+      }
+    ],
+    "chapter_status": {
+      "1": "chapter_committed"
+    }
   },
   "protagonist_state": {
     "name": "周拣",
@@ -47,7 +56,7 @@
       "bottleneck": ""
     },
     "location": {
-      "current": "",
+      "current": "老港区白鸥街17号后巷临时投放点",
       "last_chapter": 0
     },
     "golden_finger": {
@@ -56,7 +65,17 @@
       "cooldown": 0,
       "skills": []
     },
-    "attributes": {}
+    "attributes": {},
+    "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
+    "identity": {
+      "work_id": "YH-0713"
+    },
+    "task": {
+      "current": "工单YG-1-0203-117：处置三袋生活垃圾异常呼吸"
+    },
+    "ability_usage": {
+      "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
+    }
   },
   "relationships": {},
   "disambiguation_warnings": [],
@@ -79,5 +98,25 @@
     "current_dominant": "quest",
     "chapters_since_switch": 0,
     "history": []
+  },
+  "entity_state": {
+    "zhoujian": {
+      "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
+      "identity": {
+        "work_id": "YH-0713"
+      },
+      "location": {
+        "current": "老港区白鸥街17号后巷临时投放点"
+      },
+      "task": {
+        "current": "工单YG-1-0203-117：处置三袋生活垃圾异常呼吸"
+      },
+      "ability_usage": {
+        "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
+      }
+    },
+    "breathing_garbage_bags_ch001": {
+      "status": "现场复核发现隐藏标签：待复核；第三袋可模仿周拣声音并叫名"
+    }
   }
 }

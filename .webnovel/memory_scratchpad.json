@@ -1,0 +1,359 @@
+{
+  "character_state": [
+    {
+      "id": "mem-character_state-708aac00242040af",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "occupation",
+      "value": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:zhoujian:occupation:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-93bc1f218c7dad21",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "identity.work_id",
+      "value": "YH-0713",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:zhoujian:identity.work_id:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-c9ccd294b648dc5f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "location.current",
+      "value": "老港区白鸥街17号后巷临时投放点",
+      "payload": {
+        "old_value": "夜间环卫处后门"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:zhoujian:location.current:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-88b10ace0353cc3a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "task.current",
+      "value": "工单YG-1-0203-117：处置三袋生活垃圾异常呼吸",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:zhoujian:task.current:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-000ae188b163588c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "ability_usage.low_tier_quota",
+      "value": "再次使用拾荒手复核，代价自担/记账",
+      "payload": {
+        "old_value": "今日已预支一次低阶使用额度"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:zhoujian:ability_usage.low_tier_quota:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-3bd527423c0b182a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "breathing_garbage_bags_ch001",
+      "field": "status",
+      "value": "现场复核发现隐藏标签：待复核；第三袋可模仿周拣声音并叫名",
+      "payload": {
+        "old_value": "工单标注：其他垃圾；低危封存"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:breathing_garbage_bags_ch001:status:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-52859d5d69af3bc3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "first_seen",
+      "value": "周拣",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:zhoujian:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-e7da2779c377f445",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "first_seen",
+      "value": "许灯",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:xudeng:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-a94271d974935ccd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "baioujie_baoan",
+      "field": "first_seen",
+      "value": "白鸥街保安",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:baioujie_baoan:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-405d27bd4a4209f5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "first_seen",
+      "value": "拾荒手",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:shihuangshou:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-5d4dc11a1e4e7b01",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "wugang_night_env_platform",
+      "field": "first_seen",
+      "value": "雾港市夜间环境异常处置平台",
+      "payload": {
+        "tier": "重要",
+        "type": "组织"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:wugang_night_env_platform:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-20005f7e94463355",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "night_sanitation_outsource_team_3",
+      "field": "first_seen",
+      "value": "雾港市夜间环卫服务外包三队",
+      "payload": {
+        "tier": "次要",
+        "type": "组织"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:night_sanitation_outsource_team_3:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-503d97992502cfdd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "baiou_street_17_back_alley",
+      "field": "first_seen",
+      "value": "老港区白鸥街17号后巷临时投放点",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:baiou_street_17_back_alley:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-character_state-3a0a6e6df536fbac",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "breathing_garbage_bags_ch001",
+      "field": "first_seen",
+      "value": "三袋仍在呼吸的垃圾",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:breathing_garbage_bags_ch001:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    }
+  ],
+  "story_facts": [],
+  "world_rules": [
+    {
+      "id": "mem-world_rule-087eccd55ed116f2",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "异常垃圾处置守则",
+      "field": "world_rule_revealed",
+      "value": "袋内发声不得回应；袋体规律起伏不视为活体，不启动救援流程；未完成分类前不得称呼处置对象为人、尸体、伤员等身份词；听见本人姓名时确认录音权限关闭并继续封存。",
+      "payload": {
+        "scope": "雾港市夜间环境异常处置平台派发的现场处置任务",
+        "rule_text": "袋内发声不得回应；袋体规律起伏不视为活体，不启动救援流程；未完成分类前不得称呼处置对象为人、尸体、伤员等身份词；听见本人姓名时确认录音权限关闭并继续封存。"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:world_rule:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-world_rule-415b76be320357c9",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "异常能力/工具代价",
+      "field": "world_rule_revealed",
+      "value": "拾荒手可复核被遮蔽或伪装的标签信息，但低阶使用存在额度限制，超额使用需由周拣自行承担代价。",
+      "payload": {
+        "scope": "周拣使用拾荒手执行现场复核时",
+        "rule_text": "拾荒手可复核被遮蔽或伪装的标签信息，但低阶使用存在额度限制，超额使用需由周拣自行承担代价。"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:world_rule:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    }
+  ],
+  "timeline": [],
+  "open_loops": [
+    {
+      "id": "mem-open_loop-dd8576690481db8b",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "三只异常垃圾袋被工单标记为其他垃圾与低危封存，但第一袋标签底下隐藏着工单未记录的“待复核”。",
+      "field": "status",
+      "value": "三只异常垃圾袋被工单标记为其他垃圾与低危封存，但第一袋标签底下隐藏着工单未记录的“待复核”。",
+      "payload": {
+        "urgency": 75.0,
+        "planted_chapter": 1,
+        "expected_payoff": "后续复核三袋真实来源与分类。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:open_loop:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-open_loop-b0d5da055c054dd9",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第一袋标签下被拾荒手掏出的油墨组成周拣胸牌工号YH-0713，且油墨无法擦掉并开始发热。",
+      "field": "status",
+      "value": "第一袋标签下被拾荒手掏出的油墨组成周拣胸牌工号YH-0713，且油墨无法擦掉并开始发热。",
+      "payload": {
+        "urgency": 90.0,
+        "planted_chapter": 1,
+        "expected_payoff": "许灯查询工号与周拣真实身份/工牌来源。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:open_loop:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    },
+    {
+      "id": "mem-open_loop-07f499cc4ea5f074",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第三袋垃圾发出与工单App相同的提示音，复述周拣十几分钟前的玩笑，并用周拣自己的声音叫出“周拣”。",
+      "field": "status",
+      "value": "第三袋垃圾发出与工单App相同的提示音，复述周拣十几分钟前的玩笑，并用周拣自己的声音叫出“周拣”。",
+      "payload": {
+        "urgency": 100.0,
+        "planted_chapter": 1,
+        "expected_payoff": "下一章应立即处理现场风险。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:open_loop:1"
+      ],
+      "updated_at": "2026-06-03T23:46:21"
+    }
+  ],
+  "reader_promises": [],
+  "relationships": [],
+  "meta": {
+    "version": 1,
+    "last_updated": "2026-06-03T23:46:21",
+    "total_items": 19
+  }
+}

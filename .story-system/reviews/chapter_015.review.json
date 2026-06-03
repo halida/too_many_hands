@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "REVIEW_CONTRACT",
+    "generator_version": "phase2",
+    "source_trace": []
+  },
+  "must_check": [],
+  "blocking_rules": [],
+  "genre_specific_risks": [
+    "规则动物园"
+  ],
+  "anti_patterns": [
+    "谜底提前透光",
+    "规则写得像背景板",
+    "处罚没有代价",
+    "规则写得像氛围诗，读者不知道能不能照做，也无法参与推理。",
+    "配角很多但功能重复",
+    "只负责捧哏或解释",
+    "出场不改变任何局面",
+    "简单宣布一条作废",
+    "矛盾没有验证过程",
+    "解决后不影响后续规则",
+    "公告过长像设定说明",
+    "宣告后无即时后果",
+    "主角和旁观者都反应过慢",
+    "直接给答案",
+    "试错重复无信息",
+    "破解后规则失去威胁",
+    "只有情绪没有目标",
+    "只有冲突没有转折",
+    "写完对后文零影响",
+    "规则过于文学化无法执行",
+    "每条都只会吓人",
+    "没有条件和后果",
+    "线索不公平",
+    "侦探神启",
+    "规则没有惩罚"
+  ],
+  "system_constraints": [
+    "高压克制"
+  ],
+  "review_thresholds": {
+    "blocking_count": 0,
+    "missed_nodes": 0
+  },
+  "overrides": {
+    "locked": {},
+    "append_only": {},
+    "override_allowed": {}
+  }
+}

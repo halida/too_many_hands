@@ -1,0 +1,36 @@
+{
+  "next_volume_anchor": {
+    "volume": 2,
+    "volume_name": "无主失物",
+    "core_conflict": "雾港市外退回大量无主失物，周拣必须查清自己的死亡证明真伪，并判断错误分类是否是跨城市流程。",
+    "volume_end_climax": "周拣确认自己的死亡记录来自七年前旧转运系统的外部节点，并发现下一个城市已经开始主动向雾港转嫁失物。"
+  },
+  "foreshadow_writeback": [
+    {
+      "content": "周拣已死亡七年的旧转运证明",
+      "buried_chapter": "第50章",
+      "payoff_chapter": "",
+      "level": "卷级"
+    },
+    {
+      "content": "城市外部退回第一批无主失物",
+      "buried_chapter": "第50章",
+      "payoff_chapter": "",
+      "level": "卷级"
+    }
+  ],
+  "open_loop_writeback": [
+    {
+      "content": "雾港市城市级判定仅被暂缓，错误分类源头未根除",
+      "buried_chapter": "第45章",
+      "payoff_chapter": "",
+      "level": "持续开放环"
+    },
+    {
+      "content": "周拣旧案记忆仍有关键缺口",
+      "buried_chapter": "第48章",
+      "payoff_chapter": "",
+      "level": "持续开放环"
+    }
+  ]
+}

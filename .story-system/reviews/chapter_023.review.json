@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "REVIEW_CONTRACT",
+    "generator_version": "phase2",
+    "source_trace": []
+  },
+  "must_check": [],
+  "blocking_rules": [],
+  "genre_specific_risks": [
+    "规则动物园"
+  ],
+  "anti_patterns": [
+    "谜底提前透光",
+    "规则写得像背景板",
+    "处罚没有代价",
+    "规则写得像氛围诗，读者不知道能不能照做，也无法参与推理。",
+    "单纯作死",
+    "所有人都劝还硬送",
+    "死亡没有任何信息价值",
+    "大战前还在水无关日常",
+    "静压拖太久耗光火气",
+    "只摆氛围不交代 stakes",
+    "公告过长像设定说明",
+    "宣告后无即时后果",
+    "主角和旁观者都反应过慢",
+    "只列事件清单",
+    "人物变化和信息变化都没写",
+    "情绪目标完全靠写的时候再想",
+    "规则过于文学化无法执行",
+    "每条都只会吓人",
+    "没有条件和后果",
+    "线索不公平",
+    "侦探神启",
+    "规则没有惩罚"
+  ],
+  "system_constraints": [
+    "高压克制"
+  ],
+  "review_thresholds": {
+    "blocking_count": 0,
+    "missed_nodes": 0
+  },
+  "overrides": {
+    "locked": {},
+    "append_only": {},
+    "override_allowed": {}
+  }
+}

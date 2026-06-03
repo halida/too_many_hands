@@ -1,0 +1,67 @@
+{
+  "pending": [],
+  "accepted": [
+    {
+      "mention": "周拣",
+      "entity_id": "zhoujian",
+      "entity_type": "角色",
+      "confidence": 0.98,
+      "basis": "全章主视角人物，工号YH-0713，夜间环卫处置人员。"
+    },
+    {
+      "mention": "许灯",
+      "entity_id": "xudeng",
+      "entity_type": "角色",
+      "confidence": 0.95,
+      "basis": "耳机中远程调度/查询人员，多次被周拣呼叫并回应。"
+    },
+    {
+      "mention": "保安",
+      "entity_id": "baioujie_baoan",
+      "entity_type": "角色",
+      "confidence": 0.86,
+      "basis": "白鸥街封锁现场值夜班保安，未给姓名。"
+    },
+    {
+      "mention": "拾荒手",
+      "entity_id": "shihuangshou",
+      "entity_type": "物品",
+      "confidence": 0.9,
+      "basis": "从周拣袖口阴影中探出的灰白小手，用于复核/拾取隐藏信息，具有使用额度与代价。"
+    },
+    {
+      "mention": "雾港市夜间环境异常处置平台",
+      "entity_id": "wugang_night_env_platform",
+      "entity_type": "组织",
+      "confidence": 0.93,
+      "basis": "派发工单并规定现场处置守则的平台。"
+    },
+    {
+      "mention": "雾港市夜间环卫服务外包三队",
+      "entity_id": "night_sanitation_outsource_team_3",
+      "entity_type": "组织",
+      "confidence": 0.88,
+      "basis": "周拣转运车车身标识，主角所属外包队伍。"
+    },
+    {
+      "mention": "老港区白鸥街17号后巷临时投放点",
+      "entity_id": "baiou_street_17_back_alley",
+      "entity_type": "地点",
+      "confidence": 0.94,
+      "basis": "本章主要异常处置现场。"
+    },
+    {
+      "mention": "三袋仍在呼吸的垃圾",
+      "entity_id": "breathing_garbage_bags_ch001",
+      "entity_type": "物品",
+      "confidence": 0.87,
+      "basis": "本章异常处置对象，三只黑色垃圾袋。"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "index_unavailable",
+      "message": "索引查询脚本运行失败：当前环境缺少 pydantic，未能读取既有实体库；本章按正文上下文消歧。"
+    }
+  ]
+}
