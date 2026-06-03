@@ -5,63 +5,87 @@
       "mention": "周拣",
       "entity_id": "zhoujian",
       "entity_type": "角色",
-      "confidence": 0.98,
-      "basis": "全章主视角人物，工号YH-0713，夜间环卫处置人员。"
+      "confidence": 0.99,
+      "basis": "全章主视角处置人员，承接上一章YH-0713工号与三袋垃圾工单。"
     },
     {
       "mention": "许灯",
       "entity_id": "xudeng",
       "entity_type": "角色",
-      "confidence": 0.95,
-      "basis": "耳机中远程调度/查询人员，多次被周拣呼叫并回应。"
+      "confidence": 0.96,
+      "basis": "耳机中远程记录测试、查询守则与提醒周拣使用遮眼手代价的同一支援人员。"
     },
     {
-      "mention": "保安",
+      "mention": "保安 / 老陈",
       "entity_id": "baioujie_baoan",
       "entity_type": "角色",
-      "confidence": 0.86,
-      "basis": "白鸥街封锁现场值夜班保安，未给姓名。"
-    },
-    {
-      "mention": "拾荒手",
-      "entity_id": "shihuangshou",
-      "entity_type": "物品",
-      "confidence": 0.9,
-      "basis": "从周拣袖口阴影中探出的灰白小手，用于复核/拾取隐藏信息，具有使用额度与代价。"
-    },
-    {
-      "mention": "雾港市夜间环境异常处置平台",
-      "entity_id": "wugang_night_env_platform",
-      "entity_type": "组织",
-      "confidence": 0.93,
-      "basis": "派发工单并规定现场处置守则的平台。"
-    },
-    {
-      "mention": "雾港市夜间环卫服务外包三队",
-      "entity_id": "night_sanitation_outsource_team_3",
-      "entity_type": "组织",
       "confidence": 0.88,
-      "basis": "周拣转运车车身标识，主角所属外包队伍。"
+      "basis": "巷口保安被第二袋及电话另一端妻子称为老陈，仍为上一章白鸥街保安。"
     },
     {
-      "mention": "老港区白鸥街17号后巷临时投放点",
-      "entity_id": "baiou_street_17_back_alley",
-      "entity_type": "地点",
-      "confidence": 0.94,
-      "basis": "本章主要异常处置现场。"
+      "mention": "秀芬 / 保安老婆 / 嫂子",
+      "entity_id": "chen_xiufen",
+      "entity_type": "角色",
+      "confidence": 0.72,
+      "basis": "保安听见第二袋女声时脱口称秀芬，后电话接通的女声被周拣称嫂子，推定为老陈妻子；姓名有口吃截断，保留warning。"
     },
     {
-      "mention": "三袋仍在呼吸的垃圾",
+      "mention": "遮眼手",
+      "entity_id": "zheyanshou",
+      "entity_type": "物品",
+      "confidence": 0.91,
+      "basis": "从周拣袖口翻出的青灰色手，功能为遮蔽普通目击者视线，表现与上一章拾荒手不同。"
+    },
+    {
+      "mention": "三袋垃圾 / 第一袋 / 第二袋 / 第三袋",
       "entity_id": "breathing_garbage_bags_ch001",
       "entity_type": "物品",
-      "confidence": 0.87,
-      "basis": "本章异常处置对象，三只黑色垃圾袋。"
+      "confidence": 0.9,
+      "basis": "同一现场三只异常垃圾袋；本章进一步区分第一袋待复核、第二袋不可回收、第三袋暂时安静。"
+    },
+    {
+      "mention": "工单App / 平台 / 公开守则 / 内部版",
+      "entity_id": "wugang_night_env_platform",
+      "entity_type": "组织",
+      "confidence": 0.9,
+      "basis": "与上一章雾港市夜间环境异常处置平台同源，负责提示规则冲突与处置流程。"
+    },
+    {
+      "mention": "外包三队 / WB3 / 周拣所在班组",
+      "entity_id": "night_sanitation_outsource_team_3",
+      "entity_type": "组织",
+      "confidence": 0.92,
+      "basis": "封条编号YH-WB3指向夜间环卫服务外包三队，正文明确为周拣所在班组。"
+    },
+    {
+      "mention": "罗闻",
+      "entity_id": "luowen",
+      "entity_type": "角色",
+      "confidence": 0.7,
+      "basis": "只在许灯与周拣对话中被提及为今晚值班主任，未正面出场；按0.5-0.8规则接受并记录warning。"
+    },
+    {
+      "mention": "老港区白鸥街17号后巷临时投放点 / 巷口 / 分类线",
+      "entity_id": "baiou_street_17_back_alley",
+      "entity_type": "地点",
+      "confidence": 0.95,
+      "basis": "全章主要现场，延续上一章处置地点。"
     }
   ],
   "warnings": [
     {
+      "code": "medium_confidence_entity",
+      "entity_id": "chen_xiufen",
+      "message": "秀芬姓名来自保安受惊时的口吃称呼，虽与电话中妻子身份吻合，但仍为中置信度。"
+    },
+    {
+      "code": "medium_confidence_entity",
+      "entity_id": "luowen",
+      "message": "罗闻仅被提及为值班主任，未正面出场，按中置信度暂收。"
+    },
+    {
       "code": "index_unavailable",
-      "message": "索引查询脚本运行失败：当前环境缺少 pydantic，未能读取既有实体库；本章按正文上下文消歧。"
+      "message": "python命令不可用；python3调用索引脚本失败，缺少pydantic；本章消歧基于已读state/memory与正文上下文。"
     }
   ]
 }

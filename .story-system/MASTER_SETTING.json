@@ -3,7 +3,7 @@
     "schema_version": "story-system/v1",
     "contract_type": "MASTER_SETTING",
     "generator_version": "phase1",
-    "query": "周拣接单并抵达老港区，确认工单规则。"
+    "query": "周拣按规则检查三袋垃圾并确定分类。"
   },
   "route": {
     "primary_genre": "规则动物园",

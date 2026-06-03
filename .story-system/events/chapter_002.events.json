@@ -1,0 +1,135 @@
+[
+  {
+    "event_id": "evt-ch002-001",
+    "chapter": 2,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "task.current",
+      "old": "工单YG-1-0203-117：处置三袋生活垃圾异常呼吸",
+      "new": "工单YG-1-0203-117：三袋异常垃圾现场复核，第二袋已临时判定为不可回收物并建议二次封存",
+      "evidence": "周拣记录三袋风险点，给第一袋贴灰卡，给第二袋贴黑卡，工单App提示第二袋临时判定不可回收物、建议二次封存。"
+    }
+  },
+  {
+    "event_id": "evt-ch002-002",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "wugang_night_env_platform",
+    "payload": {
+      "rule_content": "其他垃圾不得持续发声；当现场检测到规则冲突后，工单App才会显示该触发条款并要求处置人员复核分类。",
+      "rule_category": "异常垃圾分类/现场触发条款",
+      "scope": "异常垃圾被初始标记为其他垃圾但持续发声时"
+    }
+  },
+  {
+    "event_id": "evt-ch002-003",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "breathing_garbage_bags_ch001",
+    "payload": {
+      "rule_content": "异常垃圾可模仿现场人员或其亲属声音诱导回应；普通目击者接近并产生回应倾向时，袋体可能尝试越过分类线。实时通话内容无法被完整即时复制，约有三秒延迟且会丢字。",
+      "rule_category": "污染物行为规则",
+      "scope": "白鸥街三袋异常垃圾中的第二袋发声测试"
+    }
+  },
+  {
+    "event_id": "evt-ch002-004",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "zheyanshou",
+    "payload": {
+      "rule_content": "遮眼手可遮蔽普通目击者对异常袋体起伏与拾手的直接视觉认知，但使用会牵连周拣左眼，抽搐或维持时会造成刺痛、短暂视野变黑或眼部肿胀代价。",
+      "rule_category": "异常能力/工具代价",
+      "scope": "周拣使用遮眼手隔离普通目击者时"
+    }
+  },
+  {
+    "event_id": "evt-ch002-005",
+    "chapter": 2,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "physical_condition.left_eye",
+      "old": null,
+      "new": "因维持遮眼手多次刺痛、短暂发黑，存在眼部反噬风险",
+      "evidence": "许灯提醒遮眼手上次抽筋后周拣左眼肿了两天；本章遮眼手抖动和抽搐时周拣左眼刺痛、眼前黑半秒。"
+    }
+  },
+  {
+    "event_id": "evt-ch002-006",
+    "chapter": 2,
+    "event_type": "character_state_changed",
+    "subject": "baioujie_baoan",
+    "payload": {
+      "field": "identity.name_or_alias",
+      "old": "白鸥街保安",
+      "new": "老陈；白鸥街保安",
+      "evidence": "第二袋用女声称呼“老陈”，保安回应疑似妻子名字，后电话中妻子也称他老陈。"
+    }
+  },
+  {
+    "event_id": "evt-ch002-007",
+    "chapter": 2,
+    "event_type": "relationship_changed",
+    "subject": "baioujie_baoan",
+    "payload": {
+      "to_entity": "chen_xiufen",
+      "relationship_type": "夫妻",
+      "old": null,
+      "new": "老陈与秀芬为夫妻；秀芬人在家中，电话确认存活/未在袋内",
+      "evidence": "保安称女声为秀芬并说那是老婆的声音；电话接通后周拣称对方嫂子并确认她人在家。"
+    }
+  },
+  {
+    "event_id": "evt-ch002-008",
+    "chapter": 2,
+    "event_type": "character_state_changed",
+    "subject": "breathing_garbage_bags_ch001",
+    "payload": {
+      "field": "status",
+      "old": "现场复核发现隐藏标签：待复核；第三袋可模仿周拣声音并叫名",
+      "new": "第一袋贴灰卡后稳定为待复核；第二袋因持续发声、诱导回应和尝试越线被黑卡临时判定为不可回收物；第三袋本章暂时安静",
+      "evidence": "第一袋灰卡边缘亮起稳住；第二袋诱导保安、复制声音、黑卡亮起后App显示临时判定不可回收物；第三袋不动且最干净。"
+    }
+  },
+  {
+    "event_id": "evt-ch002-009",
+    "chapter": 2,
+    "event_type": "open_loop_closed",
+    "subject": "breathing_garbage_bags_ch001",
+    "payload": {
+      "content": "第三袋叫出周拣姓名后的即时处置已执行：周拣确认并关闭录音权限，按第四条继续封存流程，现场危机转入三袋复核。",
+      "closed_loop": "第三袋垃圾发出与工单App相同的提示音，复述周拣十几分钟前的玩笑，并用周拣自己的声音叫出“周拣”。",
+      "evidence": "周拣未回头，按许灯提醒关闭工单App录音权限，继续执行封存流程。"
+    }
+  },
+  {
+    "event_id": "evt-ch002-010",
+    "chapter": 2,
+    "event_type": "open_loop_created",
+    "subject": "breathing_garbage_bags_ch001",
+    "payload": {
+      "content": "第二袋垃圾内部出现夜间环卫处内部封存条，编号YH-WB3-临封-071，指向周拣所在外包三队，暗示这东西至少部分是自己人封进去的。",
+      "loop_type": "内部污染/班组危机",
+      "unanswered_question": "为什么夜间环卫处内部封条会在第二袋里面，外包三队谁参与了封存，071编号是否关联周拣工号YH-0713？",
+      "urgency": 95,
+      "planted_chapter": 2,
+      "expected_payoff": "下一章追查YH-WB3封条与周拣工号异常。"
+    }
+  },
+  {
+    "event_id": "evt-ch002-011",
+    "chapter": 2,
+    "event_type": "open_loop_created",
+    "subject": "luowen",
+    "payload": {
+      "content": "许灯指出能查看内部版条款的是今晚值班主任罗闻，周拣听到罗闻名字后选择“那算了”，显示他与罗闻之间存在未明矛盾或风险。",
+      "loop_type": "人物关系/制度压力",
+      "unanswered_question": "罗闻为什么让周拣宁愿放弃内部条款查询，他与外包三队封条事件是否有关？",
+      "urgency": 60,
+      "planted_chapter": 2,
+      "expected_payoff": "后续夜间环卫处内部交接或追查封条时揭示罗闻立场。"
+    }
+  }
+]

@@ -1,8 +1,5 @@
 {
-  "chapter": 1,
   "issues": [],
-  "issues_count": 0,
   "blocking_count": 0,
-  "has_blocking": false,
-  "summary": "0个问题：0个阻断，0个高优；角色状态脚本读取失败，已依据设定集与状态文件完成可校验项。"
+  "summary": "0个问题：0个阻断，0个高优"
 }

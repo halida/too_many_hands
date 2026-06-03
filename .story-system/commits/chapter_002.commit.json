@@ -1,0 +1,809 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 2,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_002.json",
+    "review": "chapter_002.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      {
+        "node_id": "ch002-node-01",
+        "description": "周拣承接第三袋叫名危机，按第四条关闭录音权限并继续封存",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          35
+        ]
+      },
+      {
+        "node_id": "ch002-node-02",
+        "description": "周拣重新复核三袋状态，记录发声、呼吸、姓名模仿等风险点",
+        "status": "covered",
+        "evidence_lines": [
+          57,
+          76
+        ]
+      },
+      {
+        "node_id": "ch002-node-03",
+        "description": "垃圾袋模仿围观者亲属声音，诱导保安老陈回应或靠近",
+        "status": "covered",
+        "evidence_lines": [
+          77,
+          147
+        ]
+      },
+      {
+        "node_id": "ch002-node-04",
+        "description": "周拣用遮眼手遮蔽普通目击者视线，隔绝其完整看见袋体和拾手",
+        "status": "covered",
+        "evidence_lines": [
+          163,
+          207
+        ]
+      },
+      {
+        "node_id": "ch002-node-05",
+        "description": "周拣测试发声规则边界：亲属声诱导、回应倾向、越线尝试、实时通话复制延迟",
+        "status": "covered",
+        "evidence_lines": [
+          149,
+          239,
+          241,
+          315
+        ]
+      },
+      {
+        "node_id": "ch002-node-06",
+        "description": "周拣用灰卡与黑卡复核分类，确认第二袋因持续发声被判为不可回收物",
+        "status": "covered",
+        "evidence_lines": [
+          355,
+          485
+        ]
+      },
+      {
+        "node_id": "ch002-node-07",
+        "description": "现场触发规则冲突提示，揭示其他垃圾不得持续发声且条款仅冲突后显示",
+        "status": "covered",
+        "evidence_lines": [
+          479,
+          507
+        ]
+      },
+      {
+        "node_id": "ch002-node-08",
+        "description": "遮眼手短暂抽搐并反噬周拣左眼，体现使用代价",
+        "status": "covered",
+        "evidence_lines": [
+          195,
+          201,
+          213,
+          217,
+          515,
+          529
+        ]
+      },
+      {
+        "node_id": "ch002-node-09",
+        "description": "周拣发现第二袋内部有夜间环卫处外包三队封条编号，指向自己班组",
+        "status": "covered",
+        "evidence_lines": [
+          531,
+          593
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch002-node-01",
+      "ch002-node-02",
+      "ch002-node-03",
+      "ch002-node-04",
+      "ch002-node-05",
+      "ch002-node-06",
+      "ch002-node-07",
+      "ch002-node-08",
+      "ch002-node-09"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch002-extra-01",
+        "description": "罗闻被提及为能查看内部条款的今晚值班主任，但周拣明显回避联系他",
+        "evidence_lines": [
+          333,
+          351
+        ]
+      },
+      {
+        "node_id": "ch002-extra-02",
+        "description": "第二袋不仅模仿亲属声，也能借用现场已出现的话语与保安本人的声音",
+        "evidence_lines": [
+          395,
+          401,
+          425,
+          435
+        ]
+      }
+    ]
+  },
+  "review_result": {
+    "blocking_count": 0,
+    "issues": [],
+    "summary": "0个问题：0个阻断，0个高优"
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      {
+        "node_id": "ch002-node-01",
+        "description": "周拣承接第三袋叫名危机，按第四条关闭录音权限并继续封存",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          35
+        ]
+      },
+      {
+        "node_id": "ch002-node-02",
+        "description": "周拣重新复核三袋状态，记录发声、呼吸、姓名模仿等风险点",
+        "status": "covered",
+        "evidence_lines": [
+          57,
+          76
+        ]
+      },
+      {
+        "node_id": "ch002-node-03",
+        "description": "垃圾袋模仿围观者亲属声音，诱导保安老陈回应或靠近",
+        "status": "covered",
+        "evidence_lines": [
+          77,
+          147
+        ]
+      },
+      {
+        "node_id": "ch002-node-04",
+        "description": "周拣用遮眼手遮蔽普通目击者视线，隔绝其完整看见袋体和拾手",
+        "status": "covered",
+        "evidence_lines": [
+          163,
+          207
+        ]
+      },
+      {
+        "node_id": "ch002-node-05",
+        "description": "周拣测试发声规则边界：亲属声诱导、回应倾向、越线尝试、实时通话复制延迟",
+        "status": "covered",
+        "evidence_lines": [
+          149,
+          239,
+          241,
+          315
+        ]
+      },
+      {
+        "node_id": "ch002-node-06",
+        "description": "周拣用灰卡与黑卡复核分类，确认第二袋因持续发声被判为不可回收物",
+        "status": "covered",
+        "evidence_lines": [
+          355,
+          485
+        ]
+      },
+      {
+        "node_id": "ch002-node-07",
+        "description": "现场触发规则冲突提示，揭示其他垃圾不得持续发声且条款仅冲突后显示",
+        "status": "covered",
+        "evidence_lines": [
+          479,
+          507
+        ]
+      },
+      {
+        "node_id": "ch002-node-08",
+        "description": "遮眼手短暂抽搐并反噬周拣左眼，体现使用代价",
+        "status": "covered",
+        "evidence_lines": [
+          195,
+          201,
+          213,
+          217,
+          515,
+          529
+        ]
+      },
+      {
+        "node_id": "ch002-node-09",
+        "description": "周拣发现第二袋内部有夜间环卫处外包三队封条编号，指向自己班组",
+        "status": "covered",
+        "evidence_lines": [
+          531,
+          593
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch002-node-01",
+      "ch002-node-02",
+      "ch002-node-03",
+      "ch002-node-04",
+      "ch002-node-05",
+      "ch002-node-06",
+      "ch002-node-07",
+      "ch002-node-08",
+      "ch002-node-09"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch002-extra-01",
+        "description": "罗闻被提及为能查看内部条款的今晚值班主任，但周拣明显回避联系他",
+        "evidence_lines": [
+          333,
+          351
+        ]
+      },
+      {
+        "node_id": "ch002-extra-02",
+        "description": "第二袋不仅模仿亲属声，也能借用现场已出现的话语与保安本人的声音",
+        "evidence_lines": [
+          395,
+          401,
+          425,
+          435
+        ]
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "pending": [],
+    "accepted": [
+      {
+        "mention": "周拣",
+        "entity_id": "zhoujian",
+        "entity_type": "角色",
+        "confidence": 0.99,
+        "basis": "全章主视角处置人员，承接上一章YH-0713工号与三袋垃圾工单。"
+      },
+      {
+        "mention": "许灯",
+        "entity_id": "xudeng",
+        "entity_type": "角色",
+        "confidence": 0.96,
+        "basis": "耳机中远程记录测试、查询守则与提醒周拣使用遮眼手代价的同一支援人员。"
+      },
+      {
+        "mention": "保安 / 老陈",
+        "entity_id": "baioujie_baoan",
+        "entity_type": "角色",
+        "confidence": 0.88,
+        "basis": "巷口保安被第二袋及电话另一端妻子称为老陈，仍为上一章白鸥街保安。"
+      },
+      {
+        "mention": "秀芬 / 保安老婆 / 嫂子",
+        "entity_id": "chen_xiufen",
+        "entity_type": "角色",
+        "confidence": 0.72,
+        "basis": "保安听见第二袋女声时脱口称秀芬，后电话接通的女声被周拣称嫂子，推定为老陈妻子；姓名有口吃截断，保留warning。"
+      },
+      {
+        "mention": "遮眼手",
+        "entity_id": "zheyanshou",
+        "entity_type": "物品",
+        "confidence": 0.91,
+        "basis": "从周拣袖口翻出的青灰色手，功能为遮蔽普通目击者视线，表现与上一章拾荒手不同。"
+      },
+      {
+        "mention": "三袋垃圾 / 第一袋 / 第二袋 / 第三袋",
+        "entity_id": "breathing_garbage_bags_ch001",
+        "entity_type": "物品",
+        "confidence": 0.9,
+        "basis": "同一现场三只异常垃圾袋；本章进一步区分第一袋待复核、第二袋不可回收、第三袋暂时安静。"
+      },
+      {
+        "mention": "工单App / 平台 / 公开守则 / 内部版",
+        "entity_id": "wugang_night_env_platform",
+        "entity_type": "组织",
+        "confidence": 0.9,
+        "basis": "与上一章雾港市夜间环境异常处置平台同源，负责提示规则冲突与处置流程。"
+      },
+      {
+        "mention": "外包三队 / WB3 / 周拣所在班组",
+        "entity_id": "night_sanitation_outsource_team_3",
+        "entity_type": "组织",
+        "confidence": 0.92,
+        "basis": "封条编号YH-WB3指向夜间环卫服务外包三队，正文明确为周拣所在班组。"
+      },
+      {
+        "mention": "罗闻",
+        "entity_id": "luowen",
+        "entity_type": "角色",
+        "confidence": 0.7,
+        "basis": "只在许灯与周拣对话中被提及为今晚值班主任，未正面出场；按0.5-0.8规则接受并记录warning。"
+      },
+      {
+        "mention": "老港区白鸥街17号后巷临时投放点 / 巷口 / 分类线",
+        "entity_id": "baiou_street_17_back_alley",
+        "entity_type": "地点",
+        "confidence": 0.95,
+        "basis": "全章主要现场，延续上一章处置地点。"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "medium_confidence_entity",
+        "entity_id": "chen_xiufen",
+        "message": "秀芬姓名来自保安受惊时的口吃称呼，虽与电话中妻子身份吻合，但仍为中置信度。"
+      },
+      {
+        "code": "medium_confidence_entity",
+        "entity_id": "luowen",
+        "message": "罗闻仅被提及为值班主任，未正面出场，按中置信度暂收。"
+      },
+      {
+        "code": "index_unavailable",
+        "message": "python命令不可用；python3调用索引脚本失败，缺少pydantic；本章消歧基于已读state/memory与正文上下文。"
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "evt-ch002-001",
+      "chapter": 2,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "task.current",
+        "old": "工单YG-1-0203-117：处置三袋生活垃圾异常呼吸",
+        "new": "工单YG-1-0203-117：三袋异常垃圾现场复核，第二袋已临时判定为不可回收物并建议二次封存",
+        "evidence": "周拣记录三袋风险点，给第一袋贴灰卡，给第二袋贴黑卡，工单App提示第二袋临时判定不可回收物、建议二次封存。"
+      }
+    },
+    {
+      "event_id": "evt-ch002-002",
+      "chapter": 2,
+      "event_type": "world_rule_revealed",
+      "subject": "wugang_night_env_platform",
+      "payload": {
+        "rule_content": "其他垃圾不得持续发声；当现场检测到规则冲突后，工单App才会显示该触发条款并要求处置人员复核分类。",
+        "rule_category": "异常垃圾分类/现场触发条款",
+        "scope": "异常垃圾被初始标记为其他垃圾但持续发声时"
+      }
+    },
+    {
+      "event_id": "evt-ch002-003",
+      "chapter": 2,
+      "event_type": "world_rule_revealed",
+      "subject": "breathing_garbage_bags_ch001",
+      "payload": {
+        "rule_content": "异常垃圾可模仿现场人员或其亲属声音诱导回应；普通目击者接近并产生回应倾向时，袋体可能尝试越过分类线。实时通话内容无法被完整即时复制，约有三秒延迟且会丢字。",
+        "rule_category": "污染物行为规则",
+        "scope": "白鸥街三袋异常垃圾中的第二袋发声测试"
+      }
+    },
+    {
+      "event_id": "evt-ch002-004",
+      "chapter": 2,
+      "event_type": "world_rule_revealed",
+      "subject": "zheyanshou",
+      "payload": {
+        "rule_content": "遮眼手可遮蔽普通目击者对异常袋体起伏与拾手的直接视觉认知，但使用会牵连周拣左眼，抽搐或维持时会造成刺痛、短暂视野变黑或眼部肿胀代价。",
+        "rule_category": "异常能力/工具代价",
+        "scope": "周拣使用遮眼手隔离普通目击者时"
+      }
+    },
+    {
+      "event_id": "evt-ch002-005",
+      "chapter": 2,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "physical_condition.left_eye",
+        "old": null,
+        "new": "因维持遮眼手多次刺痛、短暂发黑，存在眼部反噬风险",
+        "evidence": "许灯提醒遮眼手上次抽筋后周拣左眼肿了两天；本章遮眼手抖动和抽搐时周拣左眼刺痛、眼前黑半秒。"
+      }
+    },
+    {
+      "event_id": "evt-ch002-006",
+      "chapter": 2,
+      "event_type": "character_state_changed",
+      "subject": "baioujie_baoan",
+      "payload": {
+        "field": "identity.name_or_alias",
+        "old": "白鸥街保安",
+        "new": "老陈；白鸥街保安",
+        "evidence": "第二袋用女声称呼“老陈”，保安回应疑似妻子名字，后电话中妻子也称他老陈。"
+      }
+    },
+    {
+      "event_id": "evt-ch002-007",
+      "chapter": 2,
+      "event_type": "relationship_changed",
+      "subject": "baioujie_baoan",
+      "payload": {
+        "to_entity": "chen_xiufen",
+        "relationship_type": "夫妻",
+        "old": null,
+        "new": "老陈与秀芬为夫妻；秀芬人在家中，电话确认存活/未在袋内",
+        "evidence": "保安称女声为秀芬并说那是老婆的声音；电话接通后周拣称对方嫂子并确认她人在家。"
+      }
+    },
+    {
+      "event_id": "evt-ch002-008",
+      "chapter": 2,
+      "event_type": "character_state_changed",
+      "subject": "breathing_garbage_bags_ch001",
+      "payload": {
+        "field": "status",
+        "old": "现场复核发现隐藏标签：待复核；第三袋可模仿周拣声音并叫名",
+        "new": "第一袋贴灰卡后稳定为待复核；第二袋因持续发声、诱导回应和尝试越线被黑卡临时判定为不可回收物；第三袋本章暂时安静",
+        "evidence": "第一袋灰卡边缘亮起稳住；第二袋诱导保安、复制声音、黑卡亮起后App显示临时判定不可回收物；第三袋不动且最干净。"
+      }
+    },
+    {
+      "event_id": "evt-ch002-009",
+      "chapter": 2,
+      "event_type": "open_loop_closed",
+      "subject": "breathing_garbage_bags_ch001",
+      "payload": {
+        "content": "第三袋叫出周拣姓名后的即时处置已执行：周拣确认并关闭录音权限，按第四条继续封存流程，现场危机转入三袋复核。",
+        "closed_loop": "第三袋垃圾发出与工单App相同的提示音，复述周拣十几分钟前的玩笑，并用周拣自己的声音叫出“周拣”。",
+        "evidence": "周拣未回头，按许灯提醒关闭工单App录音权限，继续执行封存流程。"
+      }
+    },
+    {
+      "event_id": "evt-ch002-010",
+      "chapter": 2,
+      "event_type": "open_loop_created",
+      "subject": "breathing_garbage_bags_ch001",
+      "payload": {
+        "content": "第二袋垃圾内部出现夜间环卫处内部封存条，编号YH-WB3-临封-071，指向周拣所在外包三队，暗示这东西至少部分是自己人封进去的。",
+        "loop_type": "内部污染/班组危机",
+        "unanswered_question": "为什么夜间环卫处内部封条会在第二袋里面，外包三队谁参与了封存，071编号是否关联周拣工号YH-0713？",
+        "urgency": 95,
+        "planted_chapter": 2,
+        "expected_payoff": "下一章追查YH-WB3封条与周拣工号异常。"
+      }
+    },
+    {
+      "event_id": "evt-ch002-011",
+      "chapter": 2,
+      "event_type": "open_loop_created",
+      "subject": "luowen",
+      "payload": {
+        "content": "许灯指出能查看内部版条款的是今晚值班主任罗闻，周拣听到罗闻名字后选择“那算了”，显示他与罗闻之间存在未明矛盾或风险。",
+        "loop_type": "人物关系/制度压力",
+        "unanswered_question": "罗闻为什么让周拣宁愿放弃内部条款查询，他与外包三队封条事件是否有关？",
+        "urgency": 60,
+        "planted_chapter": 2,
+        "expected_payoff": "后续夜间环卫处内部交接或追查封条时揭示罗闻立场。"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "zhoujian",
+      "field": "task.current",
+      "old": "工单YG-1-0203-117：处置三袋生活垃圾异常呼吸",
+      "new": "工单YG-1-0203-117：三袋异常垃圾现场复核，第二袋已临时判定为不可回收物并建议二次封存"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "physical_condition.left_eye",
+      "old": null,
+      "new": "因维持遮眼手多次刺痛、短暂发黑，存在眼部反噬风险"
+    },
+    {
+      "entity_id": "baioujie_baoan",
+      "field": "identity.name_or_alias",
+      "old": "白鸥街保安",
+      "new": "老陈；白鸥街保安"
+    },
+    {
+      "entity_id": "breathing_garbage_bags_ch001",
+      "field": "status",
+      "old": "现场复核发现隐藏标签：待复核；第三袋可模仿周拣声音并叫名",
+      "new": "第一袋贴灰卡后稳定为待复核；第二袋因持续发声、诱导回应和尝试越线被黑卡临时判定为不可回收物；第三袋本章暂时安静"
+    },
+    {
+      "entity_id": "breathing_garbage_bags_ch001",
+      "field": "second_bag.internal_seal",
+      "old": null,
+      "new": "袋内出现夜间环卫处内部封存条，编号YH-WB3-临封-071，指向外包三队"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "zheyanshou",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "遮眼手",
+        "description": "从周拣袖口阴影里翻出的青灰色细长手，可遮蔽普通目击者对异常细节和拾手的视线认知；使用代价会反噬周拣左眼。",
+        "owner": "zhoujian",
+        "first_appearance_chapter": 2
+      }
+    },
+    {
+      "entity_id": "chen_xiufen",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "秀芬",
+        "aliases": [
+          "保安老婆",
+          "嫂子"
+        ],
+        "role": "白鸥街保安老陈的妻子，第二袋曾模仿她的声音诱导老陈",
+        "first_appearance_chapter": 2
+      }
+    },
+    {
+      "entity_id": "luowen",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "次要",
+      "payload": {
+        "name": "罗闻",
+        "role": "今晚值班主任，可能拥有内部版守则查询权限；周拣不愿联系他",
+        "first_mentioned_chapter": 2
+      }
+    },
+    {
+      "entity_id": "internal_seal_yh_wb3_071",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "YH-WB3-临封-071内部封存条",
+        "description": "夜间环卫处内部用封存条，不对外发放；出现在第二袋内部，编号指向外包三队。",
+        "affiliation": "night_sanitation_outsource_team_3",
+        "first_appearance_chapter": 2
+      }
+    },
+    {
+      "entity_id": "breathing_garbage_bags_ch001",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "三袋仍在呼吸的垃圾",
+        "description": "白鸥街临时投放点三只异常垃圾袋。第一袋待复核；第二袋可模仿亲属、现场人员和通话内容，已临时判定不可回收物且袋内藏有外包三队内部封存条；第三袋本章暂时安静。"
+      }
+    },
+    {
+      "entity_id": "baioujie_baoan",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "白鸥街保安",
+        "aliases": [
+          "老陈"
+        ],
+        "role": "白鸥街封锁现场普通目击者，被第二袋模仿其妻子声音诱导靠近",
+        "spouse": "chen_xiufen"
+      }
+    }
+  ],
+  "entities_appeared": [
+    {
+      "id": "zhoujian",
+      "type": "角色",
+      "mentions": [
+        "周拣",
+        "师傅"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "xudeng",
+      "type": "角色",
+      "mentions": [
+        "许灯"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "baioujie_baoan",
+      "type": "角色",
+      "mentions": [
+        "保安",
+        "老陈"
+      ],
+      "confidence": 0.88
+    },
+    {
+      "id": "chen_xiufen",
+      "type": "角色",
+      "mentions": [
+        "秀芬",
+        "老婆",
+        "嫂子",
+        "女人"
+      ],
+      "confidence": 0.72
+    },
+    {
+      "id": "zheyanshou",
+      "type": "物品",
+      "mentions": [
+        "遮眼",
+        "遮眼手",
+        "青灰色的手"
+      ],
+      "confidence": 0.91
+    },
+    {
+      "id": "breathing_garbage_bags_ch001",
+      "type": "物品",
+      "mentions": [
+        "三袋垃圾",
+        "第一袋",
+        "第二袋",
+        "第三袋",
+        "不可回收物"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "wugang_night_env_platform",
+      "type": "组织",
+      "mentions": [
+        "工单App",
+        "平台",
+        "公开守则",
+        "内部版"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "night_sanitation_outsource_team_3",
+      "type": "组织",
+      "mentions": [
+        "外包三队",
+        "WB3",
+        "周拣所在班组"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "id": "luowen",
+      "type": "角色",
+      "mentions": [
+        "罗闻",
+        "今晚值班主任"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "baiou_street_17_back_alley",
+      "type": "地点",
+      "mentions": [
+        "巷口",
+        "分类线",
+        "临时封控区",
+        "白鸥街"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "internal_seal_yh_wb3_071",
+      "type": "物品",
+      "mentions": [
+        "封条",
+        "YH-WB3-临封-071",
+        "市政封存章"
+      ],
+      "confidence": 0.94
+    }
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "start_line": 3,
+      "end_line": 76,
+      "location": "白鸥街17号后巷临时投放点",
+      "summary": "第三袋再次用周拣声音叫名，保安听见后惊疑。周拣按第四条关闭录音权限，继续封存，并重新记录三袋数量、初始标签、现场复核和发声呼吸姓名模仿风险。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "baioujie_baoan"
+      ],
+      "content": "承接上一章强钩子，周拣以流程化冷静化解叫名危机，将现场重心转入规则复核。"
+    },
+    {
+      "index": 2,
+      "start_line": 77,
+      "end_line": 162,
+      "location": "白鸥街17号后巷临时投放点",
+      "summary": "第二袋用女人声呼唤老陈并称冷，保安认出像妻子秀芬而想靠近。周拣挡住他，要求电话确认妻子在家，并记录亲属声会改变袋体呼吸节奏。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "baioujie_baoan",
+        "chen_xiufen"
+      ],
+      "content": "污染物从模仿周拣转向利用普通人的亲属关系，制造救援冲动与回应陷阱。"
+    },
+    {
+      "index": 3,
+      "start_line": 163,
+      "end_line": 239,
+      "location": "白鸥街17号后巷临时投放点/分类线外",
+      "summary": "周拣召出遮眼手遮蔽保安视线，普通人看不清袋体起伏和袖口异常。遮眼手让周拣左眼刺痛，第二袋趁保安接近尝试越线，被封存带灰光阻停。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "baioujie_baoan",
+        "zheyanshou"
+      ],
+      "content": "展示遮眼手能力与代价，同时用越线尝试验证回应倾向会增强袋体行动。"
+    },
+    {
+      "index": 4,
+      "start_line": 241,
+      "end_line": 315,
+      "location": "白鸥街17号后巷临时投放点",
+      "summary": "保安拨通妻子电话，第二袋同步复述等待音与妻子开场白。周拣按免提测试，发现它无法即时完整复制实时通话，约三秒延迟且会丢字，随后又改学保安本人声音。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "baioujie_baoan",
+        "chen_xiufen"
+      ],
+      "content": "通过电话实验找出模仿污染的边界：可借声、可延迟复制、也会从现场话语中取材。"
+    },
+    {
+      "index": 5,
+      "start_line": 319,
+      "end_line": 485,
+      "location": "白鸥街17号后巷分类线前",
+      "summary": "周拣用灰黑卡复核分类：第一袋灰卡稳定，第二袋借用“冷”“救救她”等话诱导，黑卡触发无五官脸轮廓与三声重叠。周拣命令闭嘴后黑卡亮起，App判定不可回收物并提示其他垃圾不得持续发声。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "baioujie_baoan"
+      ],
+      "content": "核心爽点为规则边界测试和分类判定，确认发声即分类异常，且命令式制止暂不计回应。"
+    },
+    {
+      "index": 6,
+      "start_line": 487,
+      "end_line": 593,
+      "location": "白鸥街17号后巷临时投放点",
+      "summary": "许灯判断“不得持续发声”是冲突后才显示的现场触发条款。周拣检查第二袋封存接口时，遮眼手剧烈抽搐；袋内顶出夜间环卫处内部封存条，编号YH-WB3-临封-071，指向外包三队。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "baioujie_baoan",
+        "zheyanshou"
+      ],
+      "content": "章末钩子把污染来源从外部怪物转向内部班组，暗示自己人曾封入第二袋。"
+    }
+  ],
+  "chapter_meta": {},
+  "dominant_strand": "quest",
+  "summary_text": "---\nchapter: 0002\ntime: \"第1天凌晨3点左右\"\nlocation: \"白鸥街17号后巷临时投放点\"\ncharacters: [\"周拣\", \"许灯\", \"老陈\", \"秀芬\"]\nstate_changes: [\"第二袋垃圾: 其他垃圾→不可回收物\", \"周拣: 启用遮眼手并左眼受反噬\"]\nhook_type: \"内部背叛钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n周拣按规则关闭录音，复核三袋垃圾。第二袋模仿保安妻子与现场声音诱导回应，周拣用遮眼手隔离老陈并测试出复制延迟，最终以黑卡判其不可回收；袋内却顶出外包三队内部封条。\n## 伏笔\n- [埋设] YH-WB3-临封-071封条出现在第二袋内部\n- [埋设] 罗闻掌握内部条款但周拣回避联系\n- [回收] 第三袋叫名后的即时危机按第四条关闭录音并继续封存\n## 承接点\n追查外包三队封条与周拣工号异常。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}

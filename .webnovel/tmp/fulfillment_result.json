@@ -1,71 +1,82 @@
 {
   "planned_nodes": [
     {
-      "node_id": "ch001-node-01",
-      "description": "开场建立主角周拣的夜间环卫工身份与凌晨工单触发点",
+      "node_id": "ch002-node-01",
+      "description": "周拣承接第三袋叫名危机，按第四条关闭录音权限并继续封存",
       "status": "covered",
-      "evidence_lines": [3, 23]
+      "evidence_lines": [3, 35]
     },
     {
-      "node_id": "ch001-node-02",
-      "description": "派发老港区白鸥街17号后三袋“生活垃圾异常呼吸”工单",
+      "node_id": "ch002-node-02",
+      "description": "周拣重新复核三袋状态，记录发声、呼吸、姓名模仿等风险点",
       "status": "covered",
-      "evidence_lines": [9, 20]
+      "evidence_lines": [57, 76]
     },
     {
-      "node_id": "ch001-node-03",
-      "description": "揭示异常处置守则：不得回应、不得视为活体、未分类不得赋予身份、听见本人姓名仍继续封存",
+      "node_id": "ch002-node-03",
+      "description": "垃圾袋模仿围观者亲属声音，诱导保安老陈回应或靠近",
       "status": "covered",
-      "evidence_lines": [31, 39]
+      "evidence_lines": [77, 147]
     },
     {
-      "node_id": "ch001-node-04",
-      "description": "抵达白鸥街并通过保安视角确认三袋异常目标确在喘气",
+      "node_id": "ch002-node-04",
+      "description": "周拣用遮眼手遮蔽普通目击者视线，隔绝其完整看见袋体和拾手",
       "status": "covered",
-      "evidence_lines": [59, 97]
+      "evidence_lines": [163, 207]
     },
     {
-      "node_id": "ch001-node-05",
-      "description": "周拣执行流程，拒绝启动活体救援并准备封存",
+      "node_id": "ch002-node-05",
+      "description": "周拣测试发声规则边界：亲属声诱导、回应倾向、越线尝试、实时通话复制延迟",
       "status": "covered",
-      "evidence_lines": [121, 147]
+      "evidence_lines": [149, 239, 241, 315]
     },
     {
-      "node_id": "ch001-node-06",
-      "description": "拾荒手复核标签，发现工单未记录的“待复核”状态",
+      "node_id": "ch002-node-06",
+      "description": "周拣用灰卡与黑卡复核分类，确认第二袋因持续发声被判为不可回收物",
       "status": "covered",
-      "evidence_lines": [155, 180]
+      "evidence_lines": [355, 485]
     },
     {
-      "node_id": "ch001-node-07",
-      "description": "许灯远程协助查询工单并提示拾荒手使用额度与代价",
+      "node_id": "ch002-node-07",
+      "description": "现场触发规则冲突提示，揭示其他垃圾不得持续发声且条款仅冲突后显示",
       "status": "covered",
-      "evidence_lines": [191, 229]
+      "evidence_lines": [479, 507]
     },
     {
-      "node_id": "ch001-node-08",
-      "description": "从垃圾标签油墨中掏出周拣工号YH-0713，引发身份异常悬念",
+      "node_id": "ch002-node-08",
+      "description": "遮眼手短暂抽搐并反噬周拣左眼，体现使用代价",
       "status": "covered",
-      "evidence_lines": [233, 258]
+      "evidence_lines": [195, 201, 213, 217, 515, 529]
     },
     {
-      "node_id": "ch001-node-09",
-      "description": "第三袋模仿工单App提示音与周拣声音，叫出他的名字作为章末强钩子",
+      "node_id": "ch002-node-09",
+      "description": "周拣发现第二袋内部有夜间环卫处外包三队封条编号，指向自己班组",
       "status": "covered",
-      "evidence_lines": [295, 356]
+      "evidence_lines": [531, 593]
     }
   ],
   "covered_nodes": [
-    "ch001-node-01",
-    "ch001-node-02",
-    "ch001-node-03",
-    "ch001-node-04",
-    "ch001-node-05",
-    "ch001-node-06",
-    "ch001-node-07",
-    "ch001-node-08",
-    "ch001-node-09"
+    "ch002-node-01",
+    "ch002-node-02",
+    "ch002-node-03",
+    "ch002-node-04",
+    "ch002-node-05",
+    "ch002-node-06",
+    "ch002-node-07",
+    "ch002-node-08",
+    "ch002-node-09"
   ],
   "missed_nodes": [],
-  "extra_nodes": []
+  "extra_nodes": [
+    {
+      "node_id": "ch002-extra-01",
+      "description": "罗闻被提及为能查看内部条款的今晚值班主任，但周拣明显回避联系他",
+      "evidence_lines": [333, 351]
+    },
+    {
+      "node_id": "ch002-extra-02",
+      "description": "第二袋不仅模仿亲属声，也能借用现场已出现的话语与保安本人的声音",
+      "evidence_lines": [395, 401, 425, 435]
+    }
+  ]
 }
