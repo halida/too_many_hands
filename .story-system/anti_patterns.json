@@ -35,21 +35,6 @@
     "source_id": "CH-070"
   },
   {
-    "text": "掉读时继续慢铺",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-032"
-  },
-  {
-    "text": "想一次大改反而更拖",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-032"
-  },
-  {
-    "text": "只补设定不补情绪回报",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-032"
-  },
-  {
     "text": "公告过长像设定说明",
     "source_table": "爽点与节奏",
     "source_id": "PA-017"
@@ -63,6 +48,21 @@
     "text": "主角和旁观者都反应过慢",
     "source_table": "爽点与节奏",
     "source_id": "PA-017"
+  },
+  {
+    "text": "直接给答案",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-072"
+  },
+  {
+    "text": "试错重复无信息",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-072"
+  },
+  {
+    "text": "破解后规则失去威胁",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-072"
   },
   {
     "text": "规则过于文学化无法执行",

@@ -6,114 +6,107 @@
       "entity_id": "zhoujian",
       "entity_type": "角色",
       "confidence": 0.99,
-      "basis": "本章主视角人物，接受延伸工单并完成一楼异常垃圾袋复核；入场券推荐物直接指向其右手。"
+      "basis": "本章主视角人物，携黑袋夜市入场券进入市场，右手被袋爷估价为YH-0713右手。"
     },
     {
       "mention": "许灯",
       "entity_id": "xudeng",
       "entity_type": "角色",
       "confidence": 0.98,
-      "basis": "全章通过耳机提供规则提醒和住户登记信息，并询问拾荒手污染范围。"
+      "basis": "在后院提醒周拣黑市风险，并通过耳机跟进南桥路旧分类宣传站与市场断线情况。"
     },
     {
-      "mention": "拾荒手",
+      "mention": "拾荒手 / 右手 / 被推荐的右手",
       "entity_id": "shihuangshou",
       "entity_type": "物品",
       "confidence": 0.96,
-      "basis": "周拣用于复核袋口、压袋、处理黑油和抠除106袋底黑标的异常手，缺指处新增黑斑。"
+      "basis": "周拣手套内黑斑、缺指与拾手污染被袋爷识别，右手被列为错误分类物货品。"
     },
     {
-      "mention": "敲门手",
-      "entity_id": "qiaomenshou",
-      "entity_type": "物品",
-      "confidence": 0.94,
-      "basis": "在袖口里动并敲一声提醒门后还有门，随后被周拣压住未使用。"
-    },
-    {
-      "mention": "延伸工单 / 工单App / YG-1-0211-044后续",
-      "entity_id": "work_order_yg1_0211_044",
-      "entity_type": "物品",
-      "confidence": 0.95,
-      "basis": "上一章工单触发追踪标记，本章选择接收并加载夜间楼道清洁临时规则。"
-    },
-    {
-      "mention": "临潮社区7栋2单元 / 一楼走廊",
-      "entity_id": "linchao_community_building7_unit2",
-      "entity_type": "地点",
-      "confidence": 0.96,
-      "basis": "本章延伸工单发生地，防火门后仍是一楼走廊，101至106住户被纳入规则判断。"
-    },
-    {
-      "mention": "黑袋标记 / 外来交易标记 / 黑袋夜市",
-      "entity_id": "black_bag_market_mark",
-      "entity_type": "势力",
-      "confidence": 0.9,
-      "basis": "黑袋标记从桶盖延伸至106袋底，脱落后给出黑袋夜市入场券，确定与交易体系相关。"
-    },
-    {
-      "mention": "黑袋夜市临时入场券 / 黑色卡片",
+      "mention": "黑袋夜市临时入场券 / 黑色入场券",
       "entity_id": "black_bag_night_market_ticket_ch007",
       "entity_type": "物品",
+      "confidence": 0.95,
+      "basis": "上一章获得的证物，本章用于进入南桥路地下黑袋市场并被登记本验券通过。"
+    },
+    {
+      "mention": "黑袋市场 / 黑袋夜市 / 黑袋商人",
+      "entity_id": "black_bag_market",
+      "entity_type": "势力",
+      "confidence": 0.9,
+      "basis": "本章核心交易场，经营错误分类物、污染残留、污点券和归属缺口；与前章黑袋标记指向一致。"
+    },
+    {
+      "mention": "黑袋标记 / 袋口朝下图案",
+      "entity_id": "black_bag_market_mark",
+      "entity_type": "势力",
+      "confidence": 0.86,
+      "basis": "入场券、棚顶袋口、污点券与秤盘黑袋均使用袋口朝下图案，延续黑袋市场标识。"
+    },
+    {
+      "mention": "南桥路旧分类宣传站地下通道 / 旧物循环早市",
+      "entity_id": "nanqiao_old_sorting_station_market",
+      "entity_type": "地点",
       "confidence": 0.94,
-      "basis": "106门缝滑出的黑色卡片，正面袋口朝下图案，背面写明黑袋夜市临时入场券。"
+      "basis": "白班公告中的合法早市地点，地下通道内实际为黑袋市场交易场。"
     },
     {
-      "mention": "夜间楼道清洁提示 / 临时规则",
-      "entity_id": "night_corridor_cleaning_rule_ch007",
-      "entity_type": "物品",
-      "confidence": 0.93,
-      "basis": "防火门上出现的黑边白底规则纸，只有周拣可见，用于判定袋口朝向与待回收状态。"
-    },
-    {
-      "mention": "马管理员",
-      "entity_id": "ma_property_manager_ch006",
+      "mention": "红马甲大爷 / 旧物循环志愿者",
+      "entity_id": "red_vest_gatekeeper_ch008",
       "entity_type": "角色",
       "confidence": 0.82,
-      "basis": "上一章已出场的临潮社区物业管理员，本章仍在楼梯平台后，能看见垃圾袋异动但看不见规则纸。"
+      "basis": "旧分类宣传站入口登记本旁的守门人，登记本自动显字并完成验券，瞳孔为黑色袋口。"
     },
     {
-      "mention": "睡衣大爷",
-      "entity_id": "pajama_elder_ch006",
+      "mention": "卖灰卡的女人",
+      "entity_id": "grey_card_vendor_ch008",
       "entity_type": "角色",
-      "confidence": 0.72,
-      "basis": "上一章住户，本章继续抱怨夜间检查和垃圾袋朝向，姓名未明但身份连续。"
+      "confidence": 0.84,
+      "basis": "主动拦下周拣，出售错贴低危标签灰卡，解释证据、替死和未完成归属的买方需求。"
     },
     {
-      "mention": "抱孩子的女人 / 102女住户",
-      "entity_id": "mother_with_child_ch006",
+      "mention": "袋爷",
+      "entity_id": "daiye",
       "entity_type": "角色",
-      "confidence": 0.75,
-      "basis": "上一章提供门铃线索，本章确认其家在102并提醒丈夫要开门。"
+      "confidence": 0.95,
+      "basis": "黑袋市场估价者，桌角名片直接署名袋爷，识别临潮社区票并给周拣右手开出三十污点券。"
     },
     {
-      "mention": "102门内男人 / 抱孩子女人的丈夫",
-      "entity_id": "husband_102_ch007",
-      "entity_type": "角色",
-      "confidence": 0.67,
-      "basis": "102门内短暂出声并试图开门，姓名未明，按装饰住户处理。"
+      "mention": "污点券",
+      "entity_id": "stain_coupon",
+      "entity_type": "物品",
+      "confidence": 0.92,
+      "basis": "黑袋市场通用估价与交易单位，一污点、五污点、十污点券均被展示。"
     },
     {
-      "mention": "103独居老人",
-      "entity_id": "elder_103_ch007",
-      "entity_type": "角色",
-      "confidence": 0.62,
-      "basis": "许灯称103为独居老人，门后有咳嗽声但未开门，姓名未明。"
+      "mention": "错贴低危标签灰卡 / 低危复核件",
+      "entity_id": "mislabelled_low_risk_grey_card_ch008",
+      "entity_type": "物品",
+      "confidence": 0.88,
+      "basis": "灰卡表面写低危复核件，底下渗出曾经是人，被卖灰卡女人标价为可抵三张污点券。"
+    },
+    {
+      "mention": "货品预估单 / YH-0713右手预估单",
+      "entity_id": "yh0713_right_hand_estimate_ch008",
+      "entity_type": "物品",
+      "confidence": 0.91,
+      "basis": "袋爷拿出的黑纸，写明名称YH-0713右手、类别错误分类物、建议收购价三十污点券、原持有人待复核。"
     }
   ],
   "warnings": [
     {
       "code": "index_unavailable",
-      "message": "索引脚本因运行环境缺少pydantic无法执行；本章消歧基于state.json、上一章artifacts与正文上下文。"
+      "message": "索引脚本因运行环境缺少pydantic无法执行；本章消歧基于state.json、上一章summary/artifacts与正文上下文。"
     },
     {
-      "code": "medium_confidence_entity",
-      "entity_id": "husband_102_ch007",
-      "message": "102门内男人无姓名，仅短暂参与规则5开门确认场景，按中置信度装饰人物处理。"
+      "code": "new_entity_auto_accepted",
+      "entity_id": "red_vest_gatekeeper_ch008",
+      "message": "红马甲大爷为本章新出场入口守门角色，正文特征明确，置信度>0.8自动采用。"
     },
     {
-      "code": "medium_confidence_entity",
-      "entity_id": "elder_103_ch007",
-      "message": "103独居老人仅由登记信息和咳嗽声确认，按中置信度装饰人物处理。"
+      "code": "new_entity_auto_accepted",
+      "entity_id": "grey_card_vendor_ch008",
+      "message": "卖灰卡女人为本章新出场摊主，功能明确，置信度>0.8自动采用。"
     }
   ]
 }

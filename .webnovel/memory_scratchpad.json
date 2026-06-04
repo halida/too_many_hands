@@ -814,12 +814,12 @@
       "payload": {
         "old_value": "YH-0713同时被第三袋旧标签标为处置对象，并在工单App中出现回收完成记录"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "state_change:zhoujian:identity.system_status:4"
       ],
-      "updated_at": "2026-06-04T10:12:40"
+      "updated_at": "2026-06-04T15:23:58"
     },
     {
       "id": "mem-character_state-e8ea726af8685084",
@@ -2021,12 +2021,12 @@
       "payload": {
         "old_value": "临潮社区7栋2单元楼道"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 7,
       "evidence": [
         "state_change:zhoujian:location.current:7"
       ],
-      "updated_at": "2026-06-04T14:44:45"
+      "updated_at": "2026-06-04T15:23:58"
     },
     {
       "id": "mem-character_state-f820349bda0ce594",
@@ -2038,12 +2038,12 @@
       "payload": {
         "old_value": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 7,
       "evidence": [
         "state_change:zhoujian:task.current:7"
       ],
-      "updated_at": "2026-06-04T14:44:45"
+      "updated_at": "2026-06-04T15:23:58"
     },
     {
       "id": "mem-character_state-7c5a61c2a0c6e675",
@@ -2055,12 +2055,12 @@
       "payload": {
         "old_value": "拾荒手缺指位置持续发麻；看见“收件人：YH-0713”后右掌再次发麻"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 7,
       "evidence": [
         "state_change:zhoujian:physical_condition.right_hand:7"
       ],
-      "updated_at": "2026-06-04T14:44:45"
+      "updated_at": "2026-06-04T15:23:58"
     },
     {
       "id": "mem-character_state-31deca5cd4137412",
@@ -2106,12 +2106,12 @@
       "payload": {
         "old_value": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 7,
       "evidence": [
         "state_change:shihuangshou:condition.aftereffect:7"
       ],
-      "updated_at": "2026-06-04T14:44:45"
+      "updated_at": "2026-06-04T15:23:58"
     },
     {
       "id": "mem-character_state-7315a784a2a70443",
@@ -2175,12 +2175,12 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 7,
       "evidence": [
         "entity_new:zhoujian:7"
       ],
-      "updated_at": "2026-06-04T14:44:46"
+      "updated_at": "2026-06-04T15:23:58"
     },
     {
       "id": "mem-character_state-81c22b98c57b7442",
@@ -2193,12 +2193,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 7,
       "evidence": [
         "entity_new:xudeng:7"
       ],
-      "updated_at": "2026-06-04T14:44:46"
+      "updated_at": "2026-06-04T15:23:58"
     },
     {
       "id": "mem-character_state-00373d072b5f0ed2",
@@ -2415,6 +2415,339 @@
         "entity_new:elder_103_ch007:7"
       ],
       "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-2f1a8e0d1330a03b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "location.current",
+      "value": "南桥路旧分类宣传站地下黑袋市场",
+      "payload": {
+        "old_value": "临潮社区7栋2单元一楼走廊"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:zhoujian:location.current:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-1b21542a790db8eb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "task.current",
+      "value": "已进入南桥路旧分类宣传站地下黑袋市场；确认入场券来自临潮社区，袋爷将YH-0713右手估价为三十污点券并提示原持有人待复核",
+      "payload": {
+        "old_value": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:zhoujian:task.current:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-90d87e857f7dbcfb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "identity.system_status",
+      "value": "白班待复核状态被黑袋市场转化为货品归属漏洞；袋爷声称从周拣变成待复核那天起，YH-0713右手就不一定归他",
+      "payload": {
+        "old_value": "白班工牌扫描显示人员状态待复核；若亮出夜间记录，可能被白班流程认定为流程异常对象并送入复核"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:zhoujian:identity.system_status:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-214023a23b8e0fbd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "value": "右掌袋口状黑斑在黑袋市场中被袋口与污点券吸引，疼痛加重并在章末张开一点；被袋爷列为错误分类物YH-0713右手",
+      "payload": {
+        "old_value": "右掌承受拾荒手处理黑油和抠除袋底黑标的反噬，拾荒手缺指旁新增约半个指节的袋口状黑斑，疼痛明显但暂可使用"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.right_hand:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-28c6331d1f45e012",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "inventory.evidence.yh0713_right_hand_estimate",
+      "value": "YH-0713右手货品预估单：类别错误分类物，附带拾手来源未明、官方处置人员身份冲突、回收完成记录残留，建议收购价三十污点券，原持有人待复核",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:zhoujian:inventory.evidence.yh0713_right_hand_estimate:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-0829cd44cda6b8fc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_night_market_ticket_ch007",
+      "field": "status",
+      "value": "已在南桥路旧分类宣传站入口验券通过；票源被袋爷识别为临潮社区的票，袋口朝下、三户待回收、一户藏标",
+      "payload": {
+        "old_value": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:black_bag_night_market_ticket_ch007:status:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-9849a8619c8f4817",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_market",
+      "field": "known_rules",
+      "value": "入场物不得为空；错误分类物优先交易；正确封存物仅展示不估价；场内禁止抢货、无价回收、当场归还；离场前确认自己仍归自己所有；未经估价不得留影",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:black_bag_market:known_rules:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-27edb02e408f03f3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_market",
+      "field": "pricing_logic",
+      "value": "黑袋市场用污点券给分类错误、记录缺口和归属漏洞定价；正确封存因有人签字价值低，错标低危、未完成归属、能隔绝调度的东西更值钱",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:black_bag_market:pricing_logic:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-398250da7c505f46",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "condition.aftereffect",
+      "value": "在黑袋市场中被识别为拾手污染新鲜、半个指节袋口斑；右手黑斑受污点券和袋口牵引，疼痛加重并有张开趋势",
+      "payload": {
+        "old_value": "处理102黑油与106袋底黑标后缺指边缘渗黑油并新增袋口状黑斑，污染范围约半个指节；暂时仍可使用"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:shihuangshou:condition.aftereffect:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-5027e3b5a38584c3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "first_seen",
+      "value": "周拣",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:zhoujian:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-62cd6243e325326f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "first_seen",
+      "value": "许灯",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:xudeng:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-b56f7f2b03a150a2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_market",
+      "field": "first_seen",
+      "value": "黑袋市场",
+      "payload": {
+        "tier": "重要",
+        "type": "势力"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:black_bag_market:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-233d88618dda1b44",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "nanqiao_old_sorting_station_market",
+      "field": "first_seen",
+      "value": "南桥路旧分类宣传站地下通道",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:nanqiao_old_sorting_station_market:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-9229833fe44bb2f9",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "red_vest_gatekeeper_ch008",
+      "field": "first_seen",
+      "value": "红马甲大爷",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:red_vest_gatekeeper_ch008:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-0b2e9d2cda6945d8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "grey_card_vendor_ch008",
+      "field": "first_seen",
+      "value": "卖灰卡的女人",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:grey_card_vendor_ch008:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-5eedf90f4cf535e6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "daiye",
+      "field": "first_seen",
+      "value": "袋爷",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:daiye:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-c8537a026e28fd40",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "stain_coupon",
+      "field": "first_seen",
+      "value": "污点券",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:stain_coupon:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-60ae2c3b317f6de3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mislabelled_low_risk_grey_card_ch008",
+      "field": "first_seen",
+      "value": "错贴低危标签灰卡",
+      "payload": {
+        "tier": "装饰",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:mislabelled_low_risk_grey_card_ch008:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-0f925619421b577c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "yh0713_right_hand_estimate_ch008",
+      "field": "first_seen",
+      "value": "YH-0713右手货品预估单",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "entity_new:yh0713_right_hand_estimate_ch008:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
     }
   ],
   "story_facts": [],
@@ -2778,6 +3111,78 @@
         "memory_facts:world_rule:7"
       ],
       "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-world_rule-7975dcebfc76b3b8",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "黑市伪装/系统夹缝",
+      "field": "world_rule_revealed",
+      "value": "黑袋市场伪装在白班合法旧物循环早市公告下，夜间系统无记录；入场后不受工单兜底，耳机通讯会出现断线与时间错位。",
+      "payload": {
+        "scope": "南桥路旧分类宣传站地下通道",
+        "rule_text": "黑袋市场伪装在白班合法旧物循环早市公告下，夜间系统无记录；入场后不受工单兜底，耳机通讯会出现断线与时间错位。"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:world_rule:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-world_rule-77d5dde3a3cc5f3b",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "市场入场与交易规则",
+      "field": "world_rule_revealed",
+      "value": "黑袋市场入场规则包括：入场物不得为空；错误分类物优先交易；正确封存物仅作展示不予估价；场内禁止抢货、无价回收、当场归还；离场前需确认自己仍归自己所有。",
+      "payload": {
+        "scope": "黑袋市场登记本入场须知",
+        "rule_text": "黑袋市场入场规则包括：入场物不得为空；错误分类物优先交易；正确封存物仅作展示不予估价；场内禁止抢货、无价回收、当场归还；离场前需确认自己仍归自己所有。"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:world_rule:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-world_rule-81971c97be223e20",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "黑市估价体系",
+      "field": "world_rule_revealed",
+      "value": "黑袋市场以污点券估价污染残留与分类缺口；正确封存因为有人签字只值一污点，错贴低危但曾经是人的灰卡可值五污点，缺口越多越能钻空子，因此错误分类比正确分类更值钱。",
+      "payload": {
+        "scope": "污点券、灰卡、封存编号残页等交易物",
+        "rule_text": "黑袋市场以污点券估价污染残留与分类缺口；正确封存因为有人签字只值一污点，错贴低危但曾经是人的灰卡可值五污点，缺口越多越能钻空子，因此错误分类比正确分类更值钱。"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:world_rule:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-world_rule-5bd85d3d44f7a7b8",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "反取证规则",
+      "field": "world_rule_revealed",
+      "value": "黑袋市场禁止未经估价留影，周拣手机自动黑屏并显示场内物品未经估价不得留影，说明未估价物无法被正常取证。",
+      "payload": {
+        "scope": "黑袋市场场内物品与手机拍摄",
+        "rule_text": "黑袋市场禁止未经估价留影，周拣手机自动黑屏并显示场内物品未经估价不得留影，说明未估价物无法被正常取证。"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:world_rule:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
     }
   ],
   "timeline": [],
@@ -3201,6 +3606,66 @@
         "memory_facts:open_loop:7"
       ],
       "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-open_loop-0be1fbb0590b3537",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "袋爷指出预估单上的原持有人是待复核，并说从周拣变成待复核那天起，YH-0713右手就不一定归他所有。",
+      "field": "status",
+      "value": "袋爷指出预估单上的原持有人是待复核，并说从周拣变成待复核那天起，YH-0713右手就不一定归他所有。",
+      "payload": {
+        "urgency": 100.0,
+        "planted_chapter": 8,
+        "expected_payoff": "后续需解决YH-0713右手所有权与待复核状态，否则拾荒手可能被交易或脱离周拣。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:open_loop:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-open_loop-31ca5349842698b0",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "袋爷能准确识别临潮社区票、三户待回收一户藏标，以及周拣右手的拾手污染、官方工号绑定和回收完成记录冲突，却宣称市场不问来路。",
+      "field": "status",
+      "value": "袋爷能准确识别临潮社区票、三户待回收一户藏标，以及周拣右手的拾手污染、官方工号绑定和回收完成记录冲突，却宣称市场不问来路。",
+      "payload": {
+        "urgency": 80.0,
+        "planted_chapter": 8,
+        "expected_payoff": "后续追查黑袋商人与夜间环卫记录之间的信息泄漏渠道。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:open_loop:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-open_loop-bccee52a8d10dbc0",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "黑袋市场入口旧电子钟显示13:57，许灯称白班公告早市快收摊，而周拣刚下楼却已断线两小时四十七分。",
+      "field": "status",
+      "value": "黑袋市场入口旧电子钟显示13:57，许灯称白班公告早市快收摊，而周拣刚下楼却已断线两小时四十七分。",
+      "payload": {
+        "urgency": 90.0,
+        "planted_chapter": 8,
+        "expected_payoff": "下一章需处理13:57到两点收摊之间的离场或交易倒计时。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:open_loop:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
     }
   ],
   "reader_promises": [
@@ -3221,12 +3686,30 @@
         "memory_facts:reader_promise:7"
       ],
       "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-reader_promise-967682ffe2962bac",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "公共废纸篓笑声和黑袋标记背后的观察者线索推进到黑袋市场实体场景，袋爷能准确说出临潮社区票的三户待回收、一户藏标。",
+      "field": "promise",
+      "value": "公共废纸篓笑声和黑袋标记背后的观察者线索推进到黑袋市场实体场景，袋爷能准确说出临潮社区票的三户待回收、一户藏标。",
+      "payload": {
+        "promise_type": "promise_paid_off",
+        "target": "black_bag_market_mark"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:reader_promise:8"
+      ],
+      "updated_at": "2026-06-04T15:23:58"
     }
   ],
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-06-04T14:44:46",
-    "total_items": 180
+    "last_updated": "2026-06-04T15:23:58",
+    "total_items": 207
   }
 }

@@ -1,73 +1,73 @@
 {
   "planned_nodes": [
     {
-      "node_id": "ch007-node-01",
-      "description": "承接防火门后的黑线与延伸工单，周拣在许灯提醒下选择接收，加载临潮社区7栋2单元夜间楼道清洁临时规则",
+      "node_id": "ch008-node-01",
+      "description": "承接黑袋夜市入场券推荐YH-0713右手的钩子，周拣在许灯提醒下确认白班系统查不到黑袋市场，只能从南桥路旧分类宣传站地下通道入口追查。",
       "status": "covered",
-      "evidence_lines": [3, 65]
+      "evidence_lines": [3, 99]
     },
     {
-      "node_id": "ch007-node-02",
-      "description": "周拣进入防火门后的一楼走廊，App显示101、102、103、106为异常户，未完成投放4户并启动三分钟待回收倒计时",
+      "node_id": "ch008-node-02",
+      "description": "周拣抵达旧分类宣传站，志愿者登记本自动显字并验券通过，揭示黑袋市场入场规则：入场物不得为空、错误分类物优先交易、离场前确认自己仍归自己所有。",
       "status": "covered",
-      "evidence_lines": [101, 135]
+      "evidence_lines": [101, 189]
     },
     {
-      "node_id": "ch007-node-03",
-      "description": "周拣用拾荒手处理101空置户黑袋，确认规则按户数而非住人计算，未完成投放降至3户",
+      "node_id": "ch008-node-03",
+      "description": "进入地下通道后发生时间断线，两小时四十七分被压缩成刚下楼，场内摊位公开交易污染残留、污点券、错误标签与未完成归属。",
       "status": "covered",
-      "evidence_lines": [171, 239]
+      "evidence_lines": [191, 275]
     },
     {
-      "node_id": "ch007-node-04",
-      "description": "102住户即将开门时，周拣利用规则5措辞、移动垃圾袋半寸并以工牌背面规避身份确认，阻断黑油贴入门缝",
+      "node_id": "ch008-node-04",
+      "description": "卖灰卡女人展示错贴低危标签的灰卡，说明白班低危与夜间未改之间的缺口可被买卖，错误分类比正确封存更值钱。",
       "status": "covered",
-      "evidence_lines": [241, 359]
+      "evidence_lines": [277, 307]
     },
     {
-      "node_id": "ch007-node-05",
-      "description": "103没有投垃圾也被判未完成，周拣用公共废纸篓广告纸临时构造投放物并袋口朝下，使未完成投放降至1户",
+      "node_id": "ch008-node-05",
+      "description": "袋爷出场接待周拣，确认黑色入场券来自临潮社区，三户待回收一户藏标，并用污点券解释正确分类、错标低危的不同价格逻辑。",
       "status": "covered",
-      "evidence_lines": [361, 405]
+      "evidence_lines": [313, 421]
     },
     {
-      "node_id": "ch007-node-06",
-      "description": "106袋口本来朝下却仍异常，周拣识破袋底外来黑袋标记，强行抠除标记并使本层状态变为暂不回收",
+      "node_id": "ch008-node-06",
+      "description": "袋爷诱导周拣给右手估价，明确券不值钱，券带来的被推荐右手值钱，暴露市场能把官方工号绑定且回收记录冲突的拾手污染身体部位作为货品。",
       "status": "covered",
-      "evidence_lines": [407, 557]
+      "evidence_lines": [423, 505]
     },
     {
-      "node_id": "ch007-node-07",
-      "description": "106门缝滑出黑袋夜市临时入场券，推荐入场物指向YH-0713右手，形成下一阶段黑袋夜市钩子",
+      "node_id": "ch008-node-07",
+      "description": "袋爷开出三十污点券并指出周拣成为待复核后右手不一定归他所有，旧电子钟显示13:57，形成归属危机钩子。",
       "status": "covered",
-      "evidence_lines": [559, 611]
+      "evidence_lines": [507, 571]
     }
   ],
   "covered_nodes": [
-    "ch007-node-01",
-    "ch007-node-02",
-    "ch007-node-03",
-    "ch007-node-04",
-    "ch007-node-05",
-    "ch007-node-06",
-    "ch007-node-07"
+    "ch008-node-01",
+    "ch008-node-02",
+    "ch008-node-03",
+    "ch008-node-04",
+    "ch008-node-05",
+    "ch008-node-06",
+    "ch008-node-07"
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "node_id": "ch007-extra-01",
-      "description": "敲门手在袖口中只敲一声提醒周拣门后还有门，但周拣压住袖口决定不用它，延续异常手自主性风险",
-      "evidence_lines": [87, 99]
+      "node_id": "ch008-extra-01",
+      "description": "旧分类宣传站白天是合法早市、夜间系统却无记录，暗示黑袋市场伪装在白班合法公告下并绕开夜间兜底。",
+      "evidence_lines": [41, 69]
     },
     {
-      "node_id": "ch007-extra-02",
-      "description": "马管理员看不见临时规则纸但能看见垃圾袋异动，确认普通人对规则文本与异常实体的可见性存在差异",
-      "evidence_lines": [71, 77, 199, 207]
+      "node_id": "ch008-extra-02",
+      "description": "场内禁止未经估价留影，周拣手机自动黑屏并弹出提示，说明黑袋市场有反取证规则。",
+      "evidence_lines": [259, 271]
     },
     {
-      "node_id": "ch007-extra-03",
-      "description": "公共废纸篓在恢复正常后发出类似塑料袋被攥的笑声，暗示黑袋夜市或标记源头仍在观察周拣",
-      "evidence_lines": [583, 589]
+      "node_id": "ch008-extra-03",
+      "description": "袋爷能感知耳机调度并表示通讯不值钱、能让调度听不见的东西才值钱，强化市场对信息隔绝物的定价体系。",
+      "evidence_lines": [437, 447]
     }
   ]
 }

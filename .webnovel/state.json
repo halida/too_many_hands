@@ -32,9 +32,9 @@
     "cultivation_subtiers": "每级按污染扩散范围、规则强度、可回收性划分低/中/高危"
   },
   "progress": {
-    "current_chapter": 7,
-    "total_words": 28010,
-    "last_updated": "2026-06-04 14:44:45",
+    "current_chapter": 8,
+    "total_words": 32465,
+    "last_updated": "2026-06-04 15:23:58",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -51,7 +51,8 @@
       "4": "chapter_committed",
       "5": "chapter_committed",
       "6": "chapter_committed",
-      "7": "chapter_committed"
+      "7": "chapter_committed",
+      "8": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -62,7 +63,7 @@
       "bottleneck": ""
     },
     "location": {
-      "current": "临潮社区7栋2单元一楼走廊",
+      "current": "南桥路旧分类宣传站地下黑袋市场",
       "last_chapter": 0
     },
     "golden_finger": {
@@ -79,22 +80,23 @@
     "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
     "identity": {
       "work_id": "YH-0713",
-      "system_status": "白班工牌扫描显示人员状态待复核；若亮出夜间记录，可能被白班流程认定为流程异常对象并送入复核",
+      "system_status": "白班待复核状态被黑袋市场转化为货品归属漏洞；袋爷声称从周拣变成待复核那天起，YH-0713右手就不一定归他",
       "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
     },
     "task": {
-      "current": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的"
+      "current": "已进入南桥路旧分类宣传站地下黑袋市场；确认入场券来自临潮社区，袋爷将YH-0713右手估价为三十污点券并提示原持有人待复核"
     },
     "ability_usage": {
       "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
     },
     "physical_condition": {
       "left_eye": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住",
-      "right_hand": "右掌承受拾荒手处理黑油和抠除袋底黑标的反噬，拾荒手缺指旁新增约半个指节的袋口状黑斑，疼痛明显但暂可使用"
+      "right_hand": "右掌袋口状黑斑在黑袋市场中被袋口与污点券吸引，疼痛加重并在章末张开一点；被袋爷列为错误分类物YH-0713右手"
     },
     "inventory": {
       "evidence": {
-        "black_bag_night_market_ticket": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手"
+        "black_bag_night_market_ticket": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手",
+        "yh0713_right_hand_estimate": "YH-0713右手货品预估单：类别错误分类物，附带拾手来源未明、官方处置人员身份冲突、回收完成记录残留，建议收购价三十污点券，原持有人待复核"
       }
     }
   },
@@ -113,11 +115,11 @@
   "review_checkpoints": [],
   "chapter_meta": {},
   "strand_tracker": {
-    "last_quest_chapter": 7,
+    "last_quest_chapter": 8,
     "last_fire_chapter": 0,
     "last_constellation_chapter": 0,
     "current_dominant": "quest",
-    "chapters_since_switch": 6,
+    "chapters_since_switch": 7,
     "history": [
       {
         "chapter": 2,
@@ -142,6 +144,10 @@
       {
         "chapter": 7,
         "dominant": "quest"
+      },
+      {
+        "chapter": 8,
+        "dominant": "quest"
       }
     ]
   },
@@ -150,21 +156,21 @@
       "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
       "identity": {
         "work_id": "YH-0713",
-        "system_status": "白班工牌扫描显示人员状态待复核；若亮出夜间记录，可能被白班流程认定为流程异常对象并送入复核",
+        "system_status": "白班待复核状态被黑袋市场转化为货品归属漏洞；袋爷声称从周拣变成待复核那天起，YH-0713右手就不一定归他",
         "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
       },
       "location": {
-        "current": "临潮社区7栋2单元一楼走廊"
+        "current": "南桥路旧分类宣传站地下黑袋市场"
       },
       "task": {
-        "current": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的"
+        "current": "已进入南桥路旧分类宣传站地下黑袋市场；确认入场券来自临潮社区，袋爷将YH-0713右手估价为三十污点券并提示原持有人待复核"
       },
       "ability_usage": {
         "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
       },
       "physical_condition": {
         "left_eye": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住",
-        "right_hand": "右掌承受拾荒手处理黑油和抠除袋底黑标的反噬，拾荒手缺指旁新增约半个指节的袋口状黑斑，疼痛明显但暂可使用"
+        "right_hand": "右掌袋口状黑斑在黑袋市场中被袋口与污点券吸引，疼痛加重并在章末张开一点；被袋爷列为错误分类物YH-0713右手"
       },
       "golden_finger": {
         "skills": [
@@ -175,7 +181,8 @@
       },
       "inventory": {
         "evidence": {
-          "black_bag_night_market_ticket": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手"
+          "black_bag_night_market_ticket": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手",
+          "yh0713_right_hand_estimate": "YH-0713右手货品预估单：类别错误分类物，附带拾手来源未明、官方处置人员身份冲突、回收完成记录残留，建议收购价三十污点券，原持有人待复核"
         }
       }
     },
@@ -206,7 +213,7 @@
     },
     "shihuangshou": {
       "condition": {
-        "aftereffect": "处理102黑油与106袋底黑标后缺指边缘渗黑油并新增袋口状黑斑，污染范围约半个指节；暂时仍可使用",
+        "aftereffect": "在黑袋市场中被识别为拾手污染新鲜、半个指节袋口斑；右手黑斑受污点券和袋口牵引，疼痛加重并有张开趋势",
         "observed_by": "小满可直接看见拾荒手并指出其食指缺损"
       }
     },
@@ -265,6 +272,13 @@
     },
     "linchao_community_building7_unit2": {
       "anomaly_status": "一楼夜间楼道清洁异常暂时解除，未完成投放归零；仍残留黑袋夜市监视笑声与入场券线索"
+    },
+    "black_bag_night_market_ticket_ch007": {
+      "status": "已在南桥路旧分类宣传站入口验券通过；票源被袋爷识别为临潮社区的票，袋口朝下、三户待回收、一户藏标"
+    },
+    "black_bag_market": {
+      "known_rules": "入场物不得为空；错误分类物优先交易；正确封存物仅展示不估价；场内禁止抢货、无价回收、当场归还；离场前确认自己仍归自己所有；未经估价不得留影",
+      "pricing_logic": "黑袋市场用污点券给分类错误、记录缺口和归属漏洞定价；正确封存因有人签字价值低，错标低危、未完成归属、能隔绝调度的东西更值钱"
     }
   }
 }

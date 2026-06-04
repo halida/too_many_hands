@@ -1,0 +1,930 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 8,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_008.json",
+    "review": "chapter_008.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      {
+        "node_id": "ch008-node-01",
+        "description": "承接黑袋夜市入场券推荐YH-0713右手的钩子，周拣在许灯提醒下确认白班系统查不到黑袋市场，只能从南桥路旧分类宣传站地下通道入口追查。",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          99
+        ]
+      },
+      {
+        "node_id": "ch008-node-02",
+        "description": "周拣抵达旧分类宣传站，志愿者登记本自动显字并验券通过，揭示黑袋市场入场规则：入场物不得为空、错误分类物优先交易、离场前确认自己仍归自己所有。",
+        "status": "covered",
+        "evidence_lines": [
+          101,
+          189
+        ]
+      },
+      {
+        "node_id": "ch008-node-03",
+        "description": "进入地下通道后发生时间断线，两小时四十七分被压缩成刚下楼，场内摊位公开交易污染残留、污点券、错误标签与未完成归属。",
+        "status": "covered",
+        "evidence_lines": [
+          191,
+          275
+        ]
+      },
+      {
+        "node_id": "ch008-node-04",
+        "description": "卖灰卡女人展示错贴低危标签的灰卡，说明白班低危与夜间未改之间的缺口可被买卖，错误分类比正确封存更值钱。",
+        "status": "covered",
+        "evidence_lines": [
+          277,
+          307
+        ]
+      },
+      {
+        "node_id": "ch008-node-05",
+        "description": "袋爷出场接待周拣，确认黑色入场券来自临潮社区，三户待回收一户藏标，并用污点券解释正确分类、错标低危的不同价格逻辑。",
+        "status": "covered",
+        "evidence_lines": [
+          313,
+          421
+        ]
+      },
+      {
+        "node_id": "ch008-node-06",
+        "description": "袋爷诱导周拣给右手估价，明确券不值钱，券带来的被推荐右手值钱，暴露市场能把官方工号绑定且回收记录冲突的拾手污染身体部位作为货品。",
+        "status": "covered",
+        "evidence_lines": [
+          423,
+          505
+        ]
+      },
+      {
+        "node_id": "ch008-node-07",
+        "description": "袋爷开出三十污点券并指出周拣成为待复核后右手不一定归他所有，旧电子钟显示13:57，形成归属危机钩子。",
+        "status": "covered",
+        "evidence_lines": [
+          507,
+          571
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch008-node-01",
+      "ch008-node-02",
+      "ch008-node-03",
+      "ch008-node-04",
+      "ch008-node-05",
+      "ch008-node-06",
+      "ch008-node-07"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch008-extra-01",
+        "description": "旧分类宣传站白天是合法早市、夜间系统却无记录，暗示黑袋市场伪装在白班合法公告下并绕开夜间兜底。",
+        "evidence_lines": [
+          41,
+          69
+        ]
+      },
+      {
+        "node_id": "ch008-extra-02",
+        "description": "场内禁止未经估价留影，周拣手机自动黑屏并弹出提示，说明黑袋市场有反取证规则。",
+        "evidence_lines": [
+          259,
+          271
+        ]
+      },
+      {
+        "node_id": "ch008-extra-03",
+        "description": "袋爷能感知耳机调度并表示通讯不值钱、能让调度听不见的东西才值钱，强化市场对信息隔绝物的定价体系。",
+        "evidence_lines": [
+          437,
+          447
+        ]
+      }
+    ]
+  },
+  "review_result": {
+    "blocking_count": 0,
+    "issues": [],
+    "summary": "0个问题：0个阻断，0个高优"
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      {
+        "node_id": "ch008-node-01",
+        "description": "承接黑袋夜市入场券推荐YH-0713右手的钩子，周拣在许灯提醒下确认白班系统查不到黑袋市场，只能从南桥路旧分类宣传站地下通道入口追查。",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          99
+        ]
+      },
+      {
+        "node_id": "ch008-node-02",
+        "description": "周拣抵达旧分类宣传站，志愿者登记本自动显字并验券通过，揭示黑袋市场入场规则：入场物不得为空、错误分类物优先交易、离场前确认自己仍归自己所有。",
+        "status": "covered",
+        "evidence_lines": [
+          101,
+          189
+        ]
+      },
+      {
+        "node_id": "ch008-node-03",
+        "description": "进入地下通道后发生时间断线，两小时四十七分被压缩成刚下楼，场内摊位公开交易污染残留、污点券、错误标签与未完成归属。",
+        "status": "covered",
+        "evidence_lines": [
+          191,
+          275
+        ]
+      },
+      {
+        "node_id": "ch008-node-04",
+        "description": "卖灰卡女人展示错贴低危标签的灰卡，说明白班低危与夜间未改之间的缺口可被买卖，错误分类比正确封存更值钱。",
+        "status": "covered",
+        "evidence_lines": [
+          277,
+          307
+        ]
+      },
+      {
+        "node_id": "ch008-node-05",
+        "description": "袋爷出场接待周拣，确认黑色入场券来自临潮社区，三户待回收一户藏标，并用污点券解释正确分类、错标低危的不同价格逻辑。",
+        "status": "covered",
+        "evidence_lines": [
+          313,
+          421
+        ]
+      },
+      {
+        "node_id": "ch008-node-06",
+        "description": "袋爷诱导周拣给右手估价，明确券不值钱，券带来的被推荐右手值钱，暴露市场能把官方工号绑定且回收记录冲突的拾手污染身体部位作为货品。",
+        "status": "covered",
+        "evidence_lines": [
+          423,
+          505
+        ]
+      },
+      {
+        "node_id": "ch008-node-07",
+        "description": "袋爷开出三十污点券并指出周拣成为待复核后右手不一定归他所有，旧电子钟显示13:57，形成归属危机钩子。",
+        "status": "covered",
+        "evidence_lines": [
+          507,
+          571
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch008-node-01",
+      "ch008-node-02",
+      "ch008-node-03",
+      "ch008-node-04",
+      "ch008-node-05",
+      "ch008-node-06",
+      "ch008-node-07"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch008-extra-01",
+        "description": "旧分类宣传站白天是合法早市、夜间系统却无记录，暗示黑袋市场伪装在白班合法公告下并绕开夜间兜底。",
+        "evidence_lines": [
+          41,
+          69
+        ]
+      },
+      {
+        "node_id": "ch008-extra-02",
+        "description": "场内禁止未经估价留影，周拣手机自动黑屏并弹出提示，说明黑袋市场有反取证规则。",
+        "evidence_lines": [
+          259,
+          271
+        ]
+      },
+      {
+        "node_id": "ch008-extra-03",
+        "description": "袋爷能感知耳机调度并表示通讯不值钱、能让调度听不见的东西才值钱，强化市场对信息隔绝物的定价体系。",
+        "evidence_lines": [
+          437,
+          447
+        ]
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "pending": [],
+    "accepted": [
+      {
+        "mention": "周拣 / YH-0713",
+        "entity_id": "zhoujian",
+        "entity_type": "角色",
+        "confidence": 0.99,
+        "basis": "本章主视角人物，携黑袋夜市入场券进入市场，右手被袋爷估价为YH-0713右手。"
+      },
+      {
+        "mention": "许灯",
+        "entity_id": "xudeng",
+        "entity_type": "角色",
+        "confidence": 0.98,
+        "basis": "在后院提醒周拣黑市风险，并通过耳机跟进南桥路旧分类宣传站与市场断线情况。"
+      },
+      {
+        "mention": "拾荒手 / 右手 / 被推荐的右手",
+        "entity_id": "shihuangshou",
+        "entity_type": "物品",
+        "confidence": 0.96,
+        "basis": "周拣手套内黑斑、缺指与拾手污染被袋爷识别，右手被列为错误分类物货品。"
+      },
+      {
+        "mention": "黑袋夜市临时入场券 / 黑色入场券",
+        "entity_id": "black_bag_night_market_ticket_ch007",
+        "entity_type": "物品",
+        "confidence": 0.95,
+        "basis": "上一章获得的证物，本章用于进入南桥路地下黑袋市场并被登记本验券通过。"
+      },
+      {
+        "mention": "黑袋市场 / 黑袋夜市 / 黑袋商人",
+        "entity_id": "black_bag_market",
+        "entity_type": "势力",
+        "confidence": 0.9,
+        "basis": "本章核心交易场，经营错误分类物、污染残留、污点券和归属缺口；与前章黑袋标记指向一致。"
+      },
+      {
+        "mention": "黑袋标记 / 袋口朝下图案",
+        "entity_id": "black_bag_market_mark",
+        "entity_type": "势力",
+        "confidence": 0.86,
+        "basis": "入场券、棚顶袋口、污点券与秤盘黑袋均使用袋口朝下图案，延续黑袋市场标识。"
+      },
+      {
+        "mention": "南桥路旧分类宣传站地下通道 / 旧物循环早市",
+        "entity_id": "nanqiao_old_sorting_station_market",
+        "entity_type": "地点",
+        "confidence": 0.94,
+        "basis": "白班公告中的合法早市地点，地下通道内实际为黑袋市场交易场。"
+      },
+      {
+        "mention": "红马甲大爷 / 旧物循环志愿者",
+        "entity_id": "red_vest_gatekeeper_ch008",
+        "entity_type": "角色",
+        "confidence": 0.82,
+        "basis": "旧分类宣传站入口登记本旁的守门人，登记本自动显字并完成验券，瞳孔为黑色袋口。"
+      },
+      {
+        "mention": "卖灰卡的女人",
+        "entity_id": "grey_card_vendor_ch008",
+        "entity_type": "角色",
+        "confidence": 0.84,
+        "basis": "主动拦下周拣，出售错贴低危标签灰卡，解释证据、替死和未完成归属的买方需求。"
+      },
+      {
+        "mention": "袋爷",
+        "entity_id": "daiye",
+        "entity_type": "角色",
+        "confidence": 0.95,
+        "basis": "黑袋市场估价者，桌角名片直接署名袋爷，识别临潮社区票并给周拣右手开出三十污点券。"
+      },
+      {
+        "mention": "污点券",
+        "entity_id": "stain_coupon",
+        "entity_type": "物品",
+        "confidence": 0.92,
+        "basis": "黑袋市场通用估价与交易单位，一污点、五污点、十污点券均被展示。"
+      },
+      {
+        "mention": "错贴低危标签灰卡 / 低危复核件",
+        "entity_id": "mislabelled_low_risk_grey_card_ch008",
+        "entity_type": "物品",
+        "confidence": 0.88,
+        "basis": "灰卡表面写低危复核件，底下渗出曾经是人，被卖灰卡女人标价为可抵三张污点券。"
+      },
+      {
+        "mention": "货品预估单 / YH-0713右手预估单",
+        "entity_id": "yh0713_right_hand_estimate_ch008",
+        "entity_type": "物品",
+        "confidence": 0.91,
+        "basis": "袋爷拿出的黑纸，写明名称YH-0713右手、类别错误分类物、建议收购价三十污点券、原持有人待复核。"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "index_unavailable",
+        "message": "索引脚本因运行环境缺少pydantic无法执行；本章消歧基于state.json、上一章summary/artifacts与正文上下文。"
+      },
+      {
+        "code": "new_entity_auto_accepted",
+        "entity_id": "red_vest_gatekeeper_ch008",
+        "message": "红马甲大爷为本章新出场入口守门角色，正文特征明确，置信度>0.8自动采用。"
+      },
+      {
+        "code": "new_entity_auto_accepted",
+        "entity_id": "grey_card_vendor_ch008",
+        "message": "卖灰卡女人为本章新出场摊主，功能明确，置信度>0.8自动采用。"
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "evt-ch008-001",
+      "chapter": 8,
+      "event_type": "open_loop_closed",
+      "subject": "black_bag_night_market_ticket_ch007",
+      "payload": {
+        "content": "上一章黑袋夜市入场券推荐YH-0713右手的钩子在本章兑现为周拣持券进入南桥路旧分类宣传站地下黑袋市场。",
+        "closed_loop": "黑袋夜市入场券推荐入场物为YH-0713右手",
+        "payoff": "入场券被登记本验券通过，市场明确将周拣右手视为可估价的错误分类物。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-002",
+      "chapter": 8,
+      "event_type": "promise_paid_off",
+      "subject": "black_bag_market_mark",
+      "payload": {
+        "content": "公共废纸篓笑声和黑袋标记背后的观察者线索推进到黑袋市场实体场景，袋爷能准确说出临潮社区票的三户待回收、一户藏标。",
+        "paid_off_loop": "黑袋市场或外来标记源头仍在观察周拣",
+        "payoff": "袋爷掌握临潮社区工单细节，证明市场与前章外来交易标记存在直接信息链。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-003",
+      "chapter": 8,
+      "event_type": "world_rule_revealed",
+      "subject": "black_bag_market",
+      "payload": {
+        "rule_content": "黑袋市场伪装在白班合法旧物循环早市公告下，夜间系统无记录；入场后不受工单兜底，耳机通讯会出现断线与时间错位。",
+        "rule_category": "黑市伪装/系统夹缝",
+        "scope": "南桥路旧分类宣传站地下通道"
+      }
+    },
+    {
+      "event_id": "evt-ch008-004",
+      "chapter": 8,
+      "event_type": "world_rule_revealed",
+      "subject": "black_bag_market",
+      "payload": {
+        "rule_content": "黑袋市场入场规则包括：入场物不得为空；错误分类物优先交易；正确封存物仅作展示不予估价；场内禁止抢货、无价回收、当场归还；离场前需确认自己仍归自己所有。",
+        "rule_category": "市场入场与交易规则",
+        "scope": "黑袋市场登记本入场须知"
+      }
+    },
+    {
+      "event_id": "evt-ch008-005",
+      "chapter": 8,
+      "event_type": "world_rule_revealed",
+      "subject": "black_bag_market",
+      "payload": {
+        "rule_content": "黑袋市场以污点券估价污染残留与分类缺口；正确封存因为有人签字只值一污点，错贴低危但曾经是人的灰卡可值五污点，缺口越多越能钻空子，因此错误分类比正确分类更值钱。",
+        "rule_category": "黑市估价体系",
+        "scope": "污点券、灰卡、封存编号残页等交易物"
+      }
+    },
+    {
+      "event_id": "evt-ch008-006",
+      "chapter": 8,
+      "event_type": "world_rule_revealed",
+      "subject": "black_bag_market",
+      "payload": {
+        "rule_content": "黑袋市场禁止未经估价留影，周拣手机自动黑屏并显示场内物品未经估价不得留影，说明未估价物无法被正常取证。",
+        "rule_category": "反取证规则",
+        "scope": "黑袋市场场内物品与手机拍摄"
+      }
+    },
+    {
+      "event_id": "evt-ch008-007",
+      "chapter": 8,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "location.current",
+        "old": "临潮社区7栋2单元一楼走廊",
+        "new": "南桥路旧分类宣传站地下黑袋市场",
+        "evidence": "周拣从夜间环卫处后院出发，进入南桥路旧分类宣传站地下通道，身后台阶消失并置身黑色塑料棚市场。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-008",
+      "chapter": 8,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "task.current",
+        "old": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的",
+        "new": "已进入南桥路旧分类宣传站地下黑袋市场；确认入场券来自临潮社区，袋爷将YH-0713右手估价为三十污点券并提示原持有人待复核",
+        "evidence": "袋爷说临潮社区的票，三户待回收一户藏标；货品预估单写明YH-0713右手建议收购价三十污点券。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-009",
+      "chapter": 8,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "identity.system_status",
+        "old": "白班工牌扫描显示人员状态待复核；若亮出夜间记录，可能被白班流程认定为流程异常对象并送入复核",
+        "new": "白班待复核状态被黑袋市场转化为货品归属漏洞；袋爷声称从周拣变成待复核那天起，YH-0713右手就不一定归他",
+        "evidence": "预估单底部浮出原持有人：待复核，袋爷解释右手不一定归周拣。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-010",
+      "chapter": 8,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "physical_condition.right_hand",
+        "old": "右掌承受拾荒手处理黑油和抠除袋底黑标的反噬，拾荒手缺指旁新增约半个指节的袋口状黑斑，疼痛明显但暂可使用",
+        "new": "右掌袋口状黑斑在黑袋市场中被袋口与污点券吸引，疼痛加重并在章末张开一点；被袋爷列为错误分类物YH-0713右手",
+        "evidence": "棚顶袋口转向右手，黑斑贴紧并疼到腕骨；预估单写类别错误分类物，章末袋口又张开一点。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-011",
+      "chapter": 8,
+      "event_type": "relationship_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "to_entity": "daiye",
+        "relationship_type": "被估价者与黑市估价者/潜在交易对手",
+        "old": null,
+        "new": "袋爷掌握周拣右手污染、官方工号绑定与回收完成记录冲突，试图以三十污点券引诱其出售或抵押右手。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-012",
+      "chapter": 8,
+      "event_type": "artifact_obtained",
+      "subject": "zhoujian",
+      "payload": {
+        "artifact_id": "yh0713_right_hand_estimate_ch008",
+        "name": "YH-0713右手货品预估单",
+        "owner": "zhoujian",
+        "description": "袋爷递出的黑纸预估单，写有名称YH-0713右手、类别错误分类物、附带价值为拾手来源未明、官方处置人员身份冲突、回收完成记录残留，建议收购价三十污点券，原持有人待复核。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-013",
+      "chapter": 8,
+      "event_type": "open_loop_created",
+      "subject": "zhoujian",
+      "payload": {
+        "content": "袋爷指出预估单上的原持有人是待复核，并说从周拣变成待复核那天起，YH-0713右手就不一定归他所有。",
+        "loop_type": "身体归属危机",
+        "unanswered_question": "周拣的待复核身份是否会让他的右手被黑袋市场合法买走，右手归属如何重新确认？",
+        "urgency": 100,
+        "planted_chapter": 8,
+        "expected_payoff": "后续需解决YH-0713右手所有权与待复核状态，否则拾荒手可能被交易或脱离周拣。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-014",
+      "chapter": 8,
+      "event_type": "open_loop_created",
+      "subject": "daiye",
+      "payload": {
+        "content": "袋爷能准确识别临潮社区票、三户待回收一户藏标，以及周拣右手的拾手污染、官方工号绑定和回收完成记录冲突，却宣称市场不问来路。",
+        "loop_type": "黑袋市场情报源",
+        "unanswered_question": "袋爷如何取得夜间工单与周拣身体污染的细节，黑袋市场内部是否有人与夜间环卫系统勾连？",
+        "urgency": 80,
+        "planted_chapter": 8,
+        "expected_payoff": "后续追查黑袋商人与夜间环卫记录之间的信息泄漏渠道。"
+      }
+    },
+    {
+      "event_id": "evt-ch008-015",
+      "chapter": 8,
+      "event_type": "open_loop_created",
+      "subject": "black_bag_market",
+      "payload": {
+        "content": "黑袋市场入口旧电子钟显示13:57，许灯称白班公告早市快收摊，而周拣刚下楼却已断线两小时四十七分。",
+        "loop_type": "时间错位/离场限制",
+        "unanswered_question": "黑袋市场的时间规则会不会在下午两点收摊时困住周拣或改变离场代价？",
+        "urgency": 90,
+        "planted_chapter": 8,
+        "expected_payoff": "下一章需处理13:57到两点收摊之间的离场或交易倒计时。"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "zhoujian",
+      "field": "location.current",
+      "old": "临潮社区7栋2单元一楼走廊",
+      "new": "南桥路旧分类宣传站地下黑袋市场"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "task.current",
+      "old": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的",
+      "new": "已进入南桥路旧分类宣传站地下黑袋市场；确认入场券来自临潮社区，袋爷将YH-0713右手估价为三十污点券并提示原持有人待复核"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "identity.system_status",
+      "old": "白班工牌扫描显示人员状态待复核；若亮出夜间记录，可能被白班流程认定为流程异常对象并送入复核",
+      "new": "白班待复核状态被黑袋市场转化为货品归属漏洞；袋爷声称从周拣变成待复核那天起，YH-0713右手就不一定归他"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "old": "右掌承受拾荒手处理黑油和抠除袋底黑标的反噬，拾荒手缺指旁新增约半个指节的袋口状黑斑，疼痛明显但暂可使用",
+      "new": "右掌袋口状黑斑在黑袋市场中被袋口与污点券吸引，疼痛加重并在章末张开一点；被袋爷列为错误分类物YH-0713右手"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "inventory.evidence.yh0713_right_hand_estimate",
+      "old": null,
+      "new": "YH-0713右手货品预估单：类别错误分类物，附带拾手来源未明、官方处置人员身份冲突、回收完成记录残留，建议收购价三十污点券，原持有人待复核"
+    },
+    {
+      "entity_id": "black_bag_night_market_ticket_ch007",
+      "field": "status",
+      "old": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手",
+      "new": "已在南桥路旧分类宣传站入口验券通过；票源被袋爷识别为临潮社区的票，袋口朝下、三户待回收、一户藏标"
+    },
+    {
+      "entity_id": "black_bag_market",
+      "field": "known_rules",
+      "old": null,
+      "new": "入场物不得为空；错误分类物优先交易；正确封存物仅展示不估价；场内禁止抢货、无价回收、当场归还；离场前确认自己仍归自己所有；未经估价不得留影"
+    },
+    {
+      "entity_id": "black_bag_market",
+      "field": "pricing_logic",
+      "old": null,
+      "new": "黑袋市场用污点券给分类错误、记录缺口和归属漏洞定价；正确封存因有人签字价值低，错标低危、未完成归属、能隔绝调度的东西更值钱"
+    },
+    {
+      "entity_id": "shihuangshou",
+      "field": "condition.aftereffect",
+      "old": "处理102黑油与106袋底黑标后缺指边缘渗黑油并新增袋口状黑斑，污染范围约半个指节；暂时仍可使用",
+      "new": "在黑袋市场中被识别为拾手污染新鲜、半个指节袋口斑；右手黑斑受污点券和袋口牵引，疼痛加重并有张开趋势"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "zhoujian",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "核心",
+      "is_protagonist": true,
+      "payload": {
+        "name": "周拣",
+        "aliases": [
+          "YH-0713",
+          "周师傅"
+        ],
+        "description": "雾港市夜间环卫异常处置人员，持黑袋夜市入场券进入市场，右手因拾手污染与待复核身份被袋爷估价。"
+      }
+    },
+    {
+      "entity_id": "xudeng",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "name": "许灯",
+        "description": "周拣的调度支援者，提醒黑市风险；周拣进入地下通道后与其断线两小时四十七分。"
+      }
+    },
+    {
+      "entity_id": "black_bag_market",
+      "action": "upsert",
+      "entity_type": "势力",
+      "tier": "重要",
+      "payload": {
+        "name": "黑袋市场",
+        "aliases": [
+          "黑袋夜市",
+          "旧物循环早市地下市场"
+        ],
+        "description": "藏在南桥路旧分类宣传站地下通道的异常黑市，交易错误分类物、污染残留、污点券和归属缺口。"
+      }
+    },
+    {
+      "entity_id": "nanqiao_old_sorting_station_market",
+      "action": "upsert",
+      "entity_type": "地点",
+      "tier": "重要",
+      "payload": {
+        "name": "南桥路旧分类宣传站地下通道",
+        "aliases": [
+          "旧物循环早市",
+          "旧分类宣传站"
+        ],
+        "description": "白班公告中的合法临时摊位地点，地下通道实际连接黑袋市场，入口登记本能自动验券。"
+      }
+    },
+    {
+      "entity_id": "red_vest_gatekeeper_ch008",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "红马甲大爷",
+        "aliases": [
+          "旧物循环志愿者",
+          "入口守门人"
+        ],
+        "description": "南桥路旧分类宣传站入口守门角色，登记本自动显现入场须知与验券结果，眼睛里是黑色袋口。"
+      }
+    },
+    {
+      "entity_id": "grey_card_vendor_ch008",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "卖灰卡的女人",
+        "description": "黑袋市场摊主，出售错贴低危标签的灰卡，说明错误分类物可用来补证据、替死或填未完成归属。"
+      }
+    },
+    {
+      "entity_id": "daiye",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "name": "袋爷",
+        "description": "黑袋市场估价者，戴无齿封存扎带钥匙，能识别临潮社区票源和周拣右手污染，并给YH-0713右手开价三十污点券。"
+      }
+    },
+    {
+      "entity_id": "stain_coupon",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "污点券",
+        "description": "黑袋市场内部估价与交易单位，边缘发黑，正面印倒置垃圾袋，可按一污点、五污点、十污点等面额使用。"
+      }
+    },
+    {
+      "entity_id": "mislabelled_low_risk_grey_card_ch008",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "装饰",
+      "payload": {
+        "name": "错贴低危标签灰卡",
+        "description": "卡面写低危复核件，底下渗出曾经是人；因白班认低危、夜间系统未及时改而具有黑市价值。"
+      }
+    },
+    {
+      "entity_id": "yh0713_right_hand_estimate_ch008",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "YH-0713右手货品预估单",
+        "description": "袋爷出具的黑纸预估单，将周拣右手归为错误分类物并建议收购价三十污点券。"
+      }
+    }
+  ],
+  "entities_appeared": [
+    {
+      "id": "zhoujian",
+      "type": "角色",
+      "mentions": [
+        "周拣",
+        "YH-0713",
+        "周师傅"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "xudeng",
+      "type": "角色",
+      "mentions": [
+        "许灯"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "shihuangshou",
+      "type": "物品",
+      "mentions": [
+        "拾荒手",
+        "右手",
+        "被推荐的右手"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "black_bag_night_market_ticket_ch007",
+      "type": "物品",
+      "mentions": [
+        "黑袋夜市临时入场券",
+        "黑色入场券",
+        "黑色卡片"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "black_bag_market",
+      "type": "势力",
+      "mentions": [
+        "黑袋市场",
+        "黑袋夜市",
+        "交易场"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "black_bag_market_mark",
+      "type": "势力",
+      "mentions": [
+        "袋口朝下",
+        "黑袋标记",
+        "倒过来的垃圾袋"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "id": "nanqiao_old_sorting_station_market",
+      "type": "地点",
+      "mentions": [
+        "南桥路旧分类宣传站地下通道",
+        "旧物循环早市",
+        "旧分类宣传站"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "red_vest_gatekeeper_ch008",
+      "type": "角色",
+      "mentions": [
+        "红马甲大爷",
+        "旧物循环志愿者"
+      ],
+      "confidence": 0.82
+    },
+    {
+      "id": "grey_card_vendor_ch008",
+      "type": "角色",
+      "mentions": [
+        "卖灰卡的女人",
+        "女人"
+      ],
+      "confidence": 0.84
+    },
+    {
+      "id": "daiye",
+      "type": "角色",
+      "mentions": [
+        "袋爷",
+        "男人"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "stain_coupon",
+      "type": "物品",
+      "mentions": [
+        "污点券",
+        "一污点",
+        "五污点",
+        "十污点券"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "id": "mislabelled_low_risk_grey_card_ch008",
+      "type": "物品",
+      "mentions": [
+        "错贴低危标签灰卡",
+        "低危复核件",
+        "灰卡"
+      ],
+      "confidence": 0.88
+    },
+    {
+      "id": "yh0713_right_hand_estimate_ch008",
+      "type": "物品",
+      "mentions": [
+        "货品预估单",
+        "YH-0713右手预估单"
+      ],
+      "confidence": 0.91
+    }
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "start_line": 3,
+      "end_line": 99,
+      "location": "夜间环卫处后院旧长椅",
+      "summary": "周拣查看黑色入场券，黑斑右手被卡片图案吸引。许灯查到白班只显示南桥路旧物循环早市，提醒黑市不受系统兜底、别让对方验货。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "shihuangshou"
+      ],
+      "content": "黑色入场券在证物袋中转向周拣右手，许灯确认白班与夜间系统都查不到黑袋市场，只能从合法早市公告入手。"
+    },
+    {
+      "index": 2,
+      "start_line": 101,
+      "end_line": 189,
+      "location": "南桥路旧分类宣传站入口",
+      "summary": "周拣到达旧分类宣传站，红马甲大爷登记本自动显现入场须知并验券通过，规则强调错误分类物优先交易、离场前确认自己仍归自己所有。",
+      "characters": [
+        "zhoujian",
+        "red_vest_gatekeeper_ch008",
+        "xudeng"
+      ],
+      "content": "白天合法早市入口显出黑袋市场登记规则，红马甲守门人称名字不值钱、编号值钱，并说能回去的东西不值钱。"
+    },
+    {
+      "index": 3,
+      "start_line": 191,
+      "end_line": 275,
+      "location": "黑袋市场地下通道",
+      "summary": "周拣进入地下通道后与许灯断线两小时四十七分，台阶消失，黑色塑料棚出售恐惧、归属、封存残页和污点券，市场禁止未估价留影。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "shihuangshou"
+      ],
+      "content": "市场以袋口朝下棚顶感知周拣右手，手机因未估价不得留影而黑屏，许灯只能通过耳机提醒别碰任何东西。"
+    },
+    {
+      "index": 4,
+      "start_line": 277,
+      "end_line": 307,
+      "location": "灰卡摊位",
+      "summary": "卖灰卡女人展示错贴低危标签的灰卡，卡面低危复核件下渗出曾经是人，说明白班与夜班记录缺口能卖钱，可换证据、替死或归属。",
+      "characters": [
+        "zhoujian",
+        "grey_card_vendor_ch008"
+      ],
+      "content": "灰卡摊主解释正确分类就会封存没人买，错误标签因系统追不上而能抵污点券。"
+    },
+    {
+      "index": 5,
+      "start_line": 313,
+      "end_line": 421,
+      "location": "袋爷估价桌",
+      "summary": "袋爷以无齿封存扎带钥匙坐镇估价桌，识别临潮社区入场券来源，解释正确封存只值一污点，错贴低危因缺口更多值五污点。",
+      "characters": [
+        "zhoujian",
+        "daiye",
+        "xudeng",
+        "grey_card_vendor_ch008"
+      ],
+      "content": "袋爷指出临潮社区票有三户待回收一户藏标，并以污点券说明黑袋市场按记录缺口和分类错误估值。"
+    },
+    {
+      "index": 6,
+      "start_line": 423,
+      "end_line": 505,
+      "location": "袋爷估价桌",
+      "summary": "袋爷诱导周拣估右手，称券不值钱、券带来的被推荐右手值钱，货品预估单把YH-0713右手列为错误分类物并建议三十污点券收购。",
+      "characters": [
+        "zhoujian",
+        "daiye",
+        "xudeng",
+        "shihuangshou"
+      ],
+      "content": "预估单列出拾手来源未明、官方处置人员身份冲突、回收完成记录残留，袋爷暴露掌握周拣身体污染细节。"
+    },
+    {
+      "index": 7,
+      "start_line": 507,
+      "end_line": 571,
+      "location": "袋爷估价桌",
+      "summary": "袋爷推出三张十污点券询问卖不卖。周拣追问售后，预估单浮出原持有人待复核，袋爷指出右手从待复核那天起就不一定归周拣。",
+      "characters": [
+        "zhoujian",
+        "daiye",
+        "xudeng",
+        "shihuangshou"
+      ],
+      "content": "旧电子钟显示13:57，右掌袋口黑斑张开，身体所有权危机与早市收摊倒计时同时压近。"
+    }
+  ],
+  "chapter_meta": {},
+  "dominant_strand": "quest",
+  "summary_text": "---\nchapter: 0008\ntime: \"第2天上午至13:57\"\nlocation: \"南桥路旧分类宣传站地下黑袋市场\"\ncharacters: [\"周拣\", \"许灯\", \"袋爷\", \"拾荒手\"]\nstate_changes: [\"周拣: 持券追查→右手被估价三十污点券\", \"黑袋市场: 线索→实体交易场\"]\nhook_type: \"归属危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n周拣持黑色入场券追到南桥路旧分类宣传站，进入伪装成早市的黑袋市场。市场以污点券买卖错误分类物，袋爷识破临潮票源，称YH-0713右手是错误分类物，开价三十污点券，并揭出原持有人待复核。\n## 伏笔\n- [埋设] 周拣待复核后右手不一定归他\n- [埋设] 袋爷掌握周拣身体与工单细节\n- [埋设] 黑袋市场13:57临近两点收摊\n## 承接点\n右手归属、两点收摊与袋爷情报源需立刻破解。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}
