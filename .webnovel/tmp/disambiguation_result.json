@@ -6,138 +6,100 @@
       "entity_id": "zhoujian",
       "entity_type": "角色",
       "confidence": 0.99,
-      "basis": "本章主视角人物，返处交接三只封存箱，工牌与手机记录继续显示YH-0713待复核/回收完成。"
+      "basis": "本章主视角人物，持旧纸质工单寻找小满，命令遮眼手时发现其拒绝执行。"
     },
     {
       "mention": "许灯",
       "entity_id": "xudeng",
       "entity_type": "角色",
       "confidence": 0.98,
-      "basis": "在白班窗口介入，提醒白天别说夜班的事，协助暂存三箱并交出旧纸质工单。"
+      "basis": "夜间环卫处后院出场，提供小满所在地并提醒周拣不要把小孩当流程。"
     },
     {
-      "mention": "白班登记员 / 登记员",
-      "entity_id": "day_shift_registrar",
+      "mention": "小满",
+      "entity_id": "xiaoman",
       "entity_type": "角色",
-      "confidence": 0.86,
-      "basis": "窗口后办理工牌扫描、工单查询与暂存盖章的白班员工，本章首次明确职能出场。"
-    },
-    {
-      "mention": "白班员工 / 吃包子的白班员工",
-      "entity_id": "day_shift_staff_front_hall",
-      "entity_type": "角色",
-      "confidence": 0.74,
-      "basis": "前厅两个白班员工只短暂对话与旁观，姓名未明，按中置信度作为装饰群像接受。"
-    },
-    {
-      "mention": "三只封存箱 / 三箱 / 第一只 / 第二只 / 第三只",
-      "entity_id": "sealed_boxes_ch004",
-      "entity_type": "物品",
-      "confidence": 0.9,
-      "basis": "承载上一章三袋异常垃圾的三只封存箱，本章进入夜间环卫处白班前厅和暂存仓三号。"
-    },
-    {
-      "mention": "三袋异常生活垃圾 / 昨夜异常生活垃圾",
-      "entity_id": "breathing_garbage_bags_ch001",
-      "entity_type": "物品",
-      "confidence": 0.95,
-      "basis": "上一章已封存的三袋异常垃圾，本章以封存箱状态移交并继续发声。"
-    },
-    {
-      "mention": "第三只封存箱 / 第三箱",
-      "entity_id": "third_sealed_box_yh0713",
-      "entity_type": "物品",
-      "confidence": 0.9,
-      "basis": "本章第三箱最重，内有周拣声音并说回收完成、叫出许灯，建议从三箱中拆出重要子实体。"
+      "confidence": 0.96,
+      "basis": "旧纸质工单目击者在本章正面出场，位于老港区临时安置点儿童观察室3号，能看见周拣的异常手。"
     },
     {
       "mention": "拾荒手",
       "entity_id": "shihuangshou",
       "entity_type": "物品",
-      "confidence": 0.93,
-      "basis": "周拣袖口里的异常手，本章少掉半截食指，疼痛留在周拣掌心。"
+      "confidence": 0.94,
+      "basis": "周拣袖口中的异常手，少半截食指，小满能直接看见并指出。"
     },
     {
       "mention": "遮眼手",
       "entity_id": "zheyanshou",
       "entity_type": "物品",
-      "confidence": 0.9,
-      "basis": "上一章撤回后导致周拣左眼如进灰般疼痛，本章仅以撤回后的反噬状态出现。"
-    },
-    {
-      "mention": "工单App / 白班系统 / 夜间环境异常处置平台 / 系统",
-      "entity_id": "wugang_night_env_platform",
-      "entity_type": "组织",
-      "confidence": 0.88,
-      "basis": "同一机构下的夜间与白班系统呈现数据割裂：夜间记录回收完成，白班只显示低危标签复核。"
-    },
-    {
-      "mention": "夜间环卫处",
-      "entity_id": "night_sanitation_office",
-      "entity_type": "地点",
-      "confidence": 0.93,
-      "basis": "周拣返程交接所在地，白天前厅与夜间后门呈现不同规则和可见信息。"
-    },
-    {
-      "mention": "暂存仓三号 / 三号位",
-      "entity_id": "temporary_storage_warehouse_3",
-      "entity_type": "地点",
-      "confidence": 0.92,
-      "basis": "三只封存箱最终入库地点，系统显示低危复核件、夜间备注不可见、复核时间待定。"
-    },
-    {
-      "mention": "外包三队 / 外包三队临时处置员",
-      "entity_id": "night_sanitation_outsource_team_3",
-      "entity_type": "组织",
-      "confidence": 0.92,
-      "basis": "白班窗口以外包三队临时处置员替代周拣工号办理暂存。"
-    },
-    {
-      "mention": "WB3封条",
-      "entity_id": "internal_seal_yh_wb3_071",
-      "entity_type": "物品",
-      "confidence": 0.88,
-      "basis": "第二箱中仍有封条刮擦声，许灯询问第二袋里是否真有WB3封条，延续上一章线索。"
+      "confidence": 0.95,
+      "basis": "周拣命令其遮蔽小满，但它拒绝闭合并转向墙角油墨眼睛，实际是在保护小满。"
     },
     {
       "mention": "旧纸质工单 / 夜间环境异常临时处置单 / YG-0-……-071",
       "entity_id": "paper_work_order_yg0_071",
       "entity_type": "物品",
       "confidence": 0.95,
-      "basis": "许灯从调度台下找到的无入库记录旧纸单，尾号071，写有目击者小满、状态未遮眼，是本章关键新线索。"
+      "basis": "本章开头周拣继续复核纸单，目击者小满与状态未遮眼直接引出本章调查。"
     },
     {
-      "mention": "小满",
-      "entity_id": "xiaoman",
+      "mention": "夜间环卫处后院",
+      "entity_id": "night_sanitation_office",
+      "entity_type": "地点",
+      "confidence": 0.9,
+      "basis": "本章开场地点，周拣与许灯在此对话并确认小满线索。"
+    },
+    {
+      "mention": "老港区临时安置点",
+      "entity_id": "laogang_temporary_shelter",
+      "entity_type": "地点",
+      "confidence": 0.92,
+      "basis": "许灯小票上写明、小满被送往的社区活动中心临时安置点，本章首次作为实地调查地点出现。"
+    },
+    {
+      "mention": "儿童观察室3号 / 三号观察室",
+      "entity_id": "child_observation_room_3",
+      "entity_type": "地点",
+      "confidence": 0.91,
+      "basis": "小满所在房间，门口贴有儿童心理安抚流程，章末发生遮眼手拒绝与油墨眼睛出现事件。"
+    },
+    {
+      "mention": "志愿者",
+      "entity_id": "shelter_volunteer_ch005",
       "entity_type": "角色",
-      "confidence": 0.82,
-      "basis": "只在旧纸质工单上以目击者出现，尚未正面出场但姓名明确。"
+      "confidence": 0.74,
+      "basis": "安置点大厅登记人员，询问周拣探视身份并说明小满在三号观察室，姓名未明，按中置信度接受为装饰人物。"
+    },
+    {
+      "mention": "白天的人",
+      "entity_id": "daytime_people_ch005",
+      "entity_type": "组织",
+      "confidence": 0.68,
+      "basis": "小满口中要求她接受管线抢修说法和闭眼的人，身份未明但与白班遮蔽流程相关，中置信度接受并标警告。"
+    },
+    {
+      "mention": "墙角油墨眼睛 / 那只眼睛 / 黑色油墨",
+      "entity_id": "black_ink_eye_ch005",
+      "entity_type": "物品",
+      "confidence": 0.86,
+      "basis": "章末空气净化器上新出现的黑色油墨闭眼纹路，被遮眼手主动阻挡视线，构成新异常实体。"
     }
   ],
   "warnings": [
     {
-      "code": "medium_confidence_entity",
-      "entity_id": "day_shift_staff_front_hall",
-      "message": "白班员工为无名群像，只短暂旁观和对话。"
-    },
-    {
-      "code": "new_entity_from_text",
-      "entity_id": "day_shift_registrar",
-      "message": "白班登记员首次出场，姓名未明但职能明确。"
-    },
-    {
-      "code": "new_entity_from_text",
-      "entity_id": "temporary_storage_warehouse_3",
-      "message": "暂存仓三号首次作为明确地点和规则节点出现。"
-    },
-    {
-      "code": "new_entity_from_text",
-      "entity_id": "paper_work_order_yg0_071",
-      "message": "旧纸质工单为本章新增关键线索实体。"
-    },
-    {
       "code": "index_unavailable",
-      "message": "python命令不可用；python3调用索引脚本失败，缺少pydantic；本章消歧基于现有tmp artifacts与正文上下文。"
+      "message": "python命令不可用；python3调用索引脚本因缺少pydantic失败，本章消歧基于state.json、既有tmp artifacts与正文上下文。"
+    },
+    {
+      "code": "medium_confidence_entity",
+      "entity_id": "shelter_volunteer_ch005",
+      "message": "安置点志愿者姓名未明，只承担登记与交代信息功能。"
+    },
+    {
+      "code": "medium_confidence_entity",
+      "entity_id": "daytime_people_ch005",
+      "message": "“白天的人”为小满转述称谓，暂不能确定具体组织或个人。"
     }
   ]
 }

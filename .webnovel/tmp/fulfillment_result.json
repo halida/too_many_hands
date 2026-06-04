@@ -1,87 +1,73 @@
 {
   "planned_nodes": [
     {
-      "node_id": "ch004-node-01",
-      "description": "承接YH-0713回收完成钩子，确认周拣返处后App仍显示处置人员待复核与YH-0713回收完成",
+      "node_id": "ch005-node-01",
+      "description": "承接旧纸质工单与“未遮眼”线索，周拣在夜间环卫处后院复核YG-0尾号071纸单并感到左眼疼痛",
       "status": "covered",
-      "evidence_lines": [25, 43]
+      "evidence_lines": [3, 37]
     },
     {
-      "node_id": "ch004-node-02",
-      "description": "展示夜间环卫处白天与夜里流程割裂，白班窗口不承认夜间异常工单，只给出低危标签复核与退回建议",
+      "node_id": "ch005-node-02",
+      "description": "许灯通过外卖店与社区志愿者线索查到小满被送往老港区临时安置点儿童观察室3号",
       "status": "covered",
-      "evidence_lines": [45, 155]
+      "evidence_lines": [51, 77]
     },
     {
-      "node_id": "ch004-node-03",
-      "description": "许灯介入阻止周拣在白班窗口复述夜班异常，用低危复核件暂存申请绕过工号和夜间描述",
+      "node_id": "ch005-node-03",
+      "description": "周拣隐瞒夜间环卫身份前往安置点探视小满，确认官方口径为管线抢修惊吓且无夜间环卫处白天来访记录",
       "status": "covered",
-      "evidence_lines": [185, 277]
+      "evidence_lines": [133, 179]
     },
     {
-      "node_id": "ch004-node-04",
-      "description": "第三只封存箱在白班环境继续发声并用周拣声音说回收完成，许灯确认自己也听见",
+      "node_id": "ch005-node-04",
+      "description": "三号观察室门口的儿童心理安抚流程明确提到手、袋子、黑色人物，显示白天流程已知道异常关键词",
       "status": "covered",
-      "evidence_lines": [279, 299]
+      "evidence_lines": [181, 203]
     },
     {
-      "node_id": "ch004-node-05",
-      "description": "白班系统显示暂存仓三号昨晚没有入库记录、夜间备注不可见，进一步证明夜班记录被白天系统抹平",
+      "node_id": "ch005-node-05",
+      "description": "小满以积木复现昨晚异常分类，提到白天的人要求她接受管线抢修说法并闭眼",
       "status": "covered",
-      "evidence_lines": [301, 317, 447, 463]
+      "evidence_lines": [227, 327]
     },
     {
-      "node_id": "ch004-node-06",
-      "description": "周拣意识到若亮出手机记录，自己会被白班流程当作异常对象送入复核，于是收起证据",
+      "node_id": "ch005-node-06",
+      "description": "周拣命令遮眼手执行遮蔽，小满却能看见遮眼手与拾荒手，遮眼手拒绝遮住小满眼睛",
       "status": "covered",
-      "evidence_lines": [327, 349]
+      "evidence_lines": [329, 423]
     },
     {
-      "node_id": "ch004-node-07",
-      "description": "许灯明确白班系统会把周拣认成一件流程异常的东西，身份危机从系统记录扩展到白班流程处置",
+      "node_id": "ch005-node-07",
+      "description": "墙角空气净化器上出现油墨般闭眼纹路，遮眼手真正遮断的是油墨眼睛窥视小满的路径，章末留下保护与监视危机",
       "status": "covered",
-      "evidence_lines": [357, 373]
-    },
-    {
-      "node_id": "ch004-node-08",
-      "description": "三只封存箱入暂存仓三号，第二箱仍有WB3封条刮擦，第三箱会学周拣声音叫许灯名字",
-      "status": "covered",
-      "evidence_lines": [375, 455]
-    },
-    {
-      "node_id": "ch004-node-09",
-      "description": "许灯交出调度台下发现的旧纸质工单，编号YG-0-……-071，记录目击者小满、状态未遮眼，白班系统无此单",
-      "status": "covered",
-      "evidence_lines": [473, 531]
+      "evidence_lines": [441, 492]
     }
   ],
   "covered_nodes": [
-    "ch004-node-01",
-    "ch004-node-02",
-    "ch004-node-03",
-    "ch004-node-04",
-    "ch004-node-05",
-    "ch004-node-06",
-    "ch004-node-07",
-    "ch004-node-08",
-    "ch004-node-09"
+    "ch005-node-01",
+    "ch005-node-02",
+    "ch005-node-03",
+    "ch005-node-04",
+    "ch005-node-05",
+    "ch005-node-06",
+    "ch005-node-07"
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "node_id": "ch004-extra-01",
-      "description": "夜间环卫处白天前厅呈现普通政务窗口样貌，叫号机、文明服务标语与异常封存物形成反差",
-      "evidence_lines": [45, 57]
+      "node_id": "ch005-extra-01",
+      "description": "许灯警告周拣纸质单不是证据而是麻烦，并提醒别把小孩也当流程，强化二人价值观差异与临时同盟关系",
+      "evidence_lines": [81, 131]
     },
     {
-      "node_id": "ch004-extra-02",
-      "description": "白班窗口规章中明文写着不得受理夜间异常描述，但登记员像看不见该条，只按许灯手指压住的位置盖章",
-      "evidence_lines": [259, 277]
+      "node_id": "ch005-extra-02",
+      "description": "小满能准确看见拾荒手缺失半截食指，证明其“未遮眼”并非普通目击残留，而是能直视周拣异常手的特殊状态",
+      "evidence_lines": [411, 423]
     },
     {
-      "node_id": "ch004-extra-03",
-      "description": "第三箱从复述回收完成升级为准确叫出许灯名字，显示其模仿或认知能力增强",
-      "evidence_lines": [423, 443]
+      "node_id": "ch005-extra-03",
+      "description": "小满摆出的三块黑色积木中第三块没有对应颜色，疑似对应仍未分类或未处理的第三个异常对象",
+      "evidence_lines": [267, 285]
     }
   ]
 }

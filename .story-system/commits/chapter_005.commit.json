@@ -1,0 +1,914 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 5,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_005.json",
+    "review": "chapter_005.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      {
+        "node_id": "ch005-node-01",
+        "description": "承接旧纸质工单与“未遮眼”线索，周拣在夜间环卫处后院复核YG-0尾号071纸单并感到左眼疼痛",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          37
+        ]
+      },
+      {
+        "node_id": "ch005-node-02",
+        "description": "许灯通过外卖店与社区志愿者线索查到小满被送往老港区临时安置点儿童观察室3号",
+        "status": "covered",
+        "evidence_lines": [
+          51,
+          77
+        ]
+      },
+      {
+        "node_id": "ch005-node-03",
+        "description": "周拣隐瞒夜间环卫身份前往安置点探视小满，确认官方口径为管线抢修惊吓且无夜间环卫处白天来访记录",
+        "status": "covered",
+        "evidence_lines": [
+          133,
+          179
+        ]
+      },
+      {
+        "node_id": "ch005-node-04",
+        "description": "三号观察室门口的儿童心理安抚流程明确提到手、袋子、黑色人物，显示白天流程已知道异常关键词",
+        "status": "covered",
+        "evidence_lines": [
+          181,
+          203
+        ]
+      },
+      {
+        "node_id": "ch005-node-05",
+        "description": "小满以积木复现昨晚异常分类，提到白天的人要求她接受管线抢修说法并闭眼",
+        "status": "covered",
+        "evidence_lines": [
+          227,
+          327
+        ]
+      },
+      {
+        "node_id": "ch005-node-06",
+        "description": "周拣命令遮眼手执行遮蔽，小满却能看见遮眼手与拾荒手，遮眼手拒绝遮住小满眼睛",
+        "status": "covered",
+        "evidence_lines": [
+          329,
+          423
+        ]
+      },
+      {
+        "node_id": "ch005-node-07",
+        "description": "墙角空气净化器上出现油墨般闭眼纹路，遮眼手真正遮断的是油墨眼睛窥视小满的路径，章末留下保护与监视危机",
+        "status": "covered",
+        "evidence_lines": [
+          441,
+          492
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch005-node-01",
+      "ch005-node-02",
+      "ch005-node-03",
+      "ch005-node-04",
+      "ch005-node-05",
+      "ch005-node-06",
+      "ch005-node-07"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch005-extra-01",
+        "description": "许灯警告周拣纸质单不是证据而是麻烦，并提醒别把小孩也当流程，强化二人价值观差异与临时同盟关系",
+        "evidence_lines": [
+          81,
+          131
+        ]
+      },
+      {
+        "node_id": "ch005-extra-02",
+        "description": "小满能准确看见拾荒手缺失半截食指，证明其“未遮眼”并非普通目击残留，而是能直视周拣异常手的特殊状态",
+        "evidence_lines": [
+          411,
+          423
+        ]
+      },
+      {
+        "node_id": "ch005-extra-03",
+        "description": "小满摆出的三块黑色积木中第三块没有对应颜色，疑似对应仍未分类或未处理的第三个异常对象",
+        "evidence_lines": [
+          267,
+          285
+        ]
+      }
+    ]
+  },
+  "review_result": {
+    "blocking_count": 0,
+    "chapter": 5,
+    "issues": [],
+    "issues_count": 0,
+    "has_blocking": false,
+    "summary": "0个问题：0个阻断，0个高优；无法通过记忆模块校验最近状态变更：依赖 pydantic 缺失，已改用本地状态与上章摘要校验"
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      {
+        "node_id": "ch005-node-01",
+        "description": "承接旧纸质工单与“未遮眼”线索，周拣在夜间环卫处后院复核YG-0尾号071纸单并感到左眼疼痛",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          37
+        ]
+      },
+      {
+        "node_id": "ch005-node-02",
+        "description": "许灯通过外卖店与社区志愿者线索查到小满被送往老港区临时安置点儿童观察室3号",
+        "status": "covered",
+        "evidence_lines": [
+          51,
+          77
+        ]
+      },
+      {
+        "node_id": "ch005-node-03",
+        "description": "周拣隐瞒夜间环卫身份前往安置点探视小满，确认官方口径为管线抢修惊吓且无夜间环卫处白天来访记录",
+        "status": "covered",
+        "evidence_lines": [
+          133,
+          179
+        ]
+      },
+      {
+        "node_id": "ch005-node-04",
+        "description": "三号观察室门口的儿童心理安抚流程明确提到手、袋子、黑色人物，显示白天流程已知道异常关键词",
+        "status": "covered",
+        "evidence_lines": [
+          181,
+          203
+        ]
+      },
+      {
+        "node_id": "ch005-node-05",
+        "description": "小满以积木复现昨晚异常分类，提到白天的人要求她接受管线抢修说法并闭眼",
+        "status": "covered",
+        "evidence_lines": [
+          227,
+          327
+        ]
+      },
+      {
+        "node_id": "ch005-node-06",
+        "description": "周拣命令遮眼手执行遮蔽，小满却能看见遮眼手与拾荒手，遮眼手拒绝遮住小满眼睛",
+        "status": "covered",
+        "evidence_lines": [
+          329,
+          423
+        ]
+      },
+      {
+        "node_id": "ch005-node-07",
+        "description": "墙角空气净化器上出现油墨般闭眼纹路，遮眼手真正遮断的是油墨眼睛窥视小满的路径，章末留下保护与监视危机",
+        "status": "covered",
+        "evidence_lines": [
+          441,
+          492
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch005-node-01",
+      "ch005-node-02",
+      "ch005-node-03",
+      "ch005-node-04",
+      "ch005-node-05",
+      "ch005-node-06",
+      "ch005-node-07"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch005-extra-01",
+        "description": "许灯警告周拣纸质单不是证据而是麻烦，并提醒别把小孩也当流程，强化二人价值观差异与临时同盟关系",
+        "evidence_lines": [
+          81,
+          131
+        ]
+      },
+      {
+        "node_id": "ch005-extra-02",
+        "description": "小满能准确看见拾荒手缺失半截食指，证明其“未遮眼”并非普通目击残留，而是能直视周拣异常手的特殊状态",
+        "evidence_lines": [
+          411,
+          423
+        ]
+      },
+      {
+        "node_id": "ch005-extra-03",
+        "description": "小满摆出的三块黑色积木中第三块没有对应颜色，疑似对应仍未分类或未处理的第三个异常对象",
+        "evidence_lines": [
+          267,
+          285
+        ]
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "pending": [],
+    "accepted": [
+      {
+        "mention": "周拣 / YH-0713",
+        "entity_id": "zhoujian",
+        "entity_type": "角色",
+        "confidence": 0.99,
+        "basis": "本章主视角人物，持旧纸质工单寻找小满，命令遮眼手时发现其拒绝执行。"
+      },
+      {
+        "mention": "许灯",
+        "entity_id": "xudeng",
+        "entity_type": "角色",
+        "confidence": 0.98,
+        "basis": "夜间环卫处后院出场，提供小满所在地并提醒周拣不要把小孩当流程。"
+      },
+      {
+        "mention": "小满",
+        "entity_id": "xiaoman",
+        "entity_type": "角色",
+        "confidence": 0.96,
+        "basis": "旧纸质工单目击者在本章正面出场，位于老港区临时安置点儿童观察室3号，能看见周拣的异常手。"
+      },
+      {
+        "mention": "拾荒手",
+        "entity_id": "shihuangshou",
+        "entity_type": "物品",
+        "confidence": 0.94,
+        "basis": "周拣袖口中的异常手，少半截食指，小满能直接看见并指出。"
+      },
+      {
+        "mention": "遮眼手",
+        "entity_id": "zheyanshou",
+        "entity_type": "物品",
+        "confidence": 0.95,
+        "basis": "周拣命令其遮蔽小满，但它拒绝闭合并转向墙角油墨眼睛，实际是在保护小满。"
+      },
+      {
+        "mention": "旧纸质工单 / 夜间环境异常临时处置单 / YG-0-……-071",
+        "entity_id": "paper_work_order_yg0_071",
+        "entity_type": "物品",
+        "confidence": 0.95,
+        "basis": "本章开头周拣继续复核纸单，目击者小满与状态未遮眼直接引出本章调查。"
+      },
+      {
+        "mention": "夜间环卫处后院",
+        "entity_id": "night_sanitation_office",
+        "entity_type": "地点",
+        "confidence": 0.9,
+        "basis": "本章开场地点，周拣与许灯在此对话并确认小满线索。"
+      },
+      {
+        "mention": "老港区临时安置点",
+        "entity_id": "laogang_temporary_shelter",
+        "entity_type": "地点",
+        "confidence": 0.92,
+        "basis": "许灯小票上写明、小满被送往的社区活动中心临时安置点，本章首次作为实地调查地点出现。"
+      },
+      {
+        "mention": "儿童观察室3号 / 三号观察室",
+        "entity_id": "child_observation_room_3",
+        "entity_type": "地点",
+        "confidence": 0.91,
+        "basis": "小满所在房间，门口贴有儿童心理安抚流程，章末发生遮眼手拒绝与油墨眼睛出现事件。"
+      },
+      {
+        "mention": "志愿者",
+        "entity_id": "shelter_volunteer_ch005",
+        "entity_type": "角色",
+        "confidence": 0.74,
+        "basis": "安置点大厅登记人员，询问周拣探视身份并说明小满在三号观察室，姓名未明，按中置信度接受为装饰人物。"
+      },
+      {
+        "mention": "白天的人",
+        "entity_id": "daytime_people_ch005",
+        "entity_type": "组织",
+        "confidence": 0.68,
+        "basis": "小满口中要求她接受管线抢修说法和闭眼的人，身份未明但与白班遮蔽流程相关，中置信度接受并标警告。"
+      },
+      {
+        "mention": "墙角油墨眼睛 / 那只眼睛 / 黑色油墨",
+        "entity_id": "black_ink_eye_ch005",
+        "entity_type": "物品",
+        "confidence": 0.86,
+        "basis": "章末空气净化器上新出现的黑色油墨闭眼纹路，被遮眼手主动阻挡视线，构成新异常实体。"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "index_unavailable",
+        "message": "python命令不可用；python3调用索引脚本因缺少pydantic失败，本章消歧基于state.json、既有tmp artifacts与正文上下文。"
+      },
+      {
+        "code": "medium_confidence_entity",
+        "entity_id": "shelter_volunteer_ch005",
+        "message": "安置点志愿者姓名未明，只承担登记与交代信息功能。"
+      },
+      {
+        "code": "medium_confidence_entity",
+        "entity_id": "daytime_people_ch005",
+        "message": "“白天的人”为小满转述称谓，暂不能确定具体组织或个人。"
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "evt-ch005-001",
+      "chapter": 5,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "location.current",
+        "old": "夜间环卫处/暂存仓三号",
+        "new": "老港区临时安置点儿童观察室3号",
+        "evidence": "许灯给出老港区临时安置点儿童观察室3号线索后，周拣以市政回访名义前往探视小满。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-002",
+      "chapter": 5,
+      "event_type": "relationship_changed",
+      "subject": "xudeng",
+      "payload": {
+        "to_entity": "zhoujian",
+        "relationship_type": "知情协助/现实提醒",
+        "old": "许灯在白班窗口和暂存仓三号协助周拣绕开流程风险，并交出YG-0尾号071旧纸质工单",
+        "new": "许灯通过社区志愿者线索查到小满所在观察室，继续帮周拣绕流程；同时提醒纸质单不是证据而是麻烦，并要求他别把小孩当流程",
+        "evidence": "许灯交给周拣写有老港区临时安置点、儿童观察室3号的小票，并说别把小孩也当流程。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-003",
+      "chapter": 5,
+      "event_type": "character_state_changed",
+      "subject": "paper_work_order_yg0_071",
+      "payload": {
+        "field": "status",
+        "old": "许灯从昨晚调度台下面发现的旧纸质《夜间环境异常临时处置单》；编号残缺为YG-0-……-071，目击者小满，状态未遮眼；白天系统无此单",
+        "new": "旧纸质工单继续触发周拣左眼疼痛；其目击者小满被确认在老港区临时安置点儿童观察室3号，未遮眼状态与遮眼手拒绝执行直接相关",
+        "evidence": "周拣在后院复看工单，看到状态未遮眼时左眼疼；随后按小票线索找到小满。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-004",
+      "chapter": 5,
+      "event_type": "world_rule_revealed",
+      "subject": "child_observation_room_3",
+      "payload": {
+        "rule_content": "儿童心理安抚流程要求不追问刺激性细节、不否认儿童所见、不引导儿童重复描述；若儿童提及“手”“袋子”“黑色人物”，须记录原话并通知负责人。",
+        "rule_category": "异常目击儿童处置流程",
+        "scope": "老港区临时安置点儿童观察室及相关白天安抚流程"
+      }
+    },
+    {
+      "event_id": "evt-ch005-005",
+      "chapter": 5,
+      "event_type": "open_loop_created",
+      "subject": "child_observation_room_3",
+      "payload": {
+        "content": "三号观察室门口崭新的儿童心理安抚流程中，第四条后来补入“手”“袋子”“黑色人物”等异常关键词，说明白天安置流程已提前知道昨夜异常的核心形态。",
+        "loop_type": "流程异常/信息来源",
+        "unanswered_question": "是谁在白天流程中补入这些异常关键词，负责人是谁，他们为何知道手、袋子和黑色人物？",
+        "urgency": 70,
+        "planted_chapter": 5,
+        "expected_payoff": "后续追查安置点负责人和白天流程与夜间异常记录的连接。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-006",
+      "chapter": 5,
+      "event_type": "character_state_changed",
+      "subject": "xiaoman",
+      "payload": {
+        "field": "status",
+        "old": "旧纸质工单上的目击者，状态标注为未遮眼，尚未正面出场",
+        "new": "小满正面出场，被安置在老港区临时安置点儿童观察室3号；她记得昨晚异常，不接受管线抢修口径，并能看见周拣袖口里的遮眼手与拾荒手",
+        "evidence": "小满说管子会喘气吗、你是收垃圾的人，并指出周拣袖子里有两只手，其中一只少了一点。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-007",
+      "chapter": 5,
+      "event_type": "open_loop_created",
+      "subject": "xiaoman",
+      "payload": {
+        "content": "小满用三块黑色积木、红色积木、黄色积木与灰色分类线复现昨晚所见，其中第三块黑色积木旁边没有颜色，随后又被她藏到身后。",
+        "loop_type": "目击证词/分类谜题",
+        "unanswered_question": "三块黑色积木分别对应昨晚哪些异常，红色、黄色和空缺代表什么分类状态，第三个未配色对象为何被隐藏？",
+        "urgency": 75,
+        "planted_chapter": 5,
+        "expected_payoff": "后续从小满证词还原昨夜三类异常与第三个未分类对象。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-008",
+      "chapter": 5,
+      "event_type": "open_loop_created",
+      "subject": "daytime_people_ch005",
+      "payload": {
+        "content": "小满说“白天的人”不许她说真相，并教她把昨夜异常称作管线抢修、排水管返气，还要求她闭眼。",
+        "loop_type": "人物身份/记忆遮蔽",
+        "unanswered_question": "白天的人是谁，他们为什么要小满闭眼，是否与白班系统遮蔽夜间异常、遮眼手规则有关？",
+        "urgency": 80,
+        "planted_chapter": 5,
+        "expected_payoff": "后续查明安置点或白班流程中要求目击儿童闭眼的操作者。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-009",
+      "chapter": 5,
+      "event_type": "character_state_changed",
+      "subject": "zheyanshou",
+      "payload": {
+        "field": "usage_state",
+        "old": "遮眼手已撤回，但周拣左眼持续异物感；旧工单“未遮眼”记录疑似与其能力规则相关",
+        "new": "遮眼手在小满面前拒绝按周拣命令闭合遮蔽，五指停在半张状态并转向墙角，实际阻断墙角油墨眼睛窥视小满的路径",
+        "evidence": "周拣反复命令遮眼、执行、闭眼，遮眼手却偏向墙角并挡在小满与油墨眼睛之间。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-010",
+      "chapter": 5,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "physical_condition.left_eye",
+        "old": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧",
+        "new": "周拣接近小满和命令遮眼手时左眼持续加重疼痛，痛感像遮眼手把他的眼皮往反方向撑，提示未遮眼状态与遮眼手自主拒令存在直接反噬",
+        "evidence": "周拣在后院、观察室门口、小满说他们要我闭眼以及遮眼手拒令时多次左眼疼痛加重。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-011",
+      "chapter": 5,
+      "event_type": "character_state_changed",
+      "subject": "shihuangshou",
+      "payload": {
+        "field": "condition.observed_by",
+        "old": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌",
+        "new": "拾荒手缺失半截食指的状态能被小满直接看见并准确指出，说明小满的未遮眼状态可越过普通人不可见规则",
+        "evidence": "小满看向周拣另一只袖子，说还有一只，并比了比食指：它少了一点。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-012",
+      "chapter": 5,
+      "event_type": "open_loop_created",
+      "subject": "black_ink_eye_ch005",
+      "payload": {
+        "content": "三号观察室墙角空气净化器上突然出现黑色油墨指印般的闭眼纹路，它像一只闭着的眼睛，并被遮眼手主动遮断看向小满的路径。",
+        "loop_type": "新异常/窥视者",
+        "unanswered_question": "油墨眼睛是什么，它为何出现在小满身边，又为何需要遮眼手主动保护小满而不是遮住她的眼睛？",
+        "urgency": 90,
+        "planted_chapter": 5,
+        "expected_payoff": "下一章或后续解释油墨眼睛来源、窥视对象与遮眼手自主保护规则。"
+      }
+    },
+    {
+      "event_id": "evt-ch005-013",
+      "chapter": 5,
+      "event_type": "open_loop_created",
+      "subject": "zheyanshou",
+      "payload": {
+        "content": "遮眼手第一次明确违抗周拣“遮眼”“执行”“闭眼”的连续命令，且违抗并非失控，而像是在选择保护小满。",
+        "loop_type": "能力反常/自主意识",
+        "unanswered_question": "遮眼手为何不肯闭眼，它是否拥有自主判断，未遮眼的小满与它之间存在什么规则连接？",
+        "urgency": 85,
+        "planted_chapter": 5,
+        "expected_payoff": "后续揭示遮眼手的绑定代价、自主意识和未遮眼目击者规则。"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "zhoujian",
+      "field": "location.current",
+      "old": "夜间环卫处/暂存仓三号",
+      "new": "老港区临时安置点儿童观察室3号"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "task.current",
+      "old": "三只封存箱已带回夜间环卫处并以低危复核件名义入暂存仓三号；YH-0713回收完成记录仍存在",
+      "new": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "physical_condition.left_eye",
+      "old": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧",
+      "new": "接近小满、未遮眼线索和遮眼手拒令时疼痛进一步加重，像眼皮被反向撑开"
+    },
+    {
+      "entity_id": "xiaoman",
+      "field": "clue_status",
+      "old": "旧纸质工单上的目击者，状态标注为未遮眼，尚未正面出场",
+      "new": "已在老港区临时安置点儿童观察室3号正面出场；记得昨夜异常，被白天的人要求接受管线抢修口径并闭眼"
+    },
+    {
+      "entity_id": "xiaoman",
+      "field": "perception_state",
+      "old": null,
+      "new": "未遮眼；能看见遮眼手和拾荒手，并能指出拾荒手少半截食指"
+    },
+    {
+      "entity_id": "zheyanshou",
+      "field": "usage_state",
+      "old": "遮眼手已撤回，但周拣左眼持续异物感；旧工单“未遮眼”记录疑似与其能力规则相关",
+      "new": "在小满面前拒绝遮蔽目击者，转而张开指缝阻断墙角油墨眼睛看向小满的路径，表现出保护性自主判断"
+    },
+    {
+      "entity_id": "shihuangshou",
+      "field": "condition.observed_by",
+      "old": null,
+      "new": "小满可直接看见拾荒手并指出其食指缺损"
+    },
+    {
+      "entity_id": "paper_work_order_yg0_071",
+      "field": "status",
+      "old": "许灯从昨晚调度台下面发现的旧纸质《夜间环境异常临时处置单》；编号残缺为YG-0-……-071，目击者小满，状态未遮眼；白天系统无此单",
+      "new": "纸单引导周拣找到目击者小满；“未遮眼”状态已被验证为小满能看见异常手，且与遮眼手拒令和油墨眼睛事件相关"
+    },
+    {
+      "entity_id": "laogang_temporary_shelter",
+      "field": "status",
+      "old": null,
+      "new": "白鸥街临时封控后安置受影响人员的旧社区活动中心；官方口径为管线抢修惊吓，小满被安置在儿童观察室3号"
+    },
+    {
+      "entity_id": "child_observation_room_3",
+      "field": "anomaly_status",
+      "old": null,
+      "new": "门口安抚流程含手、袋子、黑色人物关键词；室内出现油墨闭眼纹路，遮眼手主动阻断其窥视小满"
+    },
+    {
+      "entity_id": "black_ink_eye_ch005",
+      "field": "status",
+      "old": null,
+      "new": "出现在儿童观察室3号空气净化器上的黑色油墨闭眼纹路，疑似能窥视小满，被遮眼手阻断视线"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "zhoujian",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "主角",
+      "is_protagonist": true,
+      "payload": {
+        "name": "周拣",
+        "aliases": [
+          "YH-0713",
+          "市政回访",
+          "收垃圾的人"
+        ],
+        "role": "夜间环卫异常处置人员；本章追查旧纸质工单目击者小满，发现遮眼手会违抗自己并保护小满。",
+        "employee_no": "YH-0713"
+      }
+    },
+    {
+      "entity_id": "xudeng",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "name": "许灯",
+        "role": "调度相关人员；本章通过非正式渠道查到小满被送往老港区临时安置点，提醒周拣纸质单不是证据而是麻烦。",
+        "relationship_to_protagonist": "知情协助者/现实约束者"
+      }
+    },
+    {
+      "entity_id": "xiaoman",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "name": "小满",
+        "description": "YG-0尾号071旧纸质工单上的目击者，状态未遮眼；本章在儿童观察室3号正面出场，能看见周拣的遮眼手与拾荒手。",
+        "current_location": "child_observation_room_3",
+        "perception_state": "未遮眼；可见异常手",
+        "first_appeared_chapter": 5
+      }
+    },
+    {
+      "entity_id": "zheyanshou",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "遮眼手",
+        "description": "可遮蔽目击者异常认知并让周拣左眼承受反噬；本章第一次明确拒绝周拣命令，转而保护小满不被油墨眼睛窥视。",
+        "owner": "zhoujian",
+        "current_behavior": "拒绝闭眼/保护小满"
+      }
+    },
+    {
+      "entity_id": "shihuangshou",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "拾荒手",
+        "condition": "少半截食指；小满能直接看见并指出其缺损",
+        "owner": "zhoujian"
+      }
+    },
+    {
+      "entity_id": "paper_work_order_yg0_071",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "YG-0尾号071旧纸质工单",
+        "aliases": [
+          "夜间环境异常临时处置单",
+          "旧纸质工单",
+          "YG-0-……-071"
+        ],
+        "description": "编号残缺、尾号071、盖有残缺“夜转”章的旧纸单；记录目击者小满、状态未遮眼，本章引导周拣找到小满。",
+        "linked_entities": [
+          "xiaoman",
+          "zheyanshou"
+        ]
+      }
+    },
+    {
+      "entity_id": "laogang_temporary_shelter",
+      "action": "upsert",
+      "entity_type": "地点",
+      "tier": "重要",
+      "payload": {
+        "name": "老港区临时安置点",
+        "aliases": [
+          "旧社区活动中心",
+          "临时安置点"
+        ],
+        "description": "白鸥街临时封控后安置人员的社区活动中心；对外口径为管线抢修惊吓，小满被安置在此处儿童观察室3号。",
+        "first_appeared_chapter": 5
+      }
+    },
+    {
+      "entity_id": "child_observation_room_3",
+      "action": "upsert",
+      "entity_type": "地点",
+      "tier": "重要",
+      "payload": {
+        "name": "儿童观察室3号",
+        "aliases": [
+          "三号观察室"
+        ],
+        "description": "小满所在房间，门口贴有含异常关键词的儿童心理安抚流程；章末空气净化器上出现油墨眼睛。",
+        "parent_location": "laogang_temporary_shelter",
+        "first_appeared_chapter": 5
+      }
+    },
+    {
+      "entity_id": "shelter_volunteer_ch005",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "安置点志愿者",
+        "aliases": [
+          "志愿者"
+        ],
+        "role": "老港区临时安置点登记人员，告知周拣小满在三号观察室且登记口径为管线抢修惊吓。",
+        "first_appeared_chapter": 5
+      }
+    },
+    {
+      "entity_id": "daytime_people_ch005",
+      "action": "upsert",
+      "entity_type": "组织",
+      "tier": "重要",
+      "payload": {
+        "name": "白天的人",
+        "description": "小满口中要求她接受管线抢修口径、不要说真相并闭眼的人，具体身份未明，疑似与白班遮蔽流程相关。",
+        "first_mentioned_chapter": 5
+      }
+    },
+    {
+      "entity_id": "black_ink_eye_ch005",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "油墨眼睛",
+        "aliases": [
+          "墙角油墨眼睛",
+          "黑色油墨",
+          "闭着的眼睛"
+        ],
+        "description": "儿童观察室3号空气净化器上突现的黑色油墨闭眼纹路，像湿手指按出的眼睛，被遮眼手主动遮断看向小满的路径。",
+        "first_appeared_chapter": 5
+      }
+    }
+  ],
+  "entities_appeared": [
+    {
+      "id": "zhoujian",
+      "type": "角色",
+      "mentions": [
+        "周拣",
+        "市政回访",
+        "收垃圾的人"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "xudeng",
+      "type": "角色",
+      "mentions": [
+        "许灯"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "xiaoman",
+      "type": "角色",
+      "mentions": [
+        "小满",
+        "目击者"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "zheyanshou",
+      "type": "物品",
+      "mentions": [
+        "遮眼手",
+        "青灰色的手",
+        "那只手"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "shihuangshou",
+      "type": "物品",
+      "mentions": [
+        "拾荒手",
+        "还有一只",
+        "它少了一点"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "paper_work_order_yg0_071",
+      "type": "物品",
+      "mentions": [
+        "纸质工单",
+        "夜间环境异常临时处置单",
+        "YG-0-……-071",
+        "夜转"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "night_sanitation_office",
+      "type": "地点",
+      "mentions": [
+        "夜间环卫处后院",
+        "后院"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "laogang_temporary_shelter",
+      "type": "地点",
+      "mentions": [
+        "老港区临时安置点",
+        "旧社区活动中心"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "id": "child_observation_room_3",
+      "type": "地点",
+      "mentions": [
+        "儿童观察室3号",
+        "三号观察室",
+        "观察室"
+      ],
+      "confidence": 0.91
+    },
+    {
+      "id": "shelter_volunteer_ch005",
+      "type": "角色",
+      "mentions": [
+        "志愿者"
+      ],
+      "confidence": 0.74
+    },
+    {
+      "id": "daytime_people_ch005",
+      "type": "组织",
+      "mentions": [
+        "白天的人",
+        "他们"
+      ],
+      "confidence": 0.68
+    },
+    {
+      "id": "black_ink_eye_ch005",
+      "type": "物品",
+      "mentions": [
+        "黑色油墨",
+        "闭着的眼睛",
+        "那只眼睛"
+      ],
+      "confidence": 0.86
+    }
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "start_line": 3,
+      "end_line": 132,
+      "location": "夜间环卫处后院",
+      "summary": "周拣复看YG-0尾号071旧纸质工单，左眼因“未遮眼”继续疼。许灯查到小满在老港区临时安置点儿童观察室3号，并提醒纸单不是证据而是麻烦，别把小孩当流程。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "paper_work_order_yg0_071",
+        "shihuangshou",
+        "zheyanshou"
+      ],
+      "content": "承接旧工单钩子，将调查目标从机构记录转向目击儿童小满。"
+    },
+    {
+      "index": 2,
+      "start_line": 133,
+      "end_line": 212,
+      "location": "老港区临时安置点/三号观察室门口",
+      "summary": "周拣以市政回访身份进入安置点，志愿者称小满因管线抢修惊吓被送来，未见夜间环卫处人员。三号观察室门口流程补入手、袋子、黑色人物等关键词。",
+      "characters": [
+        "zhoujian",
+        "shelter_volunteer_ch005",
+        "laogang_temporary_shelter",
+        "child_observation_room_3"
+      ],
+      "content": "白天官方口径与异常关键词并置，暴露安置流程知道更多真相。"
+    },
+    {
+      "index": 3,
+      "start_line": 221,
+      "end_line": 327,
+      "location": "儿童观察室3号",
+      "summary": "小满用积木复现昨晚所见：三块黑色、一条分类线，第三块没有颜色并被藏起。她知道周拣是收垃圾的人，也说白天的人教她把异常说成排水管返气并要求她闭眼。",
+      "characters": [
+        "zhoujian",
+        "xiaoman",
+        "child_observation_room_3",
+        "daytime_people_ch005"
+      ],
+      "content": "小满的童言证词揭示昨夜异常未被遮蔽，并留下三黑块分类谜题。"
+    },
+    {
+      "index": 4,
+      "start_line": 329,
+      "end_line": 492,
+      "location": "儿童观察室3号",
+      "summary": "周拣命令遮眼手遮蔽小满，小满却能看见遮眼手与缺指拾荒手。遮眼手拒绝闭合，转向墙角空气净化器上的油墨眼睛，实际遮断其看向小满的路径。",
+      "characters": [
+        "zhoujian",
+        "xiaoman",
+        "zheyanshou",
+        "shihuangshou",
+        "black_ink_eye_ch005"
+      ],
+      "content": "章末强钩子：遮眼手违抗主人不是失控，而是保护未遮眼的小满。"
+    }
+  ],
+  "chapter_meta": {},
+  "dominant_strand": "quest",
+  "summary_text": "---\nchapter: 0005\ntime: \"下午两点零七分\"\nlocation: \"老港区临时安置点儿童观察室3号\"\ncharacters: [\"周拣\", \"许灯\", \"小满\"]\nstate_changes: [\"小满: 纸单目击者→正面出场且未遮眼\", \"遮眼手: 执行遮蔽→拒绝闭眼并保护小满\", \"周拣: 追查旧工单→遭遇油墨眼睛\"]\nhook_type: \"能力反常危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n周拣按许灯线索探视小满，发现安置点流程早写入手、袋子等异常关键词。小满能看见遮眼手和缺指拾荒手，并说白天的人要她闭眼；遮眼手拒绝执行，转而挡住墙角油墨眼睛窥视小满。\n## 伏笔\n- [埋设] 三号观察室流程补入“手”“袋子”“黑色人物”\n- [埋设] 小满积木中的三块黑色与第三块空缺分类\n- [埋设] “白天的人”要求小满闭眼并统一口径\n- [埋设] 油墨眼睛出现在小满身边\n- [埋设] 遮眼手首次违抗周拣命令并保护小满\n## 承接点\n查油墨眼睛与白天的人。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}

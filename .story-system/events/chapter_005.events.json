@@ -1,0 +1,168 @@
+[
+  {
+    "event_id": "evt-ch005-001",
+    "chapter": 5,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "location.current",
+      "old": "夜间环卫处/暂存仓三号",
+      "new": "老港区临时安置点儿童观察室3号",
+      "evidence": "许灯给出老港区临时安置点儿童观察室3号线索后，周拣以市政回访名义前往探视小满。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-002",
+    "chapter": 5,
+    "event_type": "relationship_changed",
+    "subject": "xudeng",
+    "payload": {
+      "to_entity": "zhoujian",
+      "relationship_type": "知情协助/现实提醒",
+      "old": "许灯在白班窗口和暂存仓三号协助周拣绕开流程风险，并交出YG-0尾号071旧纸质工单",
+      "new": "许灯通过社区志愿者线索查到小满所在观察室，继续帮周拣绕流程；同时提醒纸质单不是证据而是麻烦，并要求他别把小孩当流程",
+      "evidence": "许灯交给周拣写有老港区临时安置点、儿童观察室3号的小票，并说别把小孩也当流程。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-003",
+    "chapter": 5,
+    "event_type": "character_state_changed",
+    "subject": "paper_work_order_yg0_071",
+    "payload": {
+      "field": "status",
+      "old": "许灯从昨晚调度台下面发现的旧纸质《夜间环境异常临时处置单》；编号残缺为YG-0-……-071，目击者小满，状态未遮眼；白天系统无此单",
+      "new": "旧纸质工单继续触发周拣左眼疼痛；其目击者小满被确认在老港区临时安置点儿童观察室3号，未遮眼状态与遮眼手拒绝执行直接相关",
+      "evidence": "周拣在后院复看工单，看到状态未遮眼时左眼疼；随后按小票线索找到小满。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-004",
+    "chapter": 5,
+    "event_type": "world_rule_revealed",
+    "subject": "child_observation_room_3",
+    "payload": {
+      "rule_content": "儿童心理安抚流程要求不追问刺激性细节、不否认儿童所见、不引导儿童重复描述；若儿童提及“手”“袋子”“黑色人物”，须记录原话并通知负责人。",
+      "rule_category": "异常目击儿童处置流程",
+      "scope": "老港区临时安置点儿童观察室及相关白天安抚流程"
+    }
+  },
+  {
+    "event_id": "evt-ch005-005",
+    "chapter": 5,
+    "event_type": "open_loop_created",
+    "subject": "child_observation_room_3",
+    "payload": {
+      "content": "三号观察室门口崭新的儿童心理安抚流程中，第四条后来补入“手”“袋子”“黑色人物”等异常关键词，说明白天安置流程已提前知道昨夜异常的核心形态。",
+      "loop_type": "流程异常/信息来源",
+      "unanswered_question": "是谁在白天流程中补入这些异常关键词，负责人是谁，他们为何知道手、袋子和黑色人物？",
+      "urgency": 70,
+      "planted_chapter": 5,
+      "expected_payoff": "后续追查安置点负责人和白天流程与夜间异常记录的连接。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-006",
+    "chapter": 5,
+    "event_type": "character_state_changed",
+    "subject": "xiaoman",
+    "payload": {
+      "field": "status",
+      "old": "旧纸质工单上的目击者，状态标注为未遮眼，尚未正面出场",
+      "new": "小满正面出场，被安置在老港区临时安置点儿童观察室3号；她记得昨晚异常，不接受管线抢修口径，并能看见周拣袖口里的遮眼手与拾荒手",
+      "evidence": "小满说管子会喘气吗、你是收垃圾的人，并指出周拣袖子里有两只手，其中一只少了一点。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-007",
+    "chapter": 5,
+    "event_type": "open_loop_created",
+    "subject": "xiaoman",
+    "payload": {
+      "content": "小满用三块黑色积木、红色积木、黄色积木与灰色分类线复现昨晚所见，其中第三块黑色积木旁边没有颜色，随后又被她藏到身后。",
+      "loop_type": "目击证词/分类谜题",
+      "unanswered_question": "三块黑色积木分别对应昨晚哪些异常，红色、黄色和空缺代表什么分类状态，第三个未配色对象为何被隐藏？",
+      "urgency": 75,
+      "planted_chapter": 5,
+      "expected_payoff": "后续从小满证词还原昨夜三类异常与第三个未分类对象。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-008",
+    "chapter": 5,
+    "event_type": "open_loop_created",
+    "subject": "daytime_people_ch005",
+    "payload": {
+      "content": "小满说“白天的人”不许她说真相，并教她把昨夜异常称作管线抢修、排水管返气，还要求她闭眼。",
+      "loop_type": "人物身份/记忆遮蔽",
+      "unanswered_question": "白天的人是谁，他们为什么要小满闭眼，是否与白班系统遮蔽夜间异常、遮眼手规则有关？",
+      "urgency": 80,
+      "planted_chapter": 5,
+      "expected_payoff": "后续查明安置点或白班流程中要求目击儿童闭眼的操作者。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-009",
+    "chapter": 5,
+    "event_type": "character_state_changed",
+    "subject": "zheyanshou",
+    "payload": {
+      "field": "usage_state",
+      "old": "遮眼手已撤回，但周拣左眼持续异物感；旧工单“未遮眼”记录疑似与其能力规则相关",
+      "new": "遮眼手在小满面前拒绝按周拣命令闭合遮蔽，五指停在半张状态并转向墙角，实际阻断墙角油墨眼睛窥视小满的路径",
+      "evidence": "周拣反复命令遮眼、执行、闭眼，遮眼手却偏向墙角并挡在小满与油墨眼睛之间。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-010",
+    "chapter": 5,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "physical_condition.left_eye",
+      "old": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧",
+      "new": "周拣接近小满和命令遮眼手时左眼持续加重疼痛，痛感像遮眼手把他的眼皮往反方向撑，提示未遮眼状态与遮眼手自主拒令存在直接反噬",
+      "evidence": "周拣在后院、观察室门口、小满说他们要我闭眼以及遮眼手拒令时多次左眼疼痛加重。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-011",
+    "chapter": 5,
+    "event_type": "character_state_changed",
+    "subject": "shihuangshou",
+    "payload": {
+      "field": "condition.observed_by",
+      "old": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌",
+      "new": "拾荒手缺失半截食指的状态能被小满直接看见并准确指出，说明小满的未遮眼状态可越过普通人不可见规则",
+      "evidence": "小满看向周拣另一只袖子，说还有一只，并比了比食指：它少了一点。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-012",
+    "chapter": 5,
+    "event_type": "open_loop_created",
+    "subject": "black_ink_eye_ch005",
+    "payload": {
+      "content": "三号观察室墙角空气净化器上突然出现黑色油墨指印般的闭眼纹路，它像一只闭着的眼睛，并被遮眼手主动遮断看向小满的路径。",
+      "loop_type": "新异常/窥视者",
+      "unanswered_question": "油墨眼睛是什么，它为何出现在小满身边，又为何需要遮眼手主动保护小满而不是遮住她的眼睛？",
+      "urgency": 90,
+      "planted_chapter": 5,
+      "expected_payoff": "下一章或后续解释油墨眼睛来源、窥视对象与遮眼手自主保护规则。"
+    }
+  },
+  {
+    "event_id": "evt-ch005-013",
+    "chapter": 5,
+    "event_type": "open_loop_created",
+    "subject": "zheyanshou",
+    "payload": {
+      "content": "遮眼手第一次明确违抗周拣“遮眼”“执行”“闭眼”的连续命令，且违抗并非失控，而像是在选择保护小满。",
+      "loop_type": "能力反常/自主意识",
+      "unanswered_question": "遮眼手为何不肯闭眼，它是否拥有自主判断，未遮眼的小满与它之间存在什么规则连接？",
+      "urgency": 85,
+      "planted_chapter": 5,
+      "expected_payoff": "后续揭示遮眼手的绑定代价、自主意识和未遮眼目击者规则。"
+    }
+  }
+]

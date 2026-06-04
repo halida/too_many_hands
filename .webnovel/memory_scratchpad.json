@@ -44,12 +44,12 @@
       "payload": {
         "old_value": "夜间环卫处后门"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 1,
       "evidence": [
         "state_change:zhoujian:location.current:1"
       ],
-      "updated_at": "2026-06-03T23:46:21"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-88b10ace0353cc3a",
@@ -619,12 +619,12 @@
       "payload": {
         "old_value": "用于遮蔽老陈视线，周拣左眼受反噬"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "state_change:zheyanshou:usage_state:3"
       ],
-      "updated_at": "2026-06-04T09:25:44"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-426ae205b6cde8f9",
@@ -797,12 +797,12 @@
       "payload": {
         "old_value": "工单YG-1-0203-117：三袋异常生活垃圾已完成临时封存，封存完成度100%；处置人员字段变为待复核，并新增YH-0713回收完成记录"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "state_change:zhoujian:task.current:4"
       ],
-      "updated_at": "2026-06-04T10:12:40"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-15583c554aba5d9a",
@@ -831,12 +831,12 @@
       "payload": {
         "old_value": "遮眼手撤回一半后刺痛仍未消失，像有看不见的砂"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "state_change:zhoujian:physical_condition.left_eye:4"
       ],
-      "updated_at": "2026-06-04T10:12:40"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-0c0f0595dbd45a19",
@@ -984,12 +984,12 @@
       "payload": {
         "old_value": null
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "state_change:paper_work_order_yg0_071:status:4"
       ],
-      "updated_at": "2026-06-04T10:12:40"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-034797ce3820aac4",
@@ -1001,12 +1001,12 @@
       "payload": {
         "old_value": null
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "state_change:xiaoman:clue_status:4"
       ],
-      "updated_at": "2026-06-04T10:12:40"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-dadca44684237067",
@@ -1019,12 +1019,12 @@
         "tier": "主角",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "entity_new:zhoujian:4"
       ],
-      "updated_at": "2026-06-04T10:12:40"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-756cff21ec72e9c8",
@@ -1037,12 +1037,12 @@
         "tier": "重要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "entity_new:xudeng:4"
       ],
-      "updated_at": "2026-06-04T10:12:40"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-1de87959df39cbd0",
@@ -1163,12 +1163,12 @@
         "tier": "重要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "entity_new:paper_work_order_yg0_071:4"
       ],
-      "updated_at": "2026-06-04T10:12:41"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-7eac4448860859af",
@@ -1181,12 +1181,12 @@
         "tier": "重要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "entity_new:xiaoman:4"
       ],
-      "updated_at": "2026-06-04T10:12:41"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-08ad3f5d3a12297f",
@@ -1217,12 +1217,12 @@
         "tier": "重要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "entity_new:shihuangshou:4"
       ],
-      "updated_at": "2026-06-04T10:12:41"
+      "updated_at": "2026-06-04T10:23:25"
     },
     {
       "id": "mem-character_state-db7d2666f15e13d9",
@@ -1235,12 +1235,397 @@
         "tier": "重要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "entity_new:zheyanshou:4"
       ],
-      "updated_at": "2026-06-04T10:12:41"
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-7627fe3ca78e62d1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "location.current",
+      "value": "老港区临时安置点儿童观察室3号",
+      "payload": {
+        "old_value": "夜间环卫处/暂存仓三号"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:zhoujian:location.current:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-ed9263ff7251d46a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "task.current",
+      "value": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛",
+      "payload": {
+        "old_value": "三只封存箱已带回夜间环卫处并以低危复核件名义入暂存仓三号；YH-0713回收完成记录仍存在"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:zhoujian:task.current:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-67e89e7e5a523f02",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.left_eye",
+      "value": "接近小满、未遮眼线索和遮眼手拒令时疼痛进一步加重，像眼皮被反向撑开",
+      "payload": {
+        "old_value": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.left_eye:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-2c9cf2e515a2ad61",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xiaoman",
+      "field": "clue_status",
+      "value": "已在老港区临时安置点儿童观察室3号正面出场；记得昨夜异常，被白天的人要求接受管线抢修口径并闭眼",
+      "payload": {
+        "old_value": "旧纸质工单上的目击者，状态标注为未遮眼，尚未正面出场"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:xiaoman:clue_status:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-49a9bd0facaa2d56",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xiaoman",
+      "field": "perception_state",
+      "value": "未遮眼；能看见遮眼手和拾荒手，并能指出拾荒手少半截食指",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:xiaoman:perception_state:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-c545a47f7a1679d2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zheyanshou",
+      "field": "usage_state",
+      "value": "在小满面前拒绝遮蔽目击者，转而张开指缝阻断墙角油墨眼睛看向小满的路径，表现出保护性自主判断",
+      "payload": {
+        "old_value": "遮眼手已撤回，但周拣左眼持续异物感；旧工单“未遮眼”记录疑似与其能力规则相关"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:zheyanshou:usage_state:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-571f905833bb29a6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "condition.observed_by",
+      "value": "小满可直接看见拾荒手并指出其食指缺损",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:shihuangshou:condition.observed_by:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-e2786bfaf43844ef",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "paper_work_order_yg0_071",
+      "field": "status",
+      "value": "纸单引导周拣找到目击者小满；“未遮眼”状态已被验证为小满能看见异常手，且与遮眼手拒令和油墨眼睛事件相关",
+      "payload": {
+        "old_value": "许灯从昨晚调度台下面发现的旧纸质《夜间环境异常临时处置单》；编号残缺为YG-0-……-071，目击者小满，状态未遮眼；白天系统无此单"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:paper_work_order_yg0_071:status:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-78b9c7f4f9f34562",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "laogang_temporary_shelter",
+      "field": "status",
+      "value": "白鸥街临时封控后安置受影响人员的旧社区活动中心；官方口径为管线抢修惊吓，小满被安置在儿童观察室3号",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:laogang_temporary_shelter:status:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-0c5eae58c30241ba",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "child_observation_room_3",
+      "field": "anomaly_status",
+      "value": "门口安抚流程含手、袋子、黑色人物关键词；室内出现油墨闭眼纹路，遮眼手主动阻断其窥视小满",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:child_observation_room_3:anomaly_status:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-42bb3e4c997c027d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_ink_eye_ch005",
+      "field": "status",
+      "value": "出现在儿童观察室3号空气净化器上的黑色油墨闭眼纹路，疑似能窥视小满，被遮眼手阻断视线",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:black_ink_eye_ch005:status:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-b843c1ef35f841ff",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "first_seen",
+      "value": "周拣",
+      "payload": {
+        "tier": "主角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:zhoujian:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-892425584a38d808",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "first_seen",
+      "value": "许灯",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:xudeng:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-d0e5dba1e242ad32",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xiaoman",
+      "field": "first_seen",
+      "value": "小满",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:xiaoman:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-ace3577a92df2d8b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zheyanshou",
+      "field": "first_seen",
+      "value": "遮眼手",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:zheyanshou:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-3f4faed0c1c13faa",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "first_seen",
+      "value": "拾荒手",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:shihuangshou:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-77418c0c94e1e36a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "paper_work_order_yg0_071",
+      "field": "first_seen",
+      "value": "YG-0尾号071旧纸质工单",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:paper_work_order_yg0_071:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-0c117bf0c2073c78",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "laogang_temporary_shelter",
+      "field": "first_seen",
+      "value": "老港区临时安置点",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:laogang_temporary_shelter:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-faec82924c20ce91",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "child_observation_room_3",
+      "field": "first_seen",
+      "value": "儿童观察室3号",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:child_observation_room_3:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-61a09e8063514c39",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shelter_volunteer_ch005",
+      "field": "first_seen",
+      "value": "安置点志愿者",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:shelter_volunteer_ch005:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-dfd4b524153068d2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "daytime_people_ch005",
+      "field": "first_seen",
+      "value": "白天的人",
+      "payload": {
+        "tier": "重要",
+        "type": "组织"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:daytime_people_ch005:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-8dde634756dab146",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_ink_eye_ch005",
+      "field": "first_seen",
+      "value": "油墨眼睛",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "entity_new:black_ink_eye_ch005:5"
+      ],
+      "updated_at": "2026-06-04T10:23:25"
     }
   ],
   "story_facts": [],
@@ -1424,6 +1809,24 @@
         "memory_facts:world_rule:4"
       ],
       "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-world_rule-2a5122f17ded5995",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "异常目击儿童处置流程",
+      "field": "world_rule_revealed",
+      "value": "儿童心理安抚流程要求不追问刺激性细节、不否认儿童所见、不引导儿童重复描述；若儿童提及“手”“袋子”“黑色人物”，须记录原话并通知负责人。",
+      "payload": {
+        "scope": "老港区临时安置点儿童观察室及相关白天安抚流程",
+        "rule_text": "儿童心理安抚流程要求不追问刺激性细节、不否认儿童所见、不引导儿童重复描述；若儿童提及“手”“袋子”“黑色人物”，须记录原话并通知负责人。"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "memory_facts:world_rule:5"
+      ],
+      "updated_at": "2026-06-04T10:23:26"
     }
   ],
   "timeline": [],
@@ -1627,13 +2030,113 @@
         "memory_facts:open_loop:4"
       ],
       "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-open_loop-de8e3ea7d82f92b2",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "三号观察室门口崭新的儿童心理安抚流程中，第四条后来补入“手”“袋子”“黑色人物”等异常关键词，说明白天安置流程已提前知道昨夜异常的核心形态。",
+      "field": "status",
+      "value": "三号观察室门口崭新的儿童心理安抚流程中，第四条后来补入“手”“袋子”“黑色人物”等异常关键词，说明白天安置流程已提前知道昨夜异常的核心形态。",
+      "payload": {
+        "urgency": 70.0,
+        "planted_chapter": 5,
+        "expected_payoff": "后续追查安置点负责人和白天流程与夜间异常记录的连接。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "memory_facts:open_loop:5"
+      ],
+      "updated_at": "2026-06-04T10:23:26"
+    },
+    {
+      "id": "mem-open_loop-046e5cca4e03ff45",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "小满用三块黑色积木、红色积木、黄色积木与灰色分类线复现昨晚所见，其中第三块黑色积木旁边没有颜色，随后又被她藏到身后。",
+      "field": "status",
+      "value": "小满用三块黑色积木、红色积木、黄色积木与灰色分类线复现昨晚所见，其中第三块黑色积木旁边没有颜色，随后又被她藏到身后。",
+      "payload": {
+        "urgency": 75.0,
+        "planted_chapter": 5,
+        "expected_payoff": "后续从小满证词还原昨夜三类异常与第三个未分类对象。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "memory_facts:open_loop:5"
+      ],
+      "updated_at": "2026-06-04T10:23:26"
+    },
+    {
+      "id": "mem-open_loop-031c50125a0bda4b",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "小满说“白天的人”不许她说真相，并教她把昨夜异常称作管线抢修、排水管返气，还要求她闭眼。",
+      "field": "status",
+      "value": "小满说“白天的人”不许她说真相，并教她把昨夜异常称作管线抢修、排水管返气，还要求她闭眼。",
+      "payload": {
+        "urgency": 80.0,
+        "planted_chapter": 5,
+        "expected_payoff": "后续查明安置点或白班流程中要求目击儿童闭眼的操作者。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "memory_facts:open_loop:5"
+      ],
+      "updated_at": "2026-06-04T10:23:26"
+    },
+    {
+      "id": "mem-open_loop-e25970539bae38ff",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "三号观察室墙角空气净化器上突然出现黑色油墨指印般的闭眼纹路，它像一只闭着的眼睛，并被遮眼手主动遮断看向小满的路径。",
+      "field": "status",
+      "value": "三号观察室墙角空气净化器上突然出现黑色油墨指印般的闭眼纹路，它像一只闭着的眼睛，并被遮眼手主动遮断看向小满的路径。",
+      "payload": {
+        "urgency": 90.0,
+        "planted_chapter": 5,
+        "expected_payoff": "下一章或后续解释油墨眼睛来源、窥视对象与遮眼手自主保护规则。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "memory_facts:open_loop:5"
+      ],
+      "updated_at": "2026-06-04T10:23:26"
+    },
+    {
+      "id": "mem-open_loop-935e368aa8824ded",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "遮眼手第一次明确违抗周拣“遮眼”“执行”“闭眼”的连续命令，且违抗并非失控，而像是在选择保护小满。",
+      "field": "status",
+      "value": "遮眼手第一次明确违抗周拣“遮眼”“执行”“闭眼”的连续命令，且违抗并非失控，而像是在选择保护小满。",
+      "payload": {
+        "urgency": 85.0,
+        "planted_chapter": 5,
+        "expected_payoff": "后续揭示遮眼手的绑定代价、自主意识和未遮眼目击者规则。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "memory_facts:open_loop:5"
+      ],
+      "updated_at": "2026-06-04T10:23:26"
     }
   ],
   "reader_promises": [],
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-06-04T10:12:41",
-    "total_items": 91
+    "last_updated": "2026-06-04T10:23:26",
+    "total_items": 119
   }
 }

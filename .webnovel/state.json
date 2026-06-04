@@ -32,9 +32,9 @@
     "cultivation_subtiers": "每级按污染扩散范围、规则强度、可回收性划分低/中/高危"
   },
   "progress": {
-    "current_chapter": 4,
-    "total_words": 16069,
-    "last_updated": "2026-06-04 10:12:40",
+    "current_chapter": 5,
+    "total_words": 19586,
+    "last_updated": "2026-06-04 10:23:25",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -48,7 +48,8 @@
       "1": "chapter_committed",
       "2": "chapter_committed",
       "3": "chapter_committed",
-      "4": "chapter_committed"
+      "4": "chapter_committed",
+      "5": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -59,7 +60,7 @@
       "bottleneck": ""
     },
     "location": {
-      "current": "老港区白鸥街17号后巷临时投放点",
+      "current": "老港区临时安置点儿童观察室3号",
       "last_chapter": 0
     },
     "golden_finger": {
@@ -76,13 +77,13 @@
       "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
     },
     "task": {
-      "current": "三只封存箱已带回夜间环卫处并以低危复核件名义入暂存仓三号；YH-0713回收完成记录仍存在"
+      "current": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛"
     },
     "ability_usage": {
       "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
     },
     "physical_condition": {
-      "left_eye": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧",
+      "left_eye": "接近小满、未遮眼线索和遮眼手拒令时疼痛进一步加重，像眼皮被反向撑开",
       "right_hand": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起"
     }
   },
@@ -101,11 +102,11 @@
   "review_checkpoints": [],
   "chapter_meta": {},
   "strand_tracker": {
-    "last_quest_chapter": 4,
+    "last_quest_chapter": 5,
     "last_fire_chapter": 0,
     "last_constellation_chapter": 0,
     "current_dominant": "quest",
-    "chapters_since_switch": 3,
+    "chapters_since_switch": 4,
     "history": [
       {
         "chapter": 2,
@@ -117,6 +118,10 @@
       },
       {
         "chapter": 4,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 5,
         "dominant": "quest"
       }
     ]
@@ -130,16 +135,16 @@
         "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
       },
       "location": {
-        "current": "老港区白鸥街17号后巷临时投放点"
+        "current": "老港区临时安置点儿童观察室3号"
       },
       "task": {
-        "current": "三只封存箱已带回夜间环卫处并以低危复核件名义入暂存仓三号；YH-0713回收完成记录仍存在"
+        "current": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛"
       },
       "ability_usage": {
         "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
       },
       "physical_condition": {
-        "left_eye": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧",
+        "left_eye": "接近小满、未遮眼线索和遮眼手拒令时疼痛进一步加重，像眼皮被反向撑开",
         "right_hand": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起"
       }
     },
@@ -170,11 +175,12 @@
     },
     "shihuangshou": {
       "condition": {
-        "aftereffect": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌"
+        "aftereffect": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌",
+        "observed_by": "小满可直接看见拾荒手并指出其食指缺损"
       }
     },
     "zheyanshou": {
-      "usage_state": "二号袋封存后撤回一半；老陈对异常细节记忆被模糊",
+      "usage_state": "在小满面前拒绝遮蔽目击者，转而张开指缝阻断墙角油墨眼睛看向小满的路径，表现出保护性自主判断",
       "aftereffect": "遮眼手已撤回，但周拣左眼持续异物感；旧工单“未遮眼”记录疑似与其能力规则相关"
     },
     "wugang_night_env_platform": {
@@ -198,10 +204,21 @@
       }
     },
     "paper_work_order_yg0_071": {
-      "status": "许灯从昨晚调度台下面发现的旧纸质《夜间环境异常临时处置单》；编号残缺为YG-0-……-071，目击者小满，状态未遮眼；白天系统无此单"
+      "status": "纸单引导周拣找到目击者小满；“未遮眼”状态已被验证为小满能看见异常手，且与遮眼手拒令和油墨眼睛事件相关"
     },
     "xiaoman": {
-      "clue_status": "旧纸质工单上的目击者，状态标注为未遮眼，尚未正面出场"
+      "clue_status": "已在老港区临时安置点儿童观察室3号正面出场；记得昨夜异常，被白天的人要求接受管线抢修口径并闭眼",
+      "perception_state": "未遮眼；能看见遮眼手和拾荒手，并能指出拾荒手少半截食指",
+      "status": "小满正面出场，被安置在老港区临时安置点儿童观察室3号；她记得昨晚异常，不接受管线抢修口径，并能看见周拣袖口里的遮眼手与拾荒手"
+    },
+    "laogang_temporary_shelter": {
+      "status": "白鸥街临时封控后安置受影响人员的旧社区活动中心；官方口径为管线抢修惊吓，小满被安置在儿童观察室3号"
+    },
+    "child_observation_room_3": {
+      "anomaly_status": "门口安抚流程含手、袋子、黑色人物关键词；室内出现油墨闭眼纹路，遮眼手主动阻断其窥视小满"
+    },
+    "black_ink_eye_ch005": {
+      "status": "出现在儿童观察室3号空气净化器上的黑色油墨闭眼纹路，疑似能窥视小满，被遮眼手阻断视线"
     }
   }
 }
