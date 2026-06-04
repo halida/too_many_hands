@@ -32,9 +32,9 @@
     "cultivation_subtiers": "每级按污染扩散范围、规则强度、可回收性划分低/中/高危"
   },
   "progress": {
-    "current_chapter": 2,
-    "total_words": 8315,
-    "last_updated": "2026-06-04 00:03:10",
+    "current_chapter": 3,
+    "total_words": 12189,
+    "last_updated": "2026-06-04 09:25:44",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -46,7 +46,8 @@
     ],
     "chapter_status": {
       "1": "chapter_committed",
-      "2": "chapter_committed"
+      "2": "chapter_committed",
+      "3": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -69,13 +70,18 @@
     "attributes": {},
     "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
     "identity": {
-      "work_id": "YH-0713"
+      "work_id": "YH-0713",
+      "system_status": "YH-0713同时被第三袋旧标签标为处置对象，并在工单App中出现回收完成记录"
     },
     "task": {
-      "current": "工单YG-1-0203-117：处置三袋生活垃圾异常呼吸"
+      "current": "工单YG-1-0203-117：三袋异常生活垃圾已完成临时封存，封存完成度100%；处置人员字段变为待复核，并新增YH-0713回收完成记录"
     },
     "ability_usage": {
       "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
+    },
+    "physical_condition": {
+      "left_eye": "遮眼手撤回一半后刺痛仍未消失，像有看不见的砂",
+      "right_hand": "强行复核第三袋时掌心YH-0713烫如火铁，拾荒手受损时右手猛抽"
     }
   },
   "relationships": {},
@@ -93,14 +99,18 @@
   "review_checkpoints": [],
   "chapter_meta": {},
   "strand_tracker": {
-    "last_quest_chapter": 2,
+    "last_quest_chapter": 3,
     "last_fire_chapter": 0,
     "last_constellation_chapter": 0,
     "current_dominant": "quest",
-    "chapters_since_switch": 1,
+    "chapters_since_switch": 2,
     "history": [
       {
         "chapter": 2,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 3,
         "dominant": "quest"
       }
     ]
@@ -109,31 +119,52 @@
     "zhoujian": {
       "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
       "identity": {
-        "work_id": "YH-0713"
+        "work_id": "YH-0713",
+        "system_status": "YH-0713同时被第三袋旧标签标为处置对象，并在工单App中出现回收完成记录"
       },
       "location": {
         "current": "老港区白鸥街17号后巷临时投放点"
       },
       "task": {
-        "current": "工单YG-1-0203-117：三袋异常垃圾现场复核，第二袋已临时判定为不可回收物并建议二次封存"
+        "current": "工单YG-1-0203-117：三袋异常生活垃圾已完成临时封存，封存完成度100%；处置人员字段变为待复核，并新增YH-0713回收完成记录"
       },
       "ability_usage": {
         "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
       },
       "physical_condition": {
-        "left_eye": "因维持遮眼手多次刺痛、短暂发黑，存在眼部反噬风险"
+        "left_eye": "遮眼手撤回一半后刺痛仍未消失，像有看不见的砂",
+        "right_hand": "强行复核第三袋时掌心YH-0713烫如火铁，拾荒手受损时右手猛抽"
       }
     },
     "breathing_garbage_bags_ch001": {
-      "status": "第一袋贴灰卡后稳定为待复核；第二袋因持续发声、诱导回应和尝试越线被黑卡临时判定为不可回收物；第三袋本章暂时安静",
+      "status": "三袋异常生活垃圾均已完成临时封存；第三袋最重，疑似承载已被系统处理完的人或YH-0713回收记录",
       "second_bag": {
-        "internal_seal": "袋内出现夜间环卫处内部封存条，编号YH-WB3-临封-071，指向外包三队"
+        "internal_seal": "袋内出现夜间环卫处内部封存条，编号YH-WB3-临封-071，指向外包三队",
+        "status": "触发类人声纹与内部封存物提示；周拣确认不救援、不移交封存科，以“正在呼吸”为原因完成二次封存；封存完成度推进到66%"
+      },
+      "first_bag": {
+        "status": "已完成待复核封存；封存完成度推进到33%"
+      },
+      "third_bag": {
+        "status": "标签下显出已回收；旧标签显示处置对象YH-0713、状态回收完成、回收方式夜间转运；被临时封存但仍用周拣声音复述回收完成"
       }
     },
     "baioujie_baoan": {
       "identity": {
         "name_or_alias": "老陈；白鸥街保安"
+      },
+      "memory_state": "记得害怕，但记不清害怕的形状，异常现场细节被遮眼手模糊"
+    },
+    "internal_seal_yh_wb3_071": {
+      "trace": {
+        "clue_status": "格式确认属外包三队临时封存编号；071尾号疑似去年旧码头片区一批临封件，但记录可能已不在"
       }
+    },
+    "shihuangshou": {
+      "condition": "强行复核第三袋后少掉半截食指，只剩四根半手指"
+    },
+    "zheyanshou": {
+      "usage_state": "二号袋封存后撤回一半；老陈对异常细节记忆被模糊"
     }
   }
 }

@@ -2,90 +2,116 @@
   "pending": [],
   "accepted": [
     {
-      "mention": "周拣",
+      "mention": "周拣 / YH-0713",
       "entity_id": "zhoujian",
       "entity_type": "角色",
       "confidence": 0.99,
-      "basis": "全章主视角处置人员，承接上一章YH-0713工号与三袋垃圾工单。"
+      "basis": "全章主视角处置人员，工单App显示处置人员YH-0713，第三袋也将YH-0713标为处置对象。"
     },
     {
       "mention": "许灯",
       "entity_id": "xudeng",
       "entity_type": "角色",
-      "confidence": 0.96,
-      "basis": "耳机中远程记录测试、查询守则与提醒周拣使用遮眼手代价的同一支援人员。"
+      "confidence": 0.97,
+      "basis": "耳机中远程支援、查询封条格式并提醒周拣撤离和不要强行复核第三袋。"
     },
     {
-      "mention": "保安 / 老陈",
+      "mention": "老陈 / 保安",
       "entity_id": "baioujie_baoan",
       "entity_type": "角色",
-      "confidence": 0.88,
-      "basis": "巷口保安被第二袋及电话另一端妻子称为老陈，仍为上一章白鸥街保安。"
+      "confidence": 0.9,
+      "basis": "巷口保安继续在场，关心妻子是否在家并在遮眼影响后记忆模糊。"
     },
     {
-      "mention": "秀芬 / 保安老婆 / 嫂子",
+      "mention": "老陈老婆 / 女人",
       "entity_id": "chen_xiufen",
       "entity_type": "角色",
-      "confidence": 0.72,
-      "basis": "保安听见第二袋女声时脱口称秀芬，后电话接通的女声被周拣称嫂子，推定为老陈妻子；姓名有口吃截断，保留warning。"
+      "confidence": 0.7,
+      "basis": "未直接出场，仅通过老陈提及和第二袋模仿其电话尾音出现，沿用上一章妻子实体，保留中置信度。"
     },
     {
       "mention": "遮眼手",
       "entity_id": "zheyanshou",
       "entity_type": "物品",
-      "confidence": 0.91,
-      "basis": "从周拣袖口翻出的青灰色手，功能为遮蔽普通目击者视线，表现与上一章拾荒手不同。"
+      "confidence": 0.92,
+      "basis": "趴在周拣左手背、影响老陈视线和记忆，随后缩回袖口，与上一章青灰色遮眼手能力一致。"
+    },
+    {
+      "mention": "拾荒手 / 灰白小手",
+      "entity_id": "shihuangshou",
+      "entity_type": "物品",
+      "confidence": 0.9,
+      "basis": "周拣叫“拾荒”后从袖口探出的灰白小手，用于抠第三袋标签复核，代价为少了半截食指。"
     },
     {
       "mention": "三袋垃圾 / 第一袋 / 第二袋 / 第三袋",
       "entity_id": "breathing_garbage_bags_ch001",
       "entity_type": "物品",
-      "confidence": 0.9,
-      "basis": "同一现场三只异常垃圾袋；本章进一步区分第一袋待复核、第二袋不可回收、第三袋暂时安静。"
+      "confidence": 0.92,
+      "basis": "延续前两章白鸥街三只异常垃圾袋，本章全部临时封存，第三袋揭示与YH-0713回收完成记录相关。"
     },
     {
-      "mention": "工单App / 平台 / 公开守则 / 内部版",
+      "mention": "YH-WB3-临封-071封条",
+      "entity_id": "internal_seal_yh_wb3_071",
+      "entity_type": "物品",
+      "confidence": 0.95,
+      "basis": "第二袋内露出的封条编号与上一章章末一致，许灯确认格式属于外包三队临时封存编号。"
+    },
+    {
+      "mention": "外包三队 / WB3",
+      "entity_id": "night_sanitation_outsource_team_3",
+      "entity_type": "组织",
+      "confidence": 0.94,
+      "basis": "正文明确WB3即外包三队，也是周拣班组。"
+    },
+    {
+      "mention": "工单App / 调度后台 / 系统",
       "entity_id": "wugang_night_env_platform",
       "entity_type": "组织",
       "confidence": 0.9,
-      "basis": "与上一章雾港市夜间环境异常处置平台同源，负责提示规则冲突与处置流程。"
+      "basis": "负责显示封存完成度、二次确认、调度后台同步与YH-0713回收完成新记录。"
     },
     {
-      "mention": "外包三队 / WB3 / 周拣所在班组",
-      "entity_id": "night_sanitation_outsource_team_3",
-      "entity_type": "组织",
-      "confidence": 0.92,
-      "basis": "封条编号YH-WB3指向夜间环卫服务外包三队，正文明确为周拣所在班组。"
-    },
-    {
-      "mention": "罗闻",
-      "entity_id": "luowen",
-      "entity_type": "角色",
-      "confidence": 0.7,
-      "basis": "只在许灯与周拣对话中被提及为今晚值班主任，未正面出场；按0.5-0.8规则接受并记录warning。"
-    },
-    {
-      "mention": "老港区白鸥街17号后巷临时投放点 / 巷口 / 分类线",
+      "mention": "白鸥街17号后巷 / 巷口 / 分类线",
       "entity_id": "baiou_street_17_back_alley",
       "entity_type": "地点",
       "confidence": 0.95,
-      "basis": "全章主要现场，延续上一章处置地点。"
+      "basis": "全章处置现场，延续前两章临时投放点和分类线。"
+    },
+    {
+      "mention": "封存科",
+      "entity_id": "seal_department",
+      "entity_type": "组织",
+      "confidence": 0.78,
+      "basis": "系统提示内部封存物按流程需移交封存科，但未正面出场；按中置信度接受并记录warning。"
+    },
+    {
+      "mention": "旧码头片区临封件",
+      "entity_id": "old_dock_temp_seal_batch",
+      "entity_type": "物品",
+      "confidence": 0.74,
+      "basis": "许灯仅从编号顺序推测071尾号对应去年旧码头片区一批临封件，记录不保证还在；按中置信度接受。"
     }
   ],
   "warnings": [
     {
       "code": "medium_confidence_entity",
       "entity_id": "chen_xiufen",
-      "message": "秀芬姓名来自保安受惊时的口吃称呼，虽与电话中妻子身份吻合，但仍为中置信度。"
+      "message": "本章仅以老陈老婆和第二袋模仿电话尾音形式出现，沿用上一章秀芬实体。"
     },
     {
       "code": "medium_confidence_entity",
-      "entity_id": "luowen",
-      "message": "罗闻仅被提及为值班主任，未正面出场，按中置信度暂收。"
+      "entity_id": "seal_department",
+      "message": "封存科只在系统流程与许灯提醒中提及，未正面出场。"
+    },
+    {
+      "code": "medium_confidence_entity",
+      "entity_id": "old_dock_temp_seal_batch",
+      "message": "旧码头片区临封件为许灯基于编号顺序推测，记录可能不存在。"
     },
     {
       "code": "index_unavailable",
-      "message": "python命令不可用；python3调用索引脚本失败，缺少pydantic；本章消歧基于已读state/memory与正文上下文。"
+      "message": "python命令不可用；python3调用索引脚本失败，缺少pydantic；本章消歧基于现有tmp artifacts与正文上下文。"
     }
   ]
 }

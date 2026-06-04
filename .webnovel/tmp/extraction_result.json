@@ -1,217 +1,262 @@
 {
   "accepted_events": [
     {
-      "event_id": "evt-ch002-001",
-      "chapter": 2,
-      "event_type": "character_state_changed",
-      "subject": "zhoujian",
-      "payload": {
-        "field": "task.current",
-        "old": "工单YG-1-0203-117：处置三袋生活垃圾异常呼吸",
-        "new": "工单YG-1-0203-117：三袋异常垃圾现场复核，第二袋已临时判定为不可回收物并建议二次封存",
-        "evidence": "周拣记录三袋风险点，给第一袋贴灰卡，给第二袋贴黑卡，工单App提示第二袋临时判定不可回收物、建议二次封存。"
-      }
-    },
-    {
-      "event_id": "evt-ch002-002",
-      "chapter": 2,
+      "event_id": "evt-ch003-001",
+      "chapter": 3,
       "event_type": "world_rule_revealed",
       "subject": "wugang_night_env_platform",
       "payload": {
-        "rule_content": "其他垃圾不得持续发声；当现场检测到规则冲突后，工单App才会显示该触发条款并要求处置人员复核分类。",
-        "rule_category": "异常垃圾分类/现场触发条款",
-        "scope": "异常垃圾被初始标记为其他垃圾但持续发声时"
+        "rule_content": "异常处置未完成分类前，现场任何东西都只能被视为处置对象的一部分，不能打开、认领或直接当作证据取出。",
+        "rule_category": "现场处置流程/证据隔离",
+        "scope": "异常垃圾临时封存与分类完成前"
       }
     },
     {
-      "event_id": "evt-ch002-003",
-      "chapter": 2,
-      "event_type": "world_rule_revealed",
+      "event_id": "evt-ch003-002",
+      "chapter": 3,
+      "event_type": "character_state_changed",
+      "subject": "internal_seal_yh_wb3_071",
+      "payload": {
+        "field": "trace.clue_status",
+        "old": "第二袋内部出现夜间环卫处内部封存条，编号YH-WB3-临封-071，指向外包三队",
+        "new": "许灯确认YH-WB3-临封-071格式属于外包三队临时封存编号，071尾号按顺序应为去年旧码头片区一批临封件，但对应记录可能已不在",
+        "evidence": "许灯查到外包三队临时封存编号格式没问题，071尾号按顺序应该是去年旧码头片区的一批临封件。"
+      }
+    },
+    {
+      "event_id": "evt-ch003-003",
+      "chapter": 3,
+      "event_type": "character_state_changed",
       "subject": "breathing_garbage_bags_ch001",
       "payload": {
-        "rule_content": "异常垃圾可模仿现场人员或其亲属声音诱导回应；普通目击者接近并产生回应倾向时，袋体可能尝试越过分类线。实时通话内容无法被完整即时复制，约有三秒延迟且会丢字。",
-        "rule_category": "污染物行为规则",
-        "scope": "白鸥街三袋异常垃圾中的第二袋发声测试"
+        "field": "first_bag.status",
+        "old": "第一袋贴灰卡后稳定为待复核",
+        "new": "第一袋被周拣压入转运箱并完成待复核封存，工单封存完成度达到33%",
+        "evidence": "一号袋显示待复核封存，工单App同步封存完成度33%。"
       }
     },
     {
-      "event_id": "evt-ch002-004",
-      "chapter": 2,
+      "event_id": "evt-ch003-004",
+      "chapter": 3,
       "event_type": "world_rule_revealed",
-      "subject": "zheyanshou",
+      "subject": "seal_department",
       "payload": {
-        "rule_content": "遮眼手可遮蔽普通目击者对异常袋体起伏与拾手的直接视觉认知，但使用会牵连周拣左眼，抽搐或维持时会造成刺痛、短暂视野变黑或眼部肿胀代价。",
-        "rule_category": "异常能力/工具代价",
-        "scope": "周拣使用遮眼手隔离普通目击者时"
+        "rule_content": "对象存在内部封存物时，按流程应移交封存科；工单App会要求处置人员确认是否移交，并记录暂不移交原因。",
+        "rule_category": "内部封存物流转规则",
+        "scope": "现场处置对象内发现内部封存条或封存物时"
       }
     },
     {
-      "event_id": "evt-ch002-005",
-      "chapter": 2,
+      "event_id": "evt-ch003-005",
+      "chapter": 3,
+      "event_type": "character_state_changed",
+      "subject": "breathing_garbage_bags_ch001",
+      "payload": {
+        "field": "second_bag.status",
+        "old": "第二袋因持续发声、诱导回应和尝试越线被黑卡临时判定为不可回收物，袋内藏有外包三队内部封存条",
+        "new": "第二袋触发类人声纹、内部封存物与二次封存提示；周拣确认不启动救援流程，以“正在呼吸”为由暂不移交封存科，并完成二次封存",
+        "evidence": "系统提示类人声纹与内部封存物，周拣连续确认不救援、不移交，填写原因“正在呼吸”，最终二号袋二次封存完成。"
+      }
+    },
+    {
+      "event_id": "evt-ch003-006",
+      "chapter": 3,
       "event_type": "character_state_changed",
       "subject": "zhoujian",
       "payload": {
         "field": "physical_condition.left_eye",
-        "old": null,
-        "new": "因维持遮眼手多次刺痛、短暂发黑，存在眼部反噬风险",
-        "evidence": "许灯提醒遮眼手上次抽筋后周拣左眼肿了两天；本章遮眼手抖动和抽搐时周拣左眼刺痛、眼前黑半秒。"
+        "old": "因维持遮眼手多次刺痛、短暂发黑，存在眼部反噬风险",
+        "new": "遮眼手撤回一半后左眼刺痛仍未消失，像进入看不见的砂，反噬持续",
+        "evidence": "遮眼手慢慢缩回袖口，周拣左眼刺痛没有立刻消失。"
       }
     },
     {
-      "event_id": "evt-ch002-006",
-      "chapter": 2,
+      "event_id": "evt-ch003-007",
+      "chapter": 3,
       "event_type": "character_state_changed",
       "subject": "baioujie_baoan",
       "payload": {
-        "field": "identity.name_or_alias",
-        "old": "白鸥街保安",
-        "new": "老陈；白鸥街保安",
-        "evidence": "第二袋用女声称呼“老陈”，保安回应疑似妻子名字，后电话中妻子也称他老陈。"
+        "field": "memory_state",
+        "old": "被第二袋模仿妻子声音诱导，仍是现场普通目击者",
+        "new": "受遮眼手影响后仍记得害怕，但记不清害怕的形状，异常细节记忆被模糊",
+        "evidence": "老陈眼神发直，像刚从梦里醒来，还记得害怕但记不清害怕的形状。"
       }
     },
     {
-      "event_id": "evt-ch002-007",
-      "chapter": 2,
-      "event_type": "relationship_changed",
-      "subject": "baioujie_baoan",
+      "event_id": "evt-ch003-008",
+      "chapter": 3,
+      "event_type": "world_rule_revealed",
+      "subject": "shihuangshou",
       "payload": {
-        "to_entity": "chen_xiufen",
-        "relationship_type": "夫妻",
-        "old": null,
-        "new": "老陈与秀芬为夫妻；秀芬人在家中，电话确认存活/未在袋内",
-        "evidence": "保安称女声为秀芬并说那是老婆的声音；电话接通后周拣称对方嫂子并确认她人在家。"
+        "rule_content": "拾荒手可替周拣接触并复核异常标签，但连续使用会产生身体或工具代价；遭遇更高层级标签异常时，手指会被对方压制、折断甚至吞没。",
+        "rule_category": "异常能力/工具代价",
+        "scope": "周拣强行复核第三袋隐藏标签时"
       }
     },
     {
-      "event_id": "evt-ch002-008",
-      "chapter": 2,
+      "event_id": "evt-ch003-009",
+      "chapter": 3,
+      "event_type": "character_state_changed",
+      "subject": "shihuangshou",
+      "payload": {
+        "field": "condition",
+        "old": "灰白小手，五根手指，可用于拾取/复核异常标签",
+        "new": "强行抠开第三袋标签时被看不见的手反向掰断并吞掉半截食指，只剩四根半手指",
+        "evidence": "拾荒手少了一截，原本五根手指现在只剩四根半，少掉的指节像被袋子吞掉。"
+      }
+    },
+    {
+      "event_id": "evt-ch003-010",
+      "chapter": 3,
       "event_type": "character_state_changed",
       "subject": "breathing_garbage_bags_ch001",
       "payload": {
-        "field": "status",
-        "old": "现场复核发现隐藏标签：待复核；第三袋可模仿周拣声音并叫名",
-        "new": "第一袋贴灰卡后稳定为待复核；第二袋因持续发声、诱导回应和尝试越线被黑卡临时判定为不可回收物；第三袋本章暂时安静",
-        "evidence": "第一袋灰卡边缘亮起稳住；第二袋诱导保安、复制声音、黑卡亮起后App显示临时判定不可回收物；第三袋不动且最干净。"
+        "field": "third_bag.status",
+        "old": "第三袋干净异常，曾叫过周拣名字，尚未完成复核",
+        "new": "第三袋标签下显出“已回收”，旧标签显示处置对象YH-0713、状态回收完成、回收方式夜间转运；被周拣趁复述间隙压入转运箱临时封存",
+        "evidence": "第三袋标签渗出已回收，旧标签显示处置对象YH-0713、状态回收完成、回收方式夜间转运，随后被压进第三只转运箱。"
       }
     },
     {
-      "event_id": "evt-ch002-009",
-      "chapter": 2,
-      "event_type": "open_loop_closed",
-      "subject": "breathing_garbage_bags_ch001",
+      "event_id": "evt-ch003-011",
+      "chapter": 3,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
       "payload": {
-        "content": "第三袋叫出周拣姓名后的即时处置已执行：周拣确认并关闭录音权限，按第四条继续封存流程，现场危机转入三袋复核。",
-        "closed_loop": "第三袋垃圾发出与工单App相同的提示音，复述周拣十几分钟前的玩笑，并用周拣自己的声音叫出“周拣”。",
-        "evidence": "周拣未回头，按许灯提醒关闭工单App录音权限，继续执行封存流程。"
+        "field": "task.current",
+        "old": "工单YG-1-0203-117：三袋异常垃圾现场复核，第二袋已临时判定为不可回收物并建议二次封存",
+        "new": "工单YG-1-0203-117：三袋异常生活垃圾已完成临时封存，封存完成度100%；但处置人员由YH-0713变为待复核，并新增YH-0713回收完成记录",
+        "evidence": "工单App显示三袋异常生活垃圾已完成临时封存、封存完成度100%，处置人员从YH-0713闪变为待复核，随后弹出YH-0713回收完成。"
       }
     },
     {
-      "event_id": "evt-ch002-010",
-      "chapter": 2,
+      "event_id": "evt-ch003-012",
+      "chapter": 3,
       "event_type": "open_loop_created",
-      "subject": "breathing_garbage_bags_ch001",
+      "subject": "zhoujian",
       "payload": {
-        "content": "第二袋垃圾内部出现夜间环卫处内部封存条，编号YH-WB3-临封-071，指向周拣所在外包三队，暗示这东西至少部分是自己人封进去的。",
-        "loop_type": "内部污染/班组危机",
-        "unanswered_question": "为什么夜间环卫处内部封条会在第二袋里面，外包三队谁参与了封存，071编号是否关联周拣工号YH-0713？",
-        "urgency": 95,
-        "planted_chapter": 2,
-        "expected_payoff": "下一章追查YH-WB3封条与周拣工号异常。"
+        "content": "第三袋和调度后台同时认定处置对象YH-0713已回收完成，工单处置人员也从YH-0713变为待复核，暗示周拣在系统记录中已被夜间转运处理。",
+        "loop_type": "身份危机/系统污染",
+        "unanswered_question": "周拣本人为何会成为处置对象YH-0713，他是否曾被夜间转运回收，当前活着的周拣在系统中算什么？",
+        "urgency": 100,
+        "planted_chapter": 3,
+        "expected_payoff": "下一章追查YH-0713回收记录、第三袋来源和周拣身份异常。"
       }
     },
     {
-      "event_id": "evt-ch002-011",
-      "chapter": 2,
+      "event_id": "evt-ch003-013",
+      "chapter": 3,
       "event_type": "open_loop_created",
-      "subject": "luowen",
+      "subject": "old_dock_temp_seal_batch",
       "payload": {
-        "content": "许灯指出能查看内部版条款的是今晚值班主任罗闻，周拣听到罗闻名字后选择“那算了”，显示他与罗闻之间存在未明矛盾或风险。",
-        "loop_type": "人物关系/制度压力",
-        "unanswered_question": "罗闻为什么让周拣宁愿放弃内部条款查询，他与外包三队封条事件是否有关？",
-        "urgency": 60,
-        "planted_chapter": 2,
-        "expected_payoff": "后续夜间环卫处内部交接或追查封条时揭示罗闻立场。"
+        "content": "YH-WB3-临封-071按编号顺序应属于去年旧码头片区一批临封件，但记录可能已消失，第二袋内部封条来源仍无法查证。",
+        "loop_type": "旧案追查/内部档案缺失",
+        "unanswered_question": "去年旧码头片区发生过什么临封事件，为什么对应记录不在，而封条会出现在第二袋中？",
+        "urgency": 70,
+        "planted_chapter": 3,
+        "expected_payoff": "后续通过旧码头片区、外包三队或封存科档案回收封条线索。"
       }
     }
   ],
   "state_deltas": [
     {
-      "entity_id": "zhoujian",
-      "field": "task.current",
-      "old": "工单YG-1-0203-117：处置三袋生活垃圾异常呼吸",
-      "new": "工单YG-1-0203-117：三袋异常垃圾现场复核，第二袋已临时判定为不可回收物并建议二次封存"
+      "entity_id": "internal_seal_yh_wb3_071",
+      "field": "trace.clue_status",
+      "old": "第二袋内部出现夜间环卫处内部封存条，编号YH-WB3-临封-071，指向外包三队",
+      "new": "格式确认属外包三队临时封存编号；071尾号疑似去年旧码头片区一批临封件，但记录可能已不在"
     },
     {
-      "entity_id": "zhoujian",
-      "field": "physical_condition.left_eye",
-      "old": null,
-      "new": "因维持遮眼手多次刺痛、短暂发黑，存在眼部反噬风险"
+      "entity_id": "breathing_garbage_bags_ch001",
+      "field": "first_bag.status",
+      "old": "第一袋贴灰卡后稳定为待复核",
+      "new": "已完成待复核封存；封存完成度推进到33%"
     },
     {
-      "entity_id": "baioujie_baoan",
-      "field": "identity.name_or_alias",
-      "old": "白鸥街保安",
-      "new": "老陈；白鸥街保安"
+      "entity_id": "breathing_garbage_bags_ch001",
+      "field": "second_bag.status",
+      "old": "第二袋因持续发声、诱导回应和尝试越线被黑卡临时判定为不可回收物，袋内藏有外包三队内部封存条",
+      "new": "触发类人声纹与内部封存物提示；周拣确认不救援、不移交封存科，以“正在呼吸”为原因完成二次封存；封存完成度推进到66%"
+    },
+    {
+      "entity_id": "breathing_garbage_bags_ch001",
+      "field": "third_bag.status",
+      "old": "第三袋干净异常，曾叫过周拣名字，尚未完成复核",
+      "new": "标签下显出已回收；旧标签显示处置对象YH-0713、状态回收完成、回收方式夜间转运；被临时封存但仍用周拣声音复述回收完成"
     },
     {
       "entity_id": "breathing_garbage_bags_ch001",
       "field": "status",
-      "old": "现场复核发现隐藏标签：待复核；第三袋可模仿周拣声音并叫名",
-      "new": "第一袋贴灰卡后稳定为待复核；第二袋因持续发声、诱导回应和尝试越线被黑卡临时判定为不可回收物；第三袋本章暂时安静"
+      "old": "第一袋待复核，第二袋不可回收物且有内部封条，第三袋异常干净未复核",
+      "new": "三袋异常生活垃圾均已完成临时封存；第三袋最重，疑似承载已被系统处理完的人或YH-0713回收记录"
     },
     {
-      "entity_id": "breathing_garbage_bags_ch001",
-      "field": "second_bag.internal_seal",
+      "entity_id": "zhoujian",
+      "field": "task.current",
+      "old": "工单YG-1-0203-117：三袋异常垃圾现场复核，第二袋已临时判定为不可回收物并建议二次封存",
+      "new": "工单YG-1-0203-117：三袋异常生活垃圾已完成临时封存，封存完成度100%；处置人员字段变为待复核，并新增YH-0713回收完成记录"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "identity.system_status",
+      "old": "YH-0713为周拣工号/处置人员编号",
+      "new": "YH-0713同时被第三袋旧标签标为处置对象，并在工单App中出现回收完成记录"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "physical_condition.left_eye",
+      "old": "因维持遮眼手多次刺痛、短暂发黑，存在眼部反噬风险",
+      "new": "遮眼手撤回一半后刺痛仍未消失，像有看不见的砂"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "physical_condition.right_hand",
       "old": null,
-      "new": "袋内出现夜间环卫处内部封存条，编号YH-WB3-临封-071，指向外包三队"
+      "new": "强行复核第三袋时掌心YH-0713烫如火铁，拾荒手受损时右手猛抽"
+    },
+    {
+      "entity_id": "shihuangshou",
+      "field": "condition",
+      "old": "灰白小手，五根手指，可用于拾取/复核异常标签",
+      "new": "强行复核第三袋后少掉半截食指，只剩四根半手指"
+    },
+    {
+      "entity_id": "zheyanshou",
+      "field": "usage_state",
+      "old": "用于遮蔽老陈视线，周拣左眼受反噬",
+      "new": "二号袋封存后撤回一半；老陈对异常细节记忆被模糊"
+    },
+    {
+      "entity_id": "baioujie_baoan",
+      "field": "memory_state",
+      "old": "仍处于惊恐目击状态",
+      "new": "记得害怕，但记不清害怕的形状，异常现场细节被遮眼手模糊"
     }
   ],
   "entity_deltas": [
     {
-      "entity_id": "zheyanshou",
+      "entity_id": "zhoujian",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "主角",
+      "is_protagonist": true,
+      "payload": {
+        "name": "周拣",
+        "aliases": ["YH-0713", "处置人员"],
+        "role": "夜间环卫异常处置人员；本章完成三袋临时封存，却被系统记录为处置对象YH-0713回收完成。",
+        "employee_no": "YH-0713"
+      }
+    },
+    {
+      "entity_id": "shihuangshou",
       "action": "upsert",
       "entity_type": "物品",
       "tier": "重要",
       "payload": {
-        "name": "遮眼手",
-        "description": "从周拣袖口阴影里翻出的青灰色细长手，可遮蔽普通目击者对异常细节和拾手的视线认知；使用代价会反噬周拣左眼。",
+        "name": "拾荒手",
+        "aliases": ["灰白小手", "拾荒"],
+        "description": "从周拣袖口探出的灰白小手，可替周拣接触、抠取和复核异常标签；连续使用或遇到高危对象会付出代价。本章被第三袋吞掉半截食指。",
         "owner": "zhoujian",
-        "first_appearance_chapter": 2
-      }
-    },
-    {
-      "entity_id": "chen_xiufen",
-      "action": "upsert",
-      "entity_type": "角色",
-      "tier": "装饰",
-      "payload": {
-        "name": "秀芬",
-        "aliases": ["保安老婆", "嫂子"],
-        "role": "白鸥街保安老陈的妻子，第二袋曾模仿她的声音诱导老陈",
-        "first_appearance_chapter": 2
-      }
-    },
-    {
-      "entity_id": "luowen",
-      "action": "upsert",
-      "entity_type": "角色",
-      "tier": "次要",
-      "payload": {
-        "name": "罗闻",
-        "role": "今晚值班主任，可能拥有内部版守则查询权限；周拣不愿联系他",
-        "first_mentioned_chapter": 2
-      }
-    },
-    {
-      "entity_id": "internal_seal_yh_wb3_071",
-      "action": "upsert",
-      "entity_type": "物品",
-      "tier": "重要",
-      "payload": {
-        "name": "YH-WB3-临封-071内部封存条",
-        "description": "夜间环卫处内部用封存条，不对外发放；出现在第二袋内部，编号指向外包三队。",
-        "affiliation": "night_sanitation_outsource_team_3",
-        "first_appearance_chapter": 2
+        "condition": "四根半手指"
       }
     },
     {
@@ -221,7 +266,42 @@
       "tier": "重要",
       "payload": {
         "name": "三袋仍在呼吸的垃圾",
-        "description": "白鸥街临时投放点三只异常垃圾袋。第一袋待复核；第二袋可模仿亲属、现场人员和通话内容，已临时判定不可回收物且袋内藏有外包三队内部封存条；第三袋本章暂时安静。"
+        "description": "白鸥街临时投放点三只异常垃圾袋。本章三袋均被临时封存：第一袋待复核，第二袋二次封存且内含外包三队封条，第三袋显示处置对象YH-0713已回收并在箱内复述回收完成。",
+        "current_status": "临时封存完成，封存完成度100%"
+      }
+    },
+    {
+      "entity_id": "internal_seal_yh_wb3_071",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "YH-WB3-临封-071内部封存条",
+        "description": "第二袋内部露出的夜间环卫处封存条，格式确认属于外包三队临时封存编号；071尾号按顺序疑似去年旧码头片区一批临封件。",
+        "affiliation": "night_sanitation_outsource_team_3",
+        "suspected_origin": "old_dock_temp_seal_batch"
+      }
+    },
+    {
+      "entity_id": "old_dock_temp_seal_batch",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "去年旧码头片区临封件批次",
+        "description": "许灯根据编号顺序推测YH-WB3-临封-071应对应的旧临封件批次；只能查到格式，不能保证对应记录还在。",
+        "first_mentioned_chapter": 3
+      }
+    },
+    {
+      "entity_id": "seal_department",
+      "action": "upsert",
+      "entity_type": "组织",
+      "tier": "次要",
+      "payload": {
+        "name": "封存科",
+        "description": "按流程接收内部封存物的部门；本章系统要求第二袋内部封存物移交封存科，周拣选择暂不移交。",
+        "first_mentioned_chapter": 3
       }
     },
     {
@@ -232,8 +312,20 @@
       "payload": {
         "name": "白鸥街保安",
         "aliases": ["老陈"],
-        "role": "白鸥街封锁现场普通目击者，被第二袋模仿其妻子声音诱导靠近",
+        "role": "白鸥街封锁现场普通目击者；本章在遮眼手影响后记忆被模糊，只记得害怕。",
         "spouse": "chen_xiufen"
+      }
+    },
+    {
+      "entity_id": "zheyanshou",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "遮眼手",
+        "description": "从周拣袖口出现的青灰色手，可遮蔽普通目击者对异常细节的认知并模糊其记忆；代价反噬周拣左眼。",
+        "owner": "zhoujian",
+        "current_usage": "本章二号袋封存后撤回一半"
       }
     }
   ],
@@ -241,129 +333,159 @@
     {
       "id": "zhoujian",
       "type": "角色",
-      "mentions": ["周拣", "师傅"],
+      "mentions": ["周拣", "YH-0713", "处置人员", "师傅"],
       "confidence": 0.99
     },
     {
       "id": "xudeng",
       "type": "角色",
       "mentions": ["许灯"],
-      "confidence": 0.96
+      "confidence": 0.97
     },
     {
       "id": "baioujie_baoan",
       "type": "角色",
-      "mentions": ["保安", "老陈"],
-      "confidence": 0.88
+      "mentions": ["保安", "老陈", "师傅"],
+      "confidence": 0.9
     },
     {
       "id": "chen_xiufen",
       "type": "角色",
-      "mentions": ["秀芬", "老婆", "嫂子", "女人"],
-      "confidence": 0.72
+      "mentions": ["老婆", "女人"],
+      "confidence": 0.7
     },
     {
       "id": "zheyanshou",
       "type": "物品",
-      "mentions": ["遮眼", "遮眼手", "青灰色的手"],
-      "confidence": 0.91
+      "mentions": ["遮眼手", "青灰色的手"],
+      "confidence": 0.92
+    },
+    {
+      "id": "shihuangshou",
+      "type": "物品",
+      "mentions": ["拾荒", "拾荒手", "灰白小手"],
+      "confidence": 0.9
     },
     {
       "id": "breathing_garbage_bags_ch001",
       "type": "物品",
-      "mentions": ["三袋垃圾", "第一袋", "第二袋", "第三袋", "不可回收物"],
-      "confidence": 0.9
-    },
-    {
-      "id": "wugang_night_env_platform",
-      "type": "组织",
-      "mentions": ["工单App", "平台", "公开守则", "内部版"],
-      "confidence": 0.9
-    },
-    {
-      "id": "night_sanitation_outsource_team_3",
-      "type": "组织",
-      "mentions": ["外包三队", "WB3", "周拣所在班组"],
+      "mentions": ["三只垃圾袋", "第一袋", "第二袋", "第三袋", "三袋异常生活垃圾"],
       "confidence": 0.92
-    },
-    {
-      "id": "luowen",
-      "type": "角色",
-      "mentions": ["罗闻", "今晚值班主任"],
-      "confidence": 0.7
-    },
-    {
-      "id": "baiou_street_17_back_alley",
-      "type": "地点",
-      "mentions": ["巷口", "分类线", "临时封控区", "白鸥街"],
-      "confidence": 0.95
     },
     {
       "id": "internal_seal_yh_wb3_071",
       "type": "物品",
-      "mentions": ["封条", "YH-WB3-临封-071", "市政封存章"],
+      "mentions": ["封条", "YH-WB3-临封-071"],
+      "confidence": 0.95
+    },
+    {
+      "id": "night_sanitation_outsource_team_3",
+      "type": "组织",
+      "mentions": ["WB3", "外包三队", "他的班组"],
       "confidence": 0.94
+    },
+    {
+      "id": "wugang_night_env_platform",
+      "type": "组织",
+      "mentions": ["工单App", "系统", "调度后台"],
+      "confidence": 0.9
+    },
+    {
+      "id": "seal_department",
+      "type": "组织",
+      "mentions": ["封存科"],
+      "confidence": 0.78
+    },
+    {
+      "id": "old_dock_temp_seal_batch",
+      "type": "物品",
+      "mentions": ["去年旧码头片区的一批临封件"],
+      "confidence": 0.74
+    },
+    {
+      "id": "baiou_street_17_back_alley",
+      "type": "地点",
+      "mentions": ["巷口", "分类线", "白鸥街后巷", "临时投放点"],
+      "confidence": 0.95
     }
   ],
   "scenes": [
     {
       "index": 1,
       "start_line": 3,
-      "end_line": 76,
+      "end_line": 61,
       "location": "白鸥街17号后巷临时投放点",
-      "summary": "第三袋再次用周拣声音叫名，保安听见后惊疑。周拣按第四条关闭录音权限，继续封存，并重新记录三袋数量、初始标签、现场复核和发声呼吸姓名模仿风险。",
-      "characters": ["zhoujian", "xudeng", "baioujie_baoan"],
-      "content": "承接上一章强钩子，周拣以流程化冷静化解叫名危机，将现场重心转入规则复核。"
+      "summary": "周拣压住第二袋露出的YH-WB3-临封-071封条，许灯确认格式属于外包三队，尾号疑似去年旧码头片区临封件；周拣坚持未分类前不能打开或认领。",
+      "characters": ["zhoujian", "xudeng", "baioujie_baoan", "internal_seal_yh_wb3_071"],
+      "content": "承接内部封条钩子，将线索从现场污染延伸到外包三队旧封存记录。"
     },
     {
       "index": 2,
-      "start_line": 77,
-      "end_line": 162,
-      "location": "白鸥街17号后巷临时投放点",
-      "summary": "第二袋用女人声呼唤老陈并称冷，保安认出像妻子秀芬而想靠近。周拣挡住他，要求电话确认妻子在家，并记录亲属声会改变袋体呼吸节奏。",
-      "characters": ["zhoujian", "xudeng", "baioujie_baoan", "chen_xiufen"],
-      "content": "污染物从模仿周拣转向利用普通人的亲属关系，制造救援冲动与回应陷阱。"
+      "start_line": 63,
+      "end_line": 115,
+      "location": "白鸥街17号后巷分类线前",
+      "summary": "许灯提醒别碰第三袋，周拣仍按工单流程先处理第一袋。他用封存带压住袋身，将其装入转运箱，系统显示一号袋待复核封存，完成度33%。",
+      "characters": ["zhoujian", "xudeng", "baioujie_baoan"],
+      "content": "用流程推进稳定节奏，同时持续强调第三袋异常干净、曾叫名的高危感。"
     },
     {
       "index": 3,
-      "start_line": 163,
-      "end_line": 239,
-      "location": "白鸥街17号后巷临时投放点/分类线外",
-      "summary": "周拣召出遮眼手遮蔽保安视线，普通人看不清袋体起伏和袖口异常。遮眼手让周拣左眼刺痛，第二袋趁保安接近尝试越线，被封存带灰光阻停。",
-      "characters": ["zhoujian", "xudeng", "baioujie_baoan", "zheyanshou"],
-      "content": "展示遮眼手能力与代价，同时用越线尝试验证回应倾向会增强袋体行动。"
+      "start_line": 117,
+      "end_line": 193,
+      "location": "白鸥街17号后巷分类线前",
+      "summary": "第二袋继续模仿老陈妻子断线尾音。工单提示不可回收、二次封存、类人声纹和内部封存物，周拣连续确认不救援、不移交封存科，并填入原因“正在呼吸”。",
+      "characters": ["zhoujian", "xudeng", "baioujie_baoan", "chen_xiufen"],
+      "content": "制度流程与异常物的荒诞碰撞形成黑色幽默，也埋下审计与封存科风险。"
     },
     {
       "index": 4,
-      "start_line": 241,
-      "end_line": 315,
-      "location": "白鸥街17号后巷临时投放点",
-      "summary": "保安拨通妻子电话，第二袋同步复述等待音与妻子开场白。周拣按免提测试，发现它无法即时完整复制实时通话，约三秒延迟且会丢字，随后又改学保安本人声音。",
-      "characters": ["zhoujian", "xudeng", "baioujie_baoan", "chen_xiufen"],
-      "content": "通过电话实验找出模仿污染的边界：可借声、可延迟复制、也会从现场话语中取材。"
+      "start_line": 195,
+      "end_line": 271,
+      "location": "白鸥街17号后巷分类线前/巷口",
+      "summary": "第二袋顶出一张张嘴，重复老陈、冷、救救她和YH-WB3。周拣以分类依据压制并完成二次封存；遮眼手缩回一半，老陈只剩模糊恐惧，周拣左眼仍痛。",
+      "characters": ["zhoujian", "xudeng", "baioujie_baoan", "zheyanshou"],
+      "content": "二号袋危机被流程化压住，但遮眼手代价与普通人记忆污染进一步明确。"
     },
     {
       "index": 5,
-      "start_line": 319,
-      "end_line": 485,
+      "start_line": 273,
+      "end_line": 359,
       "location": "白鸥街17号后巷分类线前",
-      "summary": "周拣用灰黑卡复核分类：第一袋灰卡稳定，第二袋借用“冷”“救救她”等话诱导，黑卡触发无五官脸轮廓与三声重叠。周拣命令闭嘴后黑卡亮起，App判定不可回收物并提示其他垃圾不得持续发声。",
-      "characters": ["zhoujian", "xudeng", "baioujie_baoan"],
-      "content": "核心爽点为规则边界测试和分类判定，确认发声即分类异常，且命令式制止暂不计回应。"
+      "summary": "周拣转向第三袋，召出拾荒手强行复核。许灯警告连续使用拾荒手和遮眼手代价严重；第三袋外侧像有看不见的手按住拾荒手，周拣掌心YH-0713发烫。",
+      "characters": ["zhoujian", "xudeng", "shihuangshou"],
+      "content": "第三袋从被动干净转为主动反制，直接联动周拣工号和身体代价。"
     },
     {
       "index": 6,
-      "start_line": 487,
-      "end_line": 593,
-      "location": "白鸥街17号后巷临时投放点",
-      "summary": "许灯判断“不得持续发声”是冲突后才显示的现场触发条款。周拣检查第二袋封存接口时，遮眼手剧烈抽搐；袋内顶出夜间环卫处内部封存条，编号YH-WB3-临封-071，指向外包三队。",
-      "characters": ["zhoujian", "xudeng", "baioujie_baoan", "zheyanshou"],
-      "content": "章末钩子把污染来源从外部怪物转向内部班组，暗示自己人曾封入第二袋。"
+      "start_line": 361,
+      "end_line": 423,
+      "location": "白鸥街17号后巷分类线前",
+      "summary": "拾荒手抠开第三袋标签后，油墨爬成“已回收”，旧标签显出处置对象YH-0713、状态回收完成、回收方式夜间转运。拾荒手试图退出，却被袋子吞掉半截食指。",
+      "characters": ["zhoujian", "xudeng", "shihuangshou"],
+      "content": "核心反转揭示周拣的工号并非只是处置人员编号，也可能是已被处理的对象编号。"
+    },
+    {
+      "index": 7,
+      "start_line": 425,
+      "end_line": 491,
+      "location": "白鸥街17号后巷分类线前",
+      "summary": "周拣忍痛单手咬开封存带，借第三袋复述他话语的间隙封存成功。拾荒手只剩四根半，许灯轻声确认他是否还活着，工单显示三袋临时封存完成。",
+      "characters": ["zhoujian", "xudeng", "shihuangshou"],
+      "content": "周拣用规则惯性反杀第三袋复述机制，但胜利带着明确损耗。"
+    },
+    {
+      "index": 8,
+      "start_line": 493,
+      "end_line": 529,
+      "location": "白鸥街17号后巷/转运车尾门前",
+      "summary": "工单处置人员从YH-0713闪成待复核，随即新增YH-0713回收完成记录。周拣拖走三只封存箱，第三箱沉重得像装着被系统处理完的人，并用他的声音补说回收完成。",
+      "characters": ["zhoujian", "baioujie_baoan"],
+      "content": "章末强钩子把工单完成转为身份危机，逼迫下一章追查周拣是否已被系统回收。"
     }
   ],
-  "summary_text": "---\nchapter: 0002\ntime: \"第1天凌晨3点左右\"\nlocation: \"白鸥街17号后巷临时投放点\"\ncharacters: [\"周拣\", \"许灯\", \"老陈\", \"秀芬\"]\nstate_changes: [\"第二袋垃圾: 其他垃圾→不可回收物\", \"周拣: 启用遮眼手并左眼受反噬\"]\nhook_type: \"内部背叛钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n周拣按规则关闭录音，复核三袋垃圾。第二袋模仿保安妻子与现场声音诱导回应，周拣用遮眼手隔离老陈并测试出复制延迟，最终以黑卡判其不可回收；袋内却顶出外包三队内部封条。\n## 伏笔\n- [埋设] YH-WB3-临封-071封条出现在第二袋内部\n- [埋设] 罗闻掌握内部条款但周拣回避联系\n- [回收] 第三袋叫名后的即时危机按第四条关闭录音并继续封存\n## 承接点\n追查外包三队封条与周拣工号异常。",
+  "summary_text": "---\nchapter: 0003\ntime: \"第1天凌晨3点后\"\nlocation: \"白鸥街17号后巷临时投放点\"\ncharacters: [\"周拣\", \"许灯\", \"老陈\", \"拾荒手\", \"遮眼手\"]\nstate_changes: [\"三袋垃圾: 未封存→临时封存完成\", \"拾荒手: 五指→四根半\", \"周拣/YH-0713: 处置人员→待复核/回收完成\"]\nhook_type: \"身份危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n周拣查明第二袋封条属外包三队旧码头临封件，仍按流程封存前两袋。强复核第三袋时，拾荒手被吞半指，标签显出YH-0713已夜间转运回收；工单完成后，处置人员变待复核。\n## 伏笔\n- [埋设] YH-0713被记录为处置对象且回收完成\n- [埋设] 去年旧码头片区临封件记录可能已消失\n## 承接点\n追查周拣工号为何成回收对象。",
   "dominant_strand": "quest",
-  "scenes_chunked": 6,
+  "scenes_chunked": 8,
   "timing_ms": {
     "read_chapter": 0,
     "index_query": 0,
@@ -371,18 +493,23 @@
     "write_artifacts": 0
   },
   "bottlenecks_top3": [
-    "python命令不可用；python3索引脚本因缺少pydantic失败，实体消歧基于state/memory/正文完成。"
+    "python命令不可用；python3索引脚本因缺少pydantic失败，实体消歧基于现有tmp artifacts与正文完成。"
   ],
   "warnings": [
     {
       "code": "medium_confidence_entity",
       "entity_id": "chen_xiufen",
-      "message": "秀芬姓名来自保安受惊时称呼，结合电话内容确认为妻子但保留中置信度。"
+      "message": "本章仅通过老陈老婆和第二袋模仿电话尾音出现，沿用上一章秀芬实体。"
     },
     {
       "code": "medium_confidence_entity",
-      "entity_id": "luowen",
-      "message": "罗闻仅被提及为值班主任，未正面出场。"
+      "entity_id": "seal_department",
+      "message": "封存科只在系统流程中提及，未正面出场。"
+    },
+    {
+      "code": "medium_confidence_entity",
+      "entity_id": "old_dock_temp_seal_batch",
+      "message": "旧码头片区临封件为许灯基于编号顺序推测，记录可能不存在。"
     },
     {
       "code": "index_unavailable",

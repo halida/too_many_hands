@@ -1,82 +1,101 @@
 {
   "planned_nodes": [
     {
-      "node_id": "ch002-node-01",
-      "description": "周拣承接第三袋叫名危机，按第四条关闭录音权限并继续封存",
+      "node_id": "ch003-node-01",
+      "description": "承接第二袋内部封条钩子，确认YH-WB3-临封-071指向外包三队并由许灯查询编号格式",
       "status": "covered",
-      "evidence_lines": [3, 35]
+      "evidence_lines": [3, 61]
     },
     {
-      "node_id": "ch002-node-02",
-      "description": "周拣重新复核三袋状态，记录发声、呼吸、姓名模仿等风险点",
+      "node_id": "ch003-node-02",
+      "description": "周拣压住第二袋封条，不打开、不认领，将其先视为处置对象的一部分",
       "status": "covered",
-      "evidence_lines": [57, 76]
+      "evidence_lines": [31, 39]
     },
     {
-      "node_id": "ch002-node-03",
-      "description": "垃圾袋模仿围观者亲属声音，诱导保安老陈回应或靠近",
+      "node_id": "ch003-node-03",
+      "description": "展示第三袋异常干净且曾叫周拣姓名，许灯提醒不要触碰第三袋",
       "status": "covered",
-      "evidence_lines": [77, 147]
+      "evidence_lines": [63, 87]
     },
     {
-      "node_id": "ch002-node-04",
-      "description": "周拣用遮眼手遮蔽普通目击者视线，隔绝其完整看见袋体和拾手",
+      "node_id": "ch003-node-04",
+      "description": "周拣按流程封存第一袋，使工单完成度推进到33%",
       "status": "covered",
-      "evidence_lines": [163, 207]
+      "evidence_lines": [91, 113]
     },
     {
-      "node_id": "ch002-node-05",
-      "description": "周拣测试发声规则边界：亲属声诱导、回应倾向、越线尝试、实时通话复制延迟",
+      "node_id": "ch003-node-05",
+      "description": "第二袋触发不可回收物、二次封存、类人声纹和内部封存物提示，周拣选择不启动救援且暂不移交封存科",
       "status": "covered",
-      "evidence_lines": [149, 239, 241, 315]
+      "evidence_lines": [117, 187]
     },
     {
-      "node_id": "ch002-node-06",
-      "description": "周拣用灰卡与黑卡复核分类，确认第二袋因持续发声被判为不可回收物",
+      "node_id": "ch003-node-06",
+      "description": "周拣压制第二袋持续发声和封条冲突，完成二次封存，工单完成度推进到66%",
       "status": "covered",
-      "evidence_lines": [355, 485]
+      "evidence_lines": [193, 245]
     },
     {
-      "node_id": "ch002-node-07",
-      "description": "现场触发规则冲突提示，揭示其他垃圾不得持续发声且条款仅冲突后显示",
+      "node_id": "ch003-node-07",
+      "description": "遮眼手撤回一半，老陈记忆被模糊，周拣左眼仍有反噬刺痛",
       "status": "covered",
-      "evidence_lines": [479, 507]
+      "evidence_lines": [251, 271]
     },
     {
-      "node_id": "ch002-node-08",
-      "description": "遮眼手短暂抽搐并反噬周拣左眼，体现使用代价",
+      "node_id": "ch003-node-08",
+      "description": "周拣强行启用拾荒手复核第三袋，显现代价风险并遭遇看不见的手压制",
       "status": "covered",
-      "evidence_lines": [195, 201, 213, 217, 515, 529]
+      "evidence_lines": [273, 359]
     },
     {
-      "node_id": "ch002-node-09",
-      "description": "周拣发现第二袋内部有夜间环卫处外包三队封条编号，指向自己班组",
+      "node_id": "ch003-node-09",
+      "description": "第三袋标签下露出已回收与处置对象YH-0713、状态回收完成、夜间转运记录",
       "status": "covered",
-      "evidence_lines": [531, 593]
+      "evidence_lines": [361, 395]
+    },
+    {
+      "node_id": "ch003-node-10",
+      "description": "拾荒手被第三袋吞掉半截食指，周拣仍抓住间隙封存第三袋并完成工单",
+      "status": "covered",
+      "evidence_lines": [407, 491]
+    },
+    {
+      "node_id": "ch003-node-11",
+      "description": "工单App将处置人员从YH-0713改为待复核，并新增YH-0713回收完成记录，形成章末强钩子",
+      "status": "covered",
+      "evidence_lines": [493, 529]
     }
   ],
   "covered_nodes": [
-    "ch002-node-01",
-    "ch002-node-02",
-    "ch002-node-03",
-    "ch002-node-04",
-    "ch002-node-05",
-    "ch002-node-06",
-    "ch002-node-07",
-    "ch002-node-08",
-    "ch002-node-09"
+    "ch003-node-01",
+    "ch003-node-02",
+    "ch003-node-03",
+    "ch003-node-04",
+    "ch003-node-05",
+    "ch003-node-06",
+    "ch003-node-07",
+    "ch003-node-08",
+    "ch003-node-09",
+    "ch003-node-10",
+    "ch003-node-11"
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "node_id": "ch002-extra-01",
-      "description": "罗闻被提及为能查看内部条款的今晚值班主任，但周拣明显回避联系他",
-      "evidence_lines": [333, 351]
+      "node_id": "ch003-extra-01",
+      "description": "许灯查到071尾号按顺序应属去年旧码头片区一批临封件，但对应记录可能已经不在",
+      "evidence_lines": [55, 59]
     },
     {
-      "node_id": "ch002-extra-02",
-      "description": "第二袋不仅模仿亲属声，也能借用现场已出现的话语与保安本人的声音",
-      "evidence_lines": [395, 401, 425, 435]
+      "node_id": "ch003-extra-02",
+      "description": "周拣以“正在呼吸”作为暂不移交封存科原因，留下审计风险和黑色幽默式记录",
+      "evidence_lines": [177, 189]
+    },
+    {
+      "node_id": "ch003-extra-03",
+      "description": "第三袋最重，像装着一个已经被系统处理完的人，并在箱内用周拣声音补说“回收完成”",
+      "evidence_lines": [513, 529]
     }
   ]
 }
