@@ -848,12 +848,12 @@
       "payload": {
         "old_value": "强行复核第三袋时掌心YH-0713烫如火铁，拾荒手受损时右手猛抽"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "state_change:zhoujian:physical_condition.right_hand:4"
       ],
-      "updated_at": "2026-06-04T10:12:40"
+      "updated_at": "2026-06-04T10:38:33"
     },
     {
       "id": "mem-character_state-8abf6fe5e6a21908",
@@ -1252,12 +1252,12 @@
       "payload": {
         "old_value": "夜间环卫处/暂存仓三号"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 5,
       "evidence": [
         "state_change:zhoujian:location.current:5"
       ],
-      "updated_at": "2026-06-04T10:23:25"
+      "updated_at": "2026-06-04T10:38:33"
     },
     {
       "id": "mem-character_state-ed9263ff7251d46a",
@@ -1269,12 +1269,12 @@
       "payload": {
         "old_value": "三只封存箱已带回夜间环卫处并以低危复核件名义入暂存仓三号；YH-0713回收完成记录仍存在"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 5,
       "evidence": [
         "state_change:zhoujian:task.current:5"
       ],
-      "updated_at": "2026-06-04T10:23:25"
+      "updated_at": "2026-06-04T10:38:33"
     },
     {
       "id": "mem-character_state-67e89e7e5a523f02",
@@ -1286,12 +1286,12 @@
       "payload": {
         "old_value": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 5,
       "evidence": [
         "state_change:zhoujian:physical_condition.left_eye:5"
       ],
-      "updated_at": "2026-06-04T10:23:25"
+      "updated_at": "2026-06-04T10:38:33"
     },
     {
       "id": "mem-character_state-2c9cf2e515a2ad61",
@@ -1303,12 +1303,12 @@
       "payload": {
         "old_value": "旧纸质工单上的目击者，状态标注为未遮眼，尚未正面出场"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 5,
       "evidence": [
         "state_change:xiaoman:clue_status:5"
       ],
-      "updated_at": "2026-06-04T10:23:25"
+      "updated_at": "2026-06-04T10:38:33"
     },
     {
       "id": "mem-character_state-49a9bd0facaa2d56",
@@ -1337,12 +1337,12 @@
       "payload": {
         "old_value": "遮眼手已撤回，但周拣左眼持续异物感；旧工单“未遮眼”记录疑似与其能力规则相关"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 5,
       "evidence": [
         "state_change:zheyanshou:usage_state:5"
       ],
-      "updated_at": "2026-06-04T10:23:25"
+      "updated_at": "2026-06-04T10:38:33"
     },
     {
       "id": "mem-character_state-571f905833bb29a6",
@@ -1422,12 +1422,12 @@
       "payload": {
         "old_value": null
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 5,
       "evidence": [
         "state_change:black_ink_eye_ch005:status:5"
       ],
-      "updated_at": "2026-06-04T10:23:25"
+      "updated_at": "2026-06-04T10:38:33"
     },
     {
       "id": "mem-character_state-b843c1ef35f841ff",
@@ -1440,12 +1440,12 @@
         "tier": "主角",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 5,
       "evidence": [
         "entity_new:zhoujian:5"
       ],
-      "updated_at": "2026-06-04T10:23:25"
+      "updated_at": "2026-06-04T10:38:33"
     },
     {
       "id": "mem-character_state-892425584a38d808",
@@ -1458,12 +1458,12 @@
         "tier": "重要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 5,
       "evidence": [
         "entity_new:xudeng:5"
       ],
-      "updated_at": "2026-06-04T10:23:25"
+      "updated_at": "2026-06-04T10:38:33"
     },
     {
       "id": "mem-character_state-d0e5dba1e242ad32",
@@ -1626,6 +1626,390 @@
         "entity_new:black_ink_eye_ch005:5"
       ],
       "updated_at": "2026-06-04T10:23:25"
+    },
+    {
+      "id": "mem-character_state-04d8447234ef7163",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "location.current",
+      "value": "临潮社区7栋2单元楼道",
+      "payload": {
+        "old_value": "老港区临时安置点儿童观察室3号"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:zhoujian:location.current:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-0a4414072c231435",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "task.current",
+      "value": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认",
+      "payload": {
+        "old_value": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:zhoujian:task.current:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-d8eba7a52f93da41",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.left_eye",
+      "value": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住",
+      "payload": {
+        "old_value": "接近小满、未遮眼线索和遮眼手拒令时疼痛进一步加重，像眼皮被反向撑开"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.left_eye:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-d9c69bc11062d7d1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "value": "拾荒手缺指位置持续发麻；看见“收件人：YH-0713”后右掌再次发麻",
+      "payload": {
+        "old_value": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.right_hand:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-ed702174fc1b3623",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "golden_finger.skills",
+      "value": "['拾荒手', '遮眼手', '敲门手']",
+      "payload": {
+        "old_value": []
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:zhoujian:golden_finger.skills:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-92ccda6dd1a40570",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xiaoman",
+      "field": "clue_status",
+      "value": "将第三块黑色积木藏入口袋；周拣暗示会再以市政回访名义来见她",
+      "payload": {
+        "old_value": "已在老港区临时安置点儿童观察室3号正面出场；记得昨夜异常，被白天的人要求接受管线抢修口径并闭眼"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:xiaoman:clue_status:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-13132da13cad0e31",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zheyanshou",
+      "field": "usage_state",
+      "value": "确认墙角油墨眼睛闭严后才退回周拣袖口，撤回时加重周拣左眼反噬",
+      "payload": {
+        "old_value": "在小满面前拒绝遮蔽目击者，转而张开指缝阻断墙角油墨眼睛看向小满的路径，表现出保护性自主判断"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:zheyanshou:usage_state:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-85a66ad3ed49894d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_ink_eye_ch005",
+      "field": "status",
+      "value": "仍贴在空气净化器上并处于闭眼状态；周拣判断它不是睡着，只是暂时不看",
+      "payload": {
+        "old_value": "出现在儿童观察室3号空气净化器上的黑色油墨闭眼纹路，疑似能窥视小满，被遮眼手阻断视线"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:black_ink_eye_ch005:status:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-346e60da28a1326b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "work_order_yg1_0211_044",
+      "field": "status",
+      "value": "临时匹配周拣；对象为会主动敲门的厨余垃圾桶；处置进度已从待分类推进到已回应敲击、允许局部开盖，章末触发追踪标记并询问是否接收延伸工单",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:work_order_yg1_0211_044:status:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-e5cf8daae8ac91e4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "knocking_food_waste_bin_ch006",
+      "field": "status",
+      "value": "桶内像竖着的楼道，尽头有无门牌的门；桶盖内侧有袋口朝下的黑袋标记，标记渗出黑线指向防火门",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:knocking_food_waste_bin_ch006:status:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-b912c2ea275ac4ba",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "qiaomenshou",
+      "field": "ability_state",
+      "value": "从周拣袖口首次探出，可敲门回应异常敲击并卡住规则边缘；使用后需记账且仍有寻找下一扇门的倾向",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:qiaomenshou:ability_state:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-66365d59826f1b1d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_market_mark",
+      "field": "clue_status",
+      "value": "以袋口朝下黑袋图案形式出现在垃圾桶桶盖内侧，牵出黑线追踪，指向有人将错误分类做成生意",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:black_bag_market_mark:clue_status:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-68a728fa09c0a9d4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "first_seen",
+      "value": "周拣",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:zhoujian:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-df3d681c9912a55c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "first_seen",
+      "value": "许灯",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:xudeng:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-5c9e39e6c5f706f5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "qiaomenshou",
+      "field": "first_seen",
+      "value": "敲门手",
+      "payload": {
+        "tier": "主要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:qiaomenshou:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-3b71479f803b8b56",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "work_order_yg1_0211_044",
+      "field": "first_seen",
+      "value": "夜间环境异常临时处置工单YG-1-0211-044",
+      "payload": {
+        "tier": "主要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:work_order_yg1_0211_044:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-f7414200ba07af0d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "knocking_food_waste_bin_ch006",
+      "field": "first_seen",
+      "value": "会主动敲门的厨余垃圾桶",
+      "payload": {
+        "tier": "主要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:knocking_food_waste_bin_ch006:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-8ff9ce40a6908082",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "linchao_community_building7_unit2",
+      "field": "first_seen",
+      "value": "临潮社区7栋2单元",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:linchao_community_building7_unit2:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-a4b1f0d0d68cacdb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_market_mark",
+      "field": "first_seen",
+      "value": "黑袋市场标记",
+      "payload": {
+        "tier": "主要",
+        "type": "势力"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:black_bag_market_mark:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-bec4885a8c6bd8bb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "ma_property_manager_ch006",
+      "field": "first_seen",
+      "value": "马管理员",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:ma_property_manager_ch006:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-044525c71904a79a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "pajama_elder_ch006",
+      "field": "first_seen",
+      "value": "睡衣大爷",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:pajama_elder_ch006:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-character_state-9ddbd48c4c4a836e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mother_with_child_ch006",
+      "field": "first_seen",
+      "value": "抱孩子的女人",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "entity_new:mother_with_child_ch006:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
     }
   ],
   "story_facts": [],
@@ -1827,6 +2211,60 @@
         "memory_facts:world_rule:5"
       ],
       "updated_at": "2026-06-04T10:23:26"
+    },
+    {
+      "id": "mem-world_rule-e0326373e319d299",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "夜间环境异常临时处置规则",
+      "field": "world_rule_revealed",
+      "value": "听见桶内连续三次敲击，处置人员须在十秒内开盖确认分类；未确认者视为拒收，拒收对象可自行寻找收件人。",
+      "payload": {
+        "scope": "YG-1-0211-044会主动敲门的厨余垃圾桶工单",
+        "rule_text": "听见桶内连续三次敲击，处置人员须在十秒内开盖确认分类；未确认者视为拒收，拒收对象可自行寻找收件人。"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "memory_facts:world_rule:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-world_rule-e243298fa387faa4",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "规则边缘破解",
+      "field": "world_rule_broken",
+      "value": "工单要求开盖确认分类，但周拣用敲门手先回应桶内连续三次敲击，使倒计时停在1并将确认方式改为待复核。",
+      "payload": {
+        "scope": "YG-1-0211-044工单倒计时处置",
+        "rule_text": "工单要求开盖确认分类，但周拣用敲门手先回应桶内连续三次敲击，使倒计时停在1并将确认方式改为待复核。"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "memory_facts:world_rule:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-world_rule-71fb615337ee0b69",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "空间污染/局部确认规则",
+      "field": "world_rule_revealed",
+      "value": "异常垃圾桶内不是普通厨余，而像一段竖着的楼道，尽头有无门牌的门；局部开盖角度不得超过15度，否则可能释放黑气污染。",
+      "payload": {
+        "scope": "临潮社区7栋2单元会敲门厨余垃圾桶",
+        "rule_text": "异常垃圾桶内不是普通厨余，而像一段竖着的楼道，尽头有无门牌的门；局部开盖角度不得超过15度，否则可能释放黑气污染。"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "memory_facts:world_rule:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
     }
   ],
   "timeline": [],
@@ -2130,13 +2568,93 @@
         "memory_facts:open_loop:5"
       ],
       "updated_at": "2026-06-04T10:23:26"
+    },
+    {
+      "id": "mem-open_loop-fc1be67ebb2da1f0",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "三号观察室外走廊摄像头刚闪了一下，许灯判断不是断电而是有人调阅，说明小满房间附近的油墨眼睛事件可能正被外部监看。",
+      "field": "status",
+      "value": "三号观察室外走廊摄像头刚闪了一下，许灯判断不是断电而是有人调阅，说明小满房间附近的油墨眼睛事件可能正被外部监看。",
+      "payload": {
+        "urgency": 75.0,
+        "planted_chapter": 6,
+        "expected_payoff": "后续追查安置点监控调阅记录和白天流程负责人。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "memory_facts:open_loop:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-open_loop-a66a6b986290e513",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "临潮社区2单元门牌号下短暂浮现“收件人：YH-0713”，把垃圾桶拒收规则中的收件人指向周拣本人。",
+      "field": "status",
+      "value": "临潮社区2单元门牌号下短暂浮现“收件人：YH-0713”，把垃圾桶拒收规则中的收件人指向周拣本人。",
+      "payload": {
+        "urgency": 90.0,
+        "planted_chapter": 6,
+        "expected_payoff": "后续在延伸工单或黑袋市场线中解释YH-0713与拒收对象的绑定。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "memory_facts:open_loop:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-open_loop-06d0b80fa96dbc63",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "桶盖内侧出现袋口朝下的黑袋标记，许灯联想到黑袋市场；周拣判断有人把错误分类做成生意。",
+      "field": "status",
+      "value": "桶盖内侧出现袋口朝下的黑袋标记，许灯联想到黑袋市场；周拣判断有人把错误分类做成生意。",
+      "payload": {
+        "urgency": 85.0,
+        "planted_chapter": 6,
+        "expected_payoff": "第7至第8章追踪黑袋标记并进入错误分类黑市。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "memory_facts:open_loop:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-open_loop-1b0f154a967a3537",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "黑袋标记渗出的黑线钻向一楼防火门，门后响起第三下敲击，同时App提示追踪标记已触发并询问是否接收延伸工单。",
+      "field": "status",
+      "value": "黑袋标记渗出的黑线钻向一楼防火门，门后响起第三下敲击，同时App提示追踪标记已触发并询问是否接收延伸工单。",
+      "payload": {
+        "urgency": 95.0,
+        "planted_chapter": 6,
+        "expected_payoff": "下一章承接追踪黑袋标记与防火门后的异常。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "memory_facts:open_loop:6"
+      ],
+      "updated_at": "2026-06-04T10:38:33"
     }
   ],
   "reader_promises": [],
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-06-04T10:23:26",
-    "total_items": 119
+    "last_updated": "2026-06-04T10:38:33",
+    "total_items": 148
   }
 }

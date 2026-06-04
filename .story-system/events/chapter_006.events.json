@@ -1,0 +1,152 @@
+[
+  {
+    "event_id": "evt-ch006-001",
+    "chapter": 6,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "location.current",
+      "old": "老港区临时安置点儿童观察室3号",
+      "new": "临潮社区7栋2单元楼道",
+      "evidence": "周拣离开安置点后，于晚上十点零三分抵达临潮社区7栋2单元楼道处理第二张工单。"
+    }
+  },
+  {
+    "event_id": "evt-ch006-002",
+    "chapter": 6,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "task.current",
+      "old": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛",
+      "new": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认",
+      "evidence": "手机App推送第二张夜间环境异常临时处置工单，章末提示追踪标记已触发并要求确认是否接收延伸工单。"
+    }
+  },
+  {
+    "event_id": "evt-ch006-003",
+    "chapter": 6,
+    "event_type": "character_state_changed",
+    "subject": "zheyanshou",
+    "payload": {
+      "field": "usage_state",
+      "old": "在小满面前拒绝遮蔽目击者，转而张开指缝阻断墙角油墨眼睛看向小满的路径，表现出保护性自主判断",
+      "new": "确认墙角油墨眼睛闭严后才退回周拣袖口，撤回时加重周拣左眼被内侧撑住般的疼痛",
+      "evidence": "遮眼手先停在半空确认油墨眼睛有没有闭严，最后一根小指消失时周拣左眼疼痛往深处拨了一下。"
+    }
+  },
+  {
+    "event_id": "evt-ch006-004",
+    "chapter": 6,
+    "event_type": "character_state_changed",
+    "subject": "xiaoman",
+    "payload": {
+      "field": "clue_status",
+      "old": "已在老港区临时安置点儿童观察室3号正面出场；记得昨夜异常，被白天的人要求接受管线抢修口径并闭眼",
+      "new": "将第三块黑色积木藏入口袋，并得到周拣暗示会以市政回访名义再来",
+      "evidence": "小满把第三块黑色积木藏到衣服口袋里，问周拣还会不会来，周拣回答市政回访一般都很烦人。"
+    }
+  },
+  {
+    "event_id": "evt-ch006-005",
+    "chapter": 6,
+    "event_type": "open_loop_created",
+    "subject": "black_ink_eye_ch005",
+    "payload": {
+      "content": "三号观察室外走廊摄像头刚闪了一下，许灯判断不是断电而是有人调阅，说明小满房间附近的油墨眼睛事件可能正被外部监看。",
+      "loop_type": "监控者/白天流程",
+      "unanswered_question": "是谁在调阅走廊摄像头，调阅者是否与白天的人、油墨眼睛或旧工单遮眼流程有关？",
+      "urgency": 75,
+      "planted_chapter": 6,
+      "expected_payoff": "后续追查安置点监控调阅记录和白天流程负责人。"
+    }
+  },
+  {
+    "event_id": "evt-ch006-006",
+    "chapter": 6,
+    "event_type": "world_rule_revealed",
+    "subject": "work_order_yg1_0211_044",
+    "payload": {
+      "rule_content": "听见桶内连续三次敲击，处置人员须在十秒内开盖确认分类；未确认者视为拒收，拒收对象可自行寻找收件人。",
+      "rule_category": "夜间环境异常临时处置规则",
+      "scope": "YG-1-0211-044会主动敲门的厨余垃圾桶工单"
+    }
+  },
+  {
+    "event_id": "evt-ch006-007",
+    "chapter": 6,
+    "event_type": "world_rule_broken",
+    "subject": "qiaomenshou",
+    "payload": {
+      "rule_content": "工单要求开盖确认分类，但周拣用敲门手先回应桶内连续三次敲击，使倒计时停在1并将确认方式改为待复核。",
+      "rule_category": "规则边缘破解",
+      "scope": "YG-1-0211-044工单倒计时处置",
+      "evidence": "敲门手在空气里敲三下后，App显示已回应敲击、确认方式变更为待复核。"
+    }
+  },
+  {
+    "event_id": "evt-ch006-008",
+    "chapter": 6,
+    "event_type": "character_state_changed",
+    "subject": "qiaomenshou",
+    "payload": {
+      "field": "ability_state",
+      "old": null,
+      "new": "首次出场；能以敲门动作回应异常对象，帮助周拣绕开必须开盖的污染释放风险，但会产生记账代价并保持等待下一扇门的倾向",
+      "evidence": "瘦长的敲门手从袖口探出，在空气里敲三下；周拣让它记账后，它仍在袖口里又敲了一下。"
+    }
+  },
+  {
+    "event_id": "evt-ch006-009",
+    "chapter": 6,
+    "event_type": "open_loop_created",
+    "subject": "zhoujian",
+    "payload": {
+      "content": "临潮社区2单元门牌号下短暂浮现“收件人：YH-0713”，把垃圾桶拒收规则中的收件人指向周拣本人。",
+      "loop_type": "身份绑定/工号异常",
+      "unanswered_question": "为什么会敲门垃圾桶的拒收对象会把周拣YH-0713列为收件人，周拣是否仍被系统当作可回收或待收件对象？",
+      "urgency": 90,
+      "planted_chapter": 6,
+      "expected_payoff": "后续在延伸工单或黑袋市场线中解释YH-0713与拒收对象的绑定。"
+    }
+  },
+  {
+    "event_id": "evt-ch006-010",
+    "chapter": 6,
+    "event_type": "world_rule_revealed",
+    "subject": "knocking_food_waste_bin_ch006",
+    "payload": {
+      "rule_content": "异常垃圾桶内不是普通厨余，而像一段竖着的楼道，尽头有无门牌的门；局部开盖角度不得超过15度，否则可能释放黑气污染。",
+      "rule_category": "空间污染/局部确认规则",
+      "scope": "临潮社区7栋2单元会敲门厨余垃圾桶"
+    }
+  },
+  {
+    "event_id": "evt-ch006-011",
+    "chapter": 6,
+    "event_type": "open_loop_created",
+    "subject": "black_bag_market_mark",
+    "payload": {
+      "content": "桶盖内侧出现袋口朝下的黑袋标记，许灯联想到黑袋市场；周拣判断有人把错误分类做成生意。",
+      "loop_type": "黑市线索/经济动机",
+      "unanswered_question": "黑袋市场如何介入社区垃圾桶工单，谁在把错误分类做成可交易生意？",
+      "urgency": 85,
+      "planted_chapter": 6,
+      "expected_payoff": "第7至第8章追踪黑袋标记并进入错误分类黑市。"
+    }
+  },
+  {
+    "event_id": "evt-ch006-012",
+    "chapter": 6,
+    "event_type": "open_loop_created",
+    "subject": "work_order_yg1_0211_044",
+    "payload": {
+      "content": "黑袋标记渗出的黑线钻向一楼防火门，门后响起第三下敲击，同时App提示追踪标记已触发并询问是否接收延伸工单。",
+      "loop_type": "延伸工单/追踪危机",
+      "unanswered_question": "防火门后有什么，延伸工单是否会把周拣带向黑袋市场或新的收件人？",
+      "urgency": 95,
+      "planted_chapter": 6,
+      "expected_payoff": "下一章承接追踪黑袋标记与防火门后的异常。"
+    }
+  }
+]

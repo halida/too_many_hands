@@ -32,9 +32,9 @@
     "cultivation_subtiers": "每级按污染扩散范围、规则强度、可回收性划分低/中/高危"
   },
   "progress": {
-    "current_chapter": 5,
-    "total_words": 19586,
-    "last_updated": "2026-06-04 10:23:25",
+    "current_chapter": 6,
+    "total_words": 23455,
+    "last_updated": "2026-06-04 10:38:33",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -49,7 +49,8 @@
       "2": "chapter_committed",
       "3": "chapter_committed",
       "4": "chapter_committed",
-      "5": "chapter_committed"
+      "5": "chapter_committed",
+      "6": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -60,14 +61,18 @@
       "bottleneck": ""
     },
     "location": {
-      "current": "老港区临时安置点儿童观察室3号",
+      "current": "临潮社区7栋2单元楼道",
       "last_chapter": 0
     },
     "golden_finger": {
       "name": "拾手",
       "level": 1,
       "cooldown": 0,
-      "skills": []
+      "skills": [
+        "拾荒手",
+        "遮眼手",
+        "敲门手"
+      ]
     },
     "attributes": {},
     "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
@@ -77,14 +82,14 @@
       "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
     },
     "task": {
-      "current": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛"
+      "current": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认"
     },
     "ability_usage": {
       "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
     },
     "physical_condition": {
-      "left_eye": "接近小满、未遮眼线索和遮眼手拒令时疼痛进一步加重，像眼皮被反向撑开",
-      "right_hand": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起"
+      "left_eye": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住",
+      "right_hand": "拾荒手缺指位置持续发麻；看见“收件人：YH-0713”后右掌再次发麻"
     }
   },
   "relationships": {},
@@ -102,11 +107,11 @@
   "review_checkpoints": [],
   "chapter_meta": {},
   "strand_tracker": {
-    "last_quest_chapter": 5,
+    "last_quest_chapter": 6,
     "last_fire_chapter": 0,
     "last_constellation_chapter": 0,
     "current_dominant": "quest",
-    "chapters_since_switch": 4,
+    "chapters_since_switch": 5,
     "history": [
       {
         "chapter": 2,
@@ -123,6 +128,10 @@
       {
         "chapter": 5,
         "dominant": "quest"
+      },
+      {
+        "chapter": 6,
+        "dominant": "quest"
       }
     ]
   },
@@ -135,17 +144,24 @@
         "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
       },
       "location": {
-        "current": "老港区临时安置点儿童观察室3号"
+        "current": "临潮社区7栋2单元楼道"
       },
       "task": {
-        "current": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛"
+        "current": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认"
       },
       "ability_usage": {
         "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
       },
       "physical_condition": {
-        "left_eye": "接近小满、未遮眼线索和遮眼手拒令时疼痛进一步加重，像眼皮被反向撑开",
-        "right_hand": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起"
+        "left_eye": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住",
+        "right_hand": "拾荒手缺指位置持续发麻；看见“收件人：YH-0713”后右掌再次发麻"
+      },
+      "golden_finger": {
+        "skills": [
+          "拾荒手",
+          "遮眼手",
+          "敲门手"
+        ]
       }
     },
     "breathing_garbage_bags_ch001": {
@@ -180,7 +196,7 @@
       }
     },
     "zheyanshou": {
-      "usage_state": "在小满面前拒绝遮蔽目击者，转而张开指缝阻断墙角油墨眼睛看向小满的路径，表现出保护性自主判断",
+      "usage_state": "确认墙角油墨眼睛闭严后才退回周拣袖口，撤回时加重周拣左眼反噬",
       "aftereffect": "遮眼手已撤回，但周拣左眼持续异物感；旧工单“未遮眼”记录疑似与其能力规则相关"
     },
     "wugang_night_env_platform": {
@@ -207,7 +223,7 @@
       "status": "纸单引导周拣找到目击者小满；“未遮眼”状态已被验证为小满能看见异常手，且与遮眼手拒令和油墨眼睛事件相关"
     },
     "xiaoman": {
-      "clue_status": "已在老港区临时安置点儿童观察室3号正面出场；记得昨夜异常，被白天的人要求接受管线抢修口径并闭眼",
+      "clue_status": "将第三块黑色积木藏入口袋；周拣暗示会再以市政回访名义来见她",
       "perception_state": "未遮眼；能看见遮眼手和拾荒手，并能指出拾荒手少半截食指",
       "status": "小满正面出场，被安置在老港区临时安置点儿童观察室3号；她记得昨晚异常，不接受管线抢修口径，并能看见周拣袖口里的遮眼手与拾荒手"
     },
@@ -218,7 +234,19 @@
       "anomaly_status": "门口安抚流程含手、袋子、黑色人物关键词；室内出现油墨闭眼纹路，遮眼手主动阻断其窥视小满"
     },
     "black_ink_eye_ch005": {
-      "status": "出现在儿童观察室3号空气净化器上的黑色油墨闭眼纹路，疑似能窥视小满，被遮眼手阻断视线"
+      "status": "仍贴在空气净化器上并处于闭眼状态；周拣判断它不是睡着，只是暂时不看"
+    },
+    "work_order_yg1_0211_044": {
+      "status": "临时匹配周拣；对象为会主动敲门的厨余垃圾桶；处置进度已从待分类推进到已回应敲击、允许局部开盖，章末触发追踪标记并询问是否接收延伸工单"
+    },
+    "knocking_food_waste_bin_ch006": {
+      "status": "桶内像竖着的楼道，尽头有无门牌的门；桶盖内侧有袋口朝下的黑袋标记，标记渗出黑线指向防火门"
+    },
+    "qiaomenshou": {
+      "ability_state": "从周拣袖口首次探出，可敲门回应异常敲击并卡住规则边缘；使用后需记账且仍有寻找下一扇门的倾向"
+    },
+    "black_bag_market_mark": {
+      "clue_status": "以袋口朝下黑袋图案形式出现在垃圾桶桶盖内侧，牵出黑线追踪，指向有人将错误分类做成生意"
     }
   }
 }

@@ -1,73 +1,66 @@
 {
   "planned_nodes": [
     {
-      "node_id": "ch005-node-01",
-      "description": "承接旧纸质工单与“未遮眼”线索，周拣在夜间环卫处后院复核YG-0尾号071纸单并感到左眼疼痛",
+      "node_id": "ch006-node-01",
+      "description": "承接小满说“那只手在保护我”，周拣离开三号观察室前确认遮眼手仍在防范墙角油墨眼睛，并答应会回访小满",
       "status": "covered",
-      "evidence_lines": [3, 37]
+      "evidence_lines": [3, 72]
     },
     {
-      "node_id": "ch005-node-02",
-      "description": "许灯通过外卖店与社区志愿者线索查到小满被送往老港区临时安置点儿童观察室3号",
+      "node_id": "ch006-node-02",
+      "description": "周拣在左眼和右手均未恢复的状态下接到第二张夜间环境异常临时处置工单，目标为会主动敲门的厨余垃圾桶",
       "status": "covered",
-      "evidence_lines": [51, 77]
+      "evidence_lines": [109, 160]
     },
     {
-      "node_id": "ch005-node-03",
-      "description": "周拣隐瞒夜间环卫身份前往安置点探视小满，确认官方口径为管线抢修惊吓且无夜间环卫处白天来访记录",
+      "node_id": "ch006-node-03",
+      "description": "临潮社区7栋2单元楼道中，工单规则要求听见桶内连续三次敲击后十秒内开盖确认分类，否则拒收对象可自行寻找收件人",
       "status": "covered",
-      "evidence_lines": [133, 179]
+      "evidence_lines": [161, 219]
     },
     {
-      "node_id": "ch005-node-04",
-      "description": "三号观察室门口的儿童心理安抚流程明确提到手、袋子、黑色人物，显示白天流程已知道异常关键词",
+      "node_id": "ch006-node-04",
+      "description": "周拣判断直接开盖会释放污染，利用敲门手回应桶内敲击，卡住规则边缘，使确认方式变更为待复核",
       "status": "covered",
-      "evidence_lines": [181, 203]
+      "evidence_lines": [251, 372]
     },
     {
-      "node_id": "ch005-node-05",
-      "description": "小满以积木复现昨晚异常分类，提到白天的人要求她接受管线抢修说法并闭眼",
+      "node_id": "ch006-node-05",
+      "description": "周拣局部开盖确认桶内不是普通厨余，而像一段竖着的楼道，桶盖内侧显出黑袋标记",
       "status": "covered",
-      "evidence_lines": [227, 327]
+      "evidence_lines": [401, 469]
     },
     {
-      "node_id": "ch005-node-06",
-      "description": "周拣命令遮眼手执行遮蔽，小满却能看见遮眼手与拾荒手，遮眼手拒绝遮住小满眼睛",
+      "node_id": "ch006-node-06",
+      "description": "黑袋标记流出牵引黑线，指向防火门并触发追踪标记，工单询问是否接收延伸工单",
       "status": "covered",
-      "evidence_lines": [329, 423]
-    },
-    {
-      "node_id": "ch005-node-07",
-      "description": "墙角空气净化器上出现油墨般闭眼纹路，遮眼手真正遮断的是油墨眼睛窥视小满的路径，章末留下保护与监视危机",
-      "status": "covered",
-      "evidence_lines": [441, 492]
+      "evidence_lines": [473, 515]
     }
   ],
   "covered_nodes": [
-    "ch005-node-01",
-    "ch005-node-02",
-    "ch005-node-03",
-    "ch005-node-04",
-    "ch005-node-05",
-    "ch005-node-06",
-    "ch005-node-07"
+    "ch006-node-01",
+    "ch006-node-02",
+    "ch006-node-03",
+    "ch006-node-04",
+    "ch006-node-05",
+    "ch006-node-06"
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "node_id": "ch005-extra-01",
-      "description": "许灯警告周拣纸质单不是证据而是麻烦，并提醒别把小孩也当流程，强化二人价值观差异与临时同盟关系",
-      "evidence_lines": [81, 131]
+      "node_id": "ch006-extra-01",
+      "description": "走廊摄像头被人调阅，促使许灯要求周拣立刻离开安置点，暗示油墨眼睛和白天系统之外仍有监控者",
+      "evidence_lines": [11, 28]
     },
     {
-      "node_id": "ch005-extra-02",
-      "description": "小满能准确看见拾荒手缺失半截食指，证明其“未遮眼”并非普通目击残留，而是能直视周拣异常手的特殊状态",
-      "evidence_lines": [411, 423]
+      "node_id": "ch006-extra-02",
+      "description": "门牌号下短暂浮现“收件人：YH-0713”，将垃圾桶拒收规则与周拣自身工号再次绑定",
+      "evidence_lines": [373, 385]
     },
     {
-      "node_id": "ch005-extra-03",
-      "description": "小满摆出的三块黑色积木中第三块没有对应颜色，疑似对应仍未分类或未处理的第三个异常对象",
-      "evidence_lines": [267, 285]
+      "node_id": "ch006-extra-03",
+      "description": "小满把第三块黑色积木藏进口袋，形成可随身延续的未分类线索",
+      "evidence_lines": [47, 49]
     }
   ]
 }

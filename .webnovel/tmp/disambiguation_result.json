@@ -6,100 +6,119 @@
       "entity_id": "zhoujian",
       "entity_type": "角色",
       "confidence": 0.99,
-      "basis": "本章主视角人物，持旧纸质工单寻找小满，命令遮眼手时发现其拒绝执行。"
+      "basis": "本章主视角人物，离开小满观察室后接到第二张工单，并在临潮社区使用敲门手处理会敲门垃圾桶。"
     },
     {
       "mention": "许灯",
       "entity_id": "xudeng",
       "entity_type": "角色",
       "confidence": 0.98,
-      "basis": "夜间环卫处后院出场，提供小满所在地并提醒周拣不要把小孩当流程。"
+      "basis": "安置点门口提示摄像头被调阅，后在耳机中为临潮社区工单提供备案信息与规则提醒。"
     },
     {
       "mention": "小满",
       "entity_id": "xiaoman",
       "entity_type": "角色",
       "confidence": 0.96,
-      "basis": "旧纸质工单目击者在本章正面出场，位于老港区临时安置点儿童观察室3号，能看见周拣的异常手。"
-    },
-    {
-      "mention": "拾荒手",
-      "entity_id": "shihuangshou",
-      "entity_type": "物品",
-      "confidence": 0.94,
-      "basis": "周拣袖口中的异常手，少半截食指，小满能直接看见并指出。"
+      "basis": "承接上一章观察室目击者，确认遮眼手保护她；她藏起第三块黑色积木并等待周拣回访。"
     },
     {
       "mention": "遮眼手",
       "entity_id": "zheyanshou",
       "entity_type": "物品",
       "confidence": 0.95,
-      "basis": "周拣命令其遮蔽小满，但它拒绝闭合并转向墙角油墨眼睛，实际是在保护小满。"
+      "basis": "开章仍撑在周拣手背上，防范空气净化器上的油墨眼睛，撤回后造成周拣左眼疼痛。"
     },
     {
-      "mention": "旧纸质工单 / 夜间环境异常临时处置单 / YG-0-……-071",
-      "entity_id": "paper_work_order_yg0_071",
+      "mention": "拾荒手",
+      "entity_id": "shihuangshou",
       "entity_type": "物品",
-      "confidence": 0.95,
-      "basis": "本章开头周拣继续复核纸单，目击者小满与状态未遮眼直接引出本章调查。"
+      "confidence": 0.93,
+      "basis": "周拣右掌持续感到拾荒手缺指位置发麻，作为上一案能力代价延续。"
     },
     {
-      "mention": "夜间环卫处后院",
-      "entity_id": "night_sanitation_office",
-      "entity_type": "地点",
-      "confidence": 0.9,
-      "basis": "本章开场地点，周拣与许灯在此对话并确认小满线索。"
-    },
-    {
-      "mention": "老港区临时安置点",
-      "entity_id": "laogang_temporary_shelter",
-      "entity_type": "地点",
-      "confidence": 0.92,
-      "basis": "许灯小票上写明、小满被送往的社区活动中心临时安置点，本章首次作为实地调查地点出现。"
-    },
-    {
-      "mention": "儿童观察室3号 / 三号观察室",
-      "entity_id": "child_observation_room_3",
-      "entity_type": "地点",
-      "confidence": 0.91,
-      "basis": "小满所在房间，门口贴有儿童心理安抚流程，章末发生遮眼手拒绝与油墨眼睛出现事件。"
-    },
-    {
-      "mention": "志愿者",
-      "entity_id": "shelter_volunteer_ch005",
-      "entity_type": "角色",
-      "confidence": 0.74,
-      "basis": "安置点大厅登记人员，询问周拣探视身份并说明小满在三号观察室，姓名未明，按中置信度接受为装饰人物。"
-    },
-    {
-      "mention": "白天的人",
-      "entity_id": "daytime_people_ch005",
-      "entity_type": "组织",
-      "confidence": 0.68,
-      "basis": "小满口中要求她接受管线抢修说法和闭眼的人，身份未明但与白班遮蔽流程相关，中置信度接受并标警告。"
-    },
-    {
-      "mention": "墙角油墨眼睛 / 那只眼睛 / 黑色油墨",
+      "mention": "墙角油墨眼睛 / 黑色油墨 / 油墨眼睛",
       "entity_id": "black_ink_eye_ch005",
       "entity_type": "物品",
+      "confidence": 0.9,
+      "basis": "仍贴在三号观察室空气净化器上，处于闭眼状态但周拣认为只是暂时不看。"
+    },
+    {
+      "mention": "敲门手",
+      "entity_id": "qiaomenshou",
+      "entity_type": "物品",
+      "confidence": 0.94,
+      "basis": "从周拣袖口探出的新异常手，指节发黑、带门缝纹路，能在空气中敲门并回应垃圾桶敲击。"
+    },
+    {
+      "mention": "会主动敲门的厨余垃圾桶 / 绿色垃圾桶",
+      "entity_id": "knocking_food_waste_bin_ch006",
+      "entity_type": "物品",
+      "confidence": 0.95,
+      "basis": "第二张夜间环境异常工单对象，位于临潮社区7栋2单元，桶内像竖着的楼道并可敲门回应。"
+    },
+    {
+      "mention": "YG-1-0211-044 / 第二张工单",
+      "entity_id": "work_order_yg1_0211_044",
+      "entity_type": "物品",
+      "confidence": 0.96,
+      "basis": "周拣手机App弹出的夜间环境异常临时处置工单，地点临潮社区7栋2单元，对象为会主动敲门的厨余垃圾桶。"
+    },
+    {
+      "mention": "临潮社区7栋2单元",
+      "entity_id": "linchao_community_building7_unit2",
+      "entity_type": "地点",
+      "confidence": 0.94,
+      "basis": "第二张工单地点，楼道摄像头坏三个月，楼梯间角落放置异常厨余垃圾桶。"
+    },
+    {
+      "mention": "黑袋标记 / 黑袋市场",
+      "entity_id": "black_bag_market_mark",
+      "entity_type": "势力",
       "confidence": 0.86,
-      "basis": "章末空气净化器上新出现的黑色油墨闭眼纹路，被遮眼手主动阻挡视线，构成新异常实体。"
+      "basis": "桶盖内侧出现袋口朝下的黑袋图案，许灯直接联想到黑袋市场，周拣判断有人把错误分类做成生意。"
+    },
+    {
+      "mention": "马管理员 / 马物业管理员",
+      "entity_id": "ma_property_manager_ch006",
+      "entity_type": "角色",
+      "confidence": 0.78,
+      "basis": "临潮社区物业管理员，曾掀开桶盖一眼并描述桶内像楼道；姓名仅姓马，中置信度接受为装饰人物。"
+    },
+    {
+      "mention": "睡衣大爷",
+      "entity_id": "pajama_elder_ch006",
+      "entity_type": "角色",
+      "confidence": 0.68,
+      "basis": "楼道住户，听见桶内像有人敲门并曾敲桶盖两下；姓名未明，中置信度接受为装饰人物。"
+    },
+    {
+      "mention": "抱孩子的女人",
+      "entity_id": "mother_with_child_ch006",
+      "entity_type": "角色",
+      "confidence": 0.66,
+      "basis": "楼道住户，称垃圾桶学她家门铃响，姓名未明，中置信度接受为装饰人物。"
     }
   ],
   "warnings": [
     {
       "code": "index_unavailable",
-      "message": "python命令不可用；python3调用索引脚本因缺少pydantic失败，本章消歧基于state.json、既有tmp artifacts与正文上下文。"
+      "message": "python命令不可用；python3调用索引脚本因缺少pydantic失败，本章消歧基于state.json、上一章artifacts、大纲与正文上下文。"
     },
     {
       "code": "medium_confidence_entity",
-      "entity_id": "shelter_volunteer_ch005",
-      "message": "安置点志愿者姓名未明，只承担登记与交代信息功能。"
+      "entity_id": "ma_property_manager_ch006",
+      "message": "马管理员仅有姓氏和功能性出场，按中置信度装饰人物处理。"
     },
     {
       "code": "medium_confidence_entity",
-      "entity_id": "daytime_people_ch005",
-      "message": "“白天的人”为小满转述称谓，暂不能确定具体组织或个人。"
+      "entity_id": "pajama_elder_ch006",
+      "message": "睡衣大爷姓名未明，主要承担目击证词和规则测试信息。"
+    },
+    {
+      "code": "medium_confidence_entity",
+      "entity_id": "mother_with_child_ch006",
+      "message": "抱孩子的女人姓名未明，主要提供垃圾桶模仿门铃的信息。"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "chapter": 5,
+  "chapter": 6,
   "issues": [],
   "issues_count": 0,
   "blocking_count": 0,
   "has_blocking": false,
-  "summary": "0个问题：0个阻断，0个高优；无法通过记忆模块校验最近状态变更：依赖 pydantic 缺失，已改用本地状态与上章摘要校验"
+  "summary": "0个问题：0个阻断，0个高优"
 }

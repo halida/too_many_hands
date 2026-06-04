@@ -1,0 +1,898 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 6,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_006.json",
+    "review": "chapter_006.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      {
+        "node_id": "ch006-node-01",
+        "description": "承接小满说“那只手在保护我”，周拣离开三号观察室前确认遮眼手仍在防范墙角油墨眼睛，并答应会回访小满",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          72
+        ]
+      },
+      {
+        "node_id": "ch006-node-02",
+        "description": "周拣在左眼和右手均未恢复的状态下接到第二张夜间环境异常临时处置工单，目标为会主动敲门的厨余垃圾桶",
+        "status": "covered",
+        "evidence_lines": [
+          109,
+          160
+        ]
+      },
+      {
+        "node_id": "ch006-node-03",
+        "description": "临潮社区7栋2单元楼道中，工单规则要求听见桶内连续三次敲击后十秒内开盖确认分类，否则拒收对象可自行寻找收件人",
+        "status": "covered",
+        "evidence_lines": [
+          161,
+          219
+        ]
+      },
+      {
+        "node_id": "ch006-node-04",
+        "description": "周拣判断直接开盖会释放污染，利用敲门手回应桶内敲击，卡住规则边缘，使确认方式变更为待复核",
+        "status": "covered",
+        "evidence_lines": [
+          251,
+          372
+        ]
+      },
+      {
+        "node_id": "ch006-node-05",
+        "description": "周拣局部开盖确认桶内不是普通厨余，而像一段竖着的楼道，桶盖内侧显出黑袋标记",
+        "status": "covered",
+        "evidence_lines": [
+          401,
+          469
+        ]
+      },
+      {
+        "node_id": "ch006-node-06",
+        "description": "黑袋标记流出牵引黑线，指向防火门并触发追踪标记，工单询问是否接收延伸工单",
+        "status": "covered",
+        "evidence_lines": [
+          473,
+          515
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch006-node-01",
+      "ch006-node-02",
+      "ch006-node-03",
+      "ch006-node-04",
+      "ch006-node-05",
+      "ch006-node-06"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch006-extra-01",
+        "description": "走廊摄像头被人调阅，促使许灯要求周拣立刻离开安置点，暗示油墨眼睛和白天系统之外仍有监控者",
+        "evidence_lines": [
+          11,
+          28
+        ]
+      },
+      {
+        "node_id": "ch006-extra-02",
+        "description": "门牌号下短暂浮现“收件人：YH-0713”，将垃圾桶拒收规则与周拣自身工号再次绑定",
+        "evidence_lines": [
+          373,
+          385
+        ]
+      },
+      {
+        "node_id": "ch006-extra-03",
+        "description": "小满把第三块黑色积木藏进口袋，形成可随身延续的未分类线索",
+        "evidence_lines": [
+          47,
+          49
+        ]
+      }
+    ]
+  },
+  "review_result": {
+    "blocking_count": 0,
+    "chapter": 6,
+    "issues": [],
+    "issues_count": 0,
+    "has_blocking": false,
+    "summary": "0个问题：0个阻断，0个高优"
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      {
+        "node_id": "ch006-node-01",
+        "description": "承接小满说“那只手在保护我”，周拣离开三号观察室前确认遮眼手仍在防范墙角油墨眼睛，并答应会回访小满",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          72
+        ]
+      },
+      {
+        "node_id": "ch006-node-02",
+        "description": "周拣在左眼和右手均未恢复的状态下接到第二张夜间环境异常临时处置工单，目标为会主动敲门的厨余垃圾桶",
+        "status": "covered",
+        "evidence_lines": [
+          109,
+          160
+        ]
+      },
+      {
+        "node_id": "ch006-node-03",
+        "description": "临潮社区7栋2单元楼道中，工单规则要求听见桶内连续三次敲击后十秒内开盖确认分类，否则拒收对象可自行寻找收件人",
+        "status": "covered",
+        "evidence_lines": [
+          161,
+          219
+        ]
+      },
+      {
+        "node_id": "ch006-node-04",
+        "description": "周拣判断直接开盖会释放污染，利用敲门手回应桶内敲击，卡住规则边缘，使确认方式变更为待复核",
+        "status": "covered",
+        "evidence_lines": [
+          251,
+          372
+        ]
+      },
+      {
+        "node_id": "ch006-node-05",
+        "description": "周拣局部开盖确认桶内不是普通厨余，而像一段竖着的楼道，桶盖内侧显出黑袋标记",
+        "status": "covered",
+        "evidence_lines": [
+          401,
+          469
+        ]
+      },
+      {
+        "node_id": "ch006-node-06",
+        "description": "黑袋标记流出牵引黑线，指向防火门并触发追踪标记，工单询问是否接收延伸工单",
+        "status": "covered",
+        "evidence_lines": [
+          473,
+          515
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch006-node-01",
+      "ch006-node-02",
+      "ch006-node-03",
+      "ch006-node-04",
+      "ch006-node-05",
+      "ch006-node-06"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch006-extra-01",
+        "description": "走廊摄像头被人调阅，促使许灯要求周拣立刻离开安置点，暗示油墨眼睛和白天系统之外仍有监控者",
+        "evidence_lines": [
+          11,
+          28
+        ]
+      },
+      {
+        "node_id": "ch006-extra-02",
+        "description": "门牌号下短暂浮现“收件人：YH-0713”，将垃圾桶拒收规则与周拣自身工号再次绑定",
+        "evidence_lines": [
+          373,
+          385
+        ]
+      },
+      {
+        "node_id": "ch006-extra-03",
+        "description": "小满把第三块黑色积木藏进口袋，形成可随身延续的未分类线索",
+        "evidence_lines": [
+          47,
+          49
+        ]
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "pending": [],
+    "accepted": [
+      {
+        "mention": "周拣 / YH-0713",
+        "entity_id": "zhoujian",
+        "entity_type": "角色",
+        "confidence": 0.99,
+        "basis": "本章主视角人物，离开小满观察室后接到第二张工单，并在临潮社区使用敲门手处理会敲门垃圾桶。"
+      },
+      {
+        "mention": "许灯",
+        "entity_id": "xudeng",
+        "entity_type": "角色",
+        "confidence": 0.98,
+        "basis": "安置点门口提示摄像头被调阅，后在耳机中为临潮社区工单提供备案信息与规则提醒。"
+      },
+      {
+        "mention": "小满",
+        "entity_id": "xiaoman",
+        "entity_type": "角色",
+        "confidence": 0.96,
+        "basis": "承接上一章观察室目击者，确认遮眼手保护她；她藏起第三块黑色积木并等待周拣回访。"
+      },
+      {
+        "mention": "遮眼手",
+        "entity_id": "zheyanshou",
+        "entity_type": "物品",
+        "confidence": 0.95,
+        "basis": "开章仍撑在周拣手背上，防范空气净化器上的油墨眼睛，撤回后造成周拣左眼疼痛。"
+      },
+      {
+        "mention": "拾荒手",
+        "entity_id": "shihuangshou",
+        "entity_type": "物品",
+        "confidence": 0.93,
+        "basis": "周拣右掌持续感到拾荒手缺指位置发麻，作为上一案能力代价延续。"
+      },
+      {
+        "mention": "墙角油墨眼睛 / 黑色油墨 / 油墨眼睛",
+        "entity_id": "black_ink_eye_ch005",
+        "entity_type": "物品",
+        "confidence": 0.9,
+        "basis": "仍贴在三号观察室空气净化器上，处于闭眼状态但周拣认为只是暂时不看。"
+      },
+      {
+        "mention": "敲门手",
+        "entity_id": "qiaomenshou",
+        "entity_type": "物品",
+        "confidence": 0.94,
+        "basis": "从周拣袖口探出的新异常手，指节发黑、带门缝纹路，能在空气中敲门并回应垃圾桶敲击。"
+      },
+      {
+        "mention": "会主动敲门的厨余垃圾桶 / 绿色垃圾桶",
+        "entity_id": "knocking_food_waste_bin_ch006",
+        "entity_type": "物品",
+        "confidence": 0.95,
+        "basis": "第二张夜间环境异常工单对象，位于临潮社区7栋2单元，桶内像竖着的楼道并可敲门回应。"
+      },
+      {
+        "mention": "YG-1-0211-044 / 第二张工单",
+        "entity_id": "work_order_yg1_0211_044",
+        "entity_type": "物品",
+        "confidence": 0.96,
+        "basis": "周拣手机App弹出的夜间环境异常临时处置工单，地点临潮社区7栋2单元，对象为会主动敲门的厨余垃圾桶。"
+      },
+      {
+        "mention": "临潮社区7栋2单元",
+        "entity_id": "linchao_community_building7_unit2",
+        "entity_type": "地点",
+        "confidence": 0.94,
+        "basis": "第二张工单地点，楼道摄像头坏三个月，楼梯间角落放置异常厨余垃圾桶。"
+      },
+      {
+        "mention": "黑袋标记 / 黑袋市场",
+        "entity_id": "black_bag_market_mark",
+        "entity_type": "势力",
+        "confidence": 0.86,
+        "basis": "桶盖内侧出现袋口朝下的黑袋图案，许灯直接联想到黑袋市场，周拣判断有人把错误分类做成生意。"
+      },
+      {
+        "mention": "马管理员 / 马物业管理员",
+        "entity_id": "ma_property_manager_ch006",
+        "entity_type": "角色",
+        "confidence": 0.78,
+        "basis": "临潮社区物业管理员，曾掀开桶盖一眼并描述桶内像楼道；姓名仅姓马，中置信度接受为装饰人物。"
+      },
+      {
+        "mention": "睡衣大爷",
+        "entity_id": "pajama_elder_ch006",
+        "entity_type": "角色",
+        "confidence": 0.68,
+        "basis": "楼道住户，听见桶内像有人敲门并曾敲桶盖两下；姓名未明，中置信度接受为装饰人物。"
+      },
+      {
+        "mention": "抱孩子的女人",
+        "entity_id": "mother_with_child_ch006",
+        "entity_type": "角色",
+        "confidence": 0.66,
+        "basis": "楼道住户，称垃圾桶学她家门铃响，姓名未明，中置信度接受为装饰人物。"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "index_unavailable",
+        "message": "python命令不可用；python3调用索引脚本因缺少pydantic失败，本章消歧基于state.json、上一章artifacts、大纲与正文上下文。"
+      },
+      {
+        "code": "medium_confidence_entity",
+        "entity_id": "ma_property_manager_ch006",
+        "message": "马管理员仅有姓氏和功能性出场，按中置信度装饰人物处理。"
+      },
+      {
+        "code": "medium_confidence_entity",
+        "entity_id": "pajama_elder_ch006",
+        "message": "睡衣大爷姓名未明，主要承担目击证词和规则测试信息。"
+      },
+      {
+        "code": "medium_confidence_entity",
+        "entity_id": "mother_with_child_ch006",
+        "message": "抱孩子的女人姓名未明，主要提供垃圾桶模仿门铃的信息。"
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "evt-ch006-001",
+      "chapter": 6,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "location.current",
+        "old": "老港区临时安置点儿童观察室3号",
+        "new": "临潮社区7栋2单元楼道",
+        "evidence": "周拣离开安置点后，于晚上十点零三分抵达临潮社区7栋2单元楼道处理第二张工单。"
+      }
+    },
+    {
+      "event_id": "evt-ch006-002",
+      "chapter": 6,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "task.current",
+        "old": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛",
+        "new": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认",
+        "evidence": "手机App推送第二张夜间环境异常临时处置工单，章末提示追踪标记已触发并要求确认是否接收延伸工单。"
+      }
+    },
+    {
+      "event_id": "evt-ch006-003",
+      "chapter": 6,
+      "event_type": "character_state_changed",
+      "subject": "zheyanshou",
+      "payload": {
+        "field": "usage_state",
+        "old": "在小满面前拒绝遮蔽目击者，转而张开指缝阻断墙角油墨眼睛看向小满的路径，表现出保护性自主判断",
+        "new": "确认墙角油墨眼睛闭严后才退回周拣袖口，撤回时加重周拣左眼被内侧撑住般的疼痛",
+        "evidence": "遮眼手先停在半空确认油墨眼睛有没有闭严，最后一根小指消失时周拣左眼疼痛往深处拨了一下。"
+      }
+    },
+    {
+      "event_id": "evt-ch006-004",
+      "chapter": 6,
+      "event_type": "character_state_changed",
+      "subject": "xiaoman",
+      "payload": {
+        "field": "clue_status",
+        "old": "已在老港区临时安置点儿童观察室3号正面出场；记得昨夜异常，被白天的人要求接受管线抢修口径并闭眼",
+        "new": "将第三块黑色积木藏入口袋，并得到周拣暗示会以市政回访名义再来",
+        "evidence": "小满把第三块黑色积木藏到衣服口袋里，问周拣还会不会来，周拣回答市政回访一般都很烦人。"
+      }
+    },
+    {
+      "event_id": "evt-ch006-005",
+      "chapter": 6,
+      "event_type": "open_loop_created",
+      "subject": "black_ink_eye_ch005",
+      "payload": {
+        "content": "三号观察室外走廊摄像头刚闪了一下，许灯判断不是断电而是有人调阅，说明小满房间附近的油墨眼睛事件可能正被外部监看。",
+        "loop_type": "监控者/白天流程",
+        "unanswered_question": "是谁在调阅走廊摄像头，调阅者是否与白天的人、油墨眼睛或旧工单遮眼流程有关？",
+        "urgency": 75,
+        "planted_chapter": 6,
+        "expected_payoff": "后续追查安置点监控调阅记录和白天流程负责人。"
+      }
+    },
+    {
+      "event_id": "evt-ch006-006",
+      "chapter": 6,
+      "event_type": "world_rule_revealed",
+      "subject": "work_order_yg1_0211_044",
+      "payload": {
+        "rule_content": "听见桶内连续三次敲击，处置人员须在十秒内开盖确认分类；未确认者视为拒收，拒收对象可自行寻找收件人。",
+        "rule_category": "夜间环境异常临时处置规则",
+        "scope": "YG-1-0211-044会主动敲门的厨余垃圾桶工单"
+      }
+    },
+    {
+      "event_id": "evt-ch006-007",
+      "chapter": 6,
+      "event_type": "world_rule_broken",
+      "subject": "qiaomenshou",
+      "payload": {
+        "rule_content": "工单要求开盖确认分类，但周拣用敲门手先回应桶内连续三次敲击，使倒计时停在1并将确认方式改为待复核。",
+        "rule_category": "规则边缘破解",
+        "scope": "YG-1-0211-044工单倒计时处置",
+        "evidence": "敲门手在空气里敲三下后，App显示已回应敲击、确认方式变更为待复核。"
+      }
+    },
+    {
+      "event_id": "evt-ch006-008",
+      "chapter": 6,
+      "event_type": "character_state_changed",
+      "subject": "qiaomenshou",
+      "payload": {
+        "field": "ability_state",
+        "old": null,
+        "new": "首次出场；能以敲门动作回应异常对象，帮助周拣绕开必须开盖的污染释放风险，但会产生记账代价并保持等待下一扇门的倾向",
+        "evidence": "瘦长的敲门手从袖口探出，在空气里敲三下；周拣让它记账后，它仍在袖口里又敲了一下。"
+      }
+    },
+    {
+      "event_id": "evt-ch006-009",
+      "chapter": 6,
+      "event_type": "open_loop_created",
+      "subject": "zhoujian",
+      "payload": {
+        "content": "临潮社区2单元门牌号下短暂浮现“收件人：YH-0713”，把垃圾桶拒收规则中的收件人指向周拣本人。",
+        "loop_type": "身份绑定/工号异常",
+        "unanswered_question": "为什么会敲门垃圾桶的拒收对象会把周拣YH-0713列为收件人，周拣是否仍被系统当作可回收或待收件对象？",
+        "urgency": 90,
+        "planted_chapter": 6,
+        "expected_payoff": "后续在延伸工单或黑袋市场线中解释YH-0713与拒收对象的绑定。"
+      }
+    },
+    {
+      "event_id": "evt-ch006-010",
+      "chapter": 6,
+      "event_type": "world_rule_revealed",
+      "subject": "knocking_food_waste_bin_ch006",
+      "payload": {
+        "rule_content": "异常垃圾桶内不是普通厨余，而像一段竖着的楼道，尽头有无门牌的门；局部开盖角度不得超过15度，否则可能释放黑气污染。",
+        "rule_category": "空间污染/局部确认规则",
+        "scope": "临潮社区7栋2单元会敲门厨余垃圾桶"
+      }
+    },
+    {
+      "event_id": "evt-ch006-011",
+      "chapter": 6,
+      "event_type": "open_loop_created",
+      "subject": "black_bag_market_mark",
+      "payload": {
+        "content": "桶盖内侧出现袋口朝下的黑袋标记，许灯联想到黑袋市场；周拣判断有人把错误分类做成生意。",
+        "loop_type": "黑市线索/经济动机",
+        "unanswered_question": "黑袋市场如何介入社区垃圾桶工单，谁在把错误分类做成可交易生意？",
+        "urgency": 85,
+        "planted_chapter": 6,
+        "expected_payoff": "第7至第8章追踪黑袋标记并进入错误分类黑市。"
+      }
+    },
+    {
+      "event_id": "evt-ch006-012",
+      "chapter": 6,
+      "event_type": "open_loop_created",
+      "subject": "work_order_yg1_0211_044",
+      "payload": {
+        "content": "黑袋标记渗出的黑线钻向一楼防火门，门后响起第三下敲击，同时App提示追踪标记已触发并询问是否接收延伸工单。",
+        "loop_type": "延伸工单/追踪危机",
+        "unanswered_question": "防火门后有什么，延伸工单是否会把周拣带向黑袋市场或新的收件人？",
+        "urgency": 95,
+        "planted_chapter": 6,
+        "expected_payoff": "下一章承接追踪黑袋标记与防火门后的异常。"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "zhoujian",
+      "field": "location.current",
+      "old": "老港区临时安置点儿童观察室3号",
+      "new": "临潮社区7栋2单元楼道"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "task.current",
+      "old": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛",
+      "new": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "physical_condition.left_eye",
+      "old": "接近小满、未遮眼线索和遮眼手拒令时疼痛进一步加重，像眼皮被反向撑开",
+      "new": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "old": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起",
+      "new": "拾荒手缺指位置持续发麻；看见“收件人：YH-0713”后右掌再次发麻"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "golden_finger.skills",
+      "old": [],
+      "new": [
+        "拾荒手",
+        "遮眼手",
+        "敲门手"
+      ]
+    },
+    {
+      "entity_id": "xiaoman",
+      "field": "clue_status",
+      "old": "已在老港区临时安置点儿童观察室3号正面出场；记得昨夜异常，被白天的人要求接受管线抢修口径并闭眼",
+      "new": "将第三块黑色积木藏入口袋；周拣暗示会再以市政回访名义来见她"
+    },
+    {
+      "entity_id": "zheyanshou",
+      "field": "usage_state",
+      "old": "在小满面前拒绝遮蔽目击者，转而张开指缝阻断墙角油墨眼睛看向小满的路径，表现出保护性自主判断",
+      "new": "确认墙角油墨眼睛闭严后才退回周拣袖口，撤回时加重周拣左眼反噬"
+    },
+    {
+      "entity_id": "black_ink_eye_ch005",
+      "field": "status",
+      "old": "出现在儿童观察室3号空气净化器上的黑色油墨闭眼纹路，疑似能窥视小满，被遮眼手阻断视线",
+      "new": "仍贴在空气净化器上并处于闭眼状态；周拣判断它不是睡着，只是暂时不看"
+    },
+    {
+      "entity_id": "work_order_yg1_0211_044",
+      "field": "status",
+      "old": null,
+      "new": "临时匹配周拣；对象为会主动敲门的厨余垃圾桶；处置进度已从待分类推进到已回应敲击、允许局部开盖，章末触发追踪标记并询问是否接收延伸工单"
+    },
+    {
+      "entity_id": "knocking_food_waste_bin_ch006",
+      "field": "status",
+      "old": null,
+      "new": "桶内像竖着的楼道，尽头有无门牌的门；桶盖内侧有袋口朝下的黑袋标记，标记渗出黑线指向防火门"
+    },
+    {
+      "entity_id": "qiaomenshou",
+      "field": "ability_state",
+      "old": null,
+      "new": "从周拣袖口首次探出，可敲门回应异常敲击并卡住规则边缘；使用后需记账且仍有寻找下一扇门的倾向"
+    },
+    {
+      "entity_id": "black_bag_market_mark",
+      "field": "clue_status",
+      "old": null,
+      "new": "以袋口朝下黑袋图案形式出现在垃圾桶桶盖内侧，牵出黑线追踪，指向有人将错误分类做成生意"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "zhoujian",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "核心",
+      "is_protagonist": true,
+      "payload": {
+        "name": "周拣",
+        "aliases": [
+          "YH-0713"
+        ],
+        "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队"
+      }
+    },
+    {
+      "entity_id": "xudeng",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "主要",
+      "payload": {
+        "name": "许灯",
+        "role": "调度员，远程协助周拣并提醒规则风险"
+      }
+    },
+    {
+      "entity_id": "qiaomenshou",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "主要",
+      "payload": {
+        "name": "敲门手",
+        "category": "拾手能力/异常手",
+        "appearance": "瘦长、手背很浅、指节发黑、没有掌纹而有细小门缝纹路",
+        "ability": "能以敲门回应异常对象，卡住开门/拒收类规则边缘",
+        "cost": "使用后需记账，且保持等待下一扇门的倾向"
+      }
+    },
+    {
+      "entity_id": "work_order_yg1_0211_044",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "主要",
+      "payload": {
+        "name": "夜间环境异常临时处置工单YG-1-0211-044",
+        "object": "会主动敲门的厨余垃圾桶",
+        "location": "临潮社区7栋2单元",
+        "rule": "听见桶内连续三次敲击，处置人员须在十秒内开盖确认分类；未确认者视为拒收，拒收对象可自行寻找收件人"
+      }
+    },
+    {
+      "entity_id": "knocking_food_waste_bin_ch006",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "主要",
+      "payload": {
+        "name": "会主动敲门的厨余垃圾桶",
+        "location": "临潮社区7栋2单元楼梯间角落",
+        "anomaly": "桶内像一段竖着的楼道，尽头有无门牌的门；可模仿敲门或门铃；开盖会渗出黑气",
+        "status": "已局部开盖确认，黑袋标记触发追踪"
+      }
+    },
+    {
+      "entity_id": "linchao_community_building7_unit2",
+      "action": "upsert",
+      "entity_type": "地点",
+      "tier": "重要",
+      "payload": {
+        "name": "临潮社区7栋2单元",
+        "description": "老小区楼道，摄像头坏了三个月，出现会主动敲门的厨余垃圾桶与防火门延伸异常"
+      }
+    },
+    {
+      "entity_id": "black_bag_market_mark",
+      "action": "upsert",
+      "entity_type": "势力",
+      "tier": "主要",
+      "payload": {
+        "name": "黑袋市场标记",
+        "aliases": [
+          "黑袋标记",
+          "袋口朝下标记",
+          "黑袋市场"
+        ],
+        "description": "袋口朝下的黑袋油墨图案，疑似黑袋市场介入错误分类生意的标识，可渗出黑线触发追踪"
+      }
+    },
+    {
+      "entity_id": "ma_property_manager_ch006",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "马管理员",
+        "role": "临潮社区物业管理员，曾掀开异常垃圾桶并看见桶内像楼道"
+      }
+    },
+    {
+      "entity_id": "pajama_elder_ch006",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "睡衣大爷",
+        "role": "临潮社区住户，提供垃圾桶像敲门且会回应敲击的证词"
+      }
+    },
+    {
+      "entity_id": "mother_with_child_ch006",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "抱孩子的女人",
+        "role": "临潮社区住户，提供垃圾桶会模仿门铃的信息"
+      }
+    }
+  ],
+  "entities_appeared": [
+    {
+      "id": "zhoujian",
+      "type": "角色",
+      "mentions": [
+        "周拣",
+        "YH-0713"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "xudeng",
+      "type": "角色",
+      "mentions": [
+        "许灯"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "xiaoman",
+      "type": "角色",
+      "mentions": [
+        "小满"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "zheyanshou",
+      "type": "物品",
+      "mentions": [
+        "遮眼手"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "shihuangshou",
+      "type": "物品",
+      "mentions": [
+        "拾荒手"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "black_ink_eye_ch005",
+      "type": "物品",
+      "mentions": [
+        "油墨眼睛",
+        "黑色油墨"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "qiaomenshou",
+      "type": "物品",
+      "mentions": [
+        "敲门手"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "work_order_yg1_0211_044",
+      "type": "物品",
+      "mentions": [
+        "第二张工单",
+        "YG-1-0211-044",
+        "夜间环境异常临时处置工单"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "knocking_food_waste_bin_ch006",
+      "type": "物品",
+      "mentions": [
+        "会主动敲门的厨余垃圾桶",
+        "绿色垃圾桶"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "linchao_community_building7_unit2",
+      "type": "地点",
+      "mentions": [
+        "临潮社区7栋2单元"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "id": "black_bag_market_mark",
+      "type": "势力",
+      "mentions": [
+        "黑袋标记",
+        "黑袋市场"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "id": "ma_property_manager_ch006",
+      "type": "角色",
+      "mentions": [
+        "马管理员"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "id": "pajama_elder_ch006",
+      "type": "角色",
+      "mentions": [
+        "睡衣大爷"
+      ],
+      "confidence": 0.68
+    },
+    {
+      "id": "mother_with_child_ch006",
+      "type": "角色",
+      "mentions": [
+        "抱孩子的女人"
+      ],
+      "confidence": 0.66
+    }
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "start_line": 3,
+      "end_line": 72,
+      "location": "老港区临时安置点儿童观察室3号",
+      "summary": "周拣和许灯确认走廊摄像头被调阅；遮眼手在确认油墨眼睛闭合后撤回，小满藏起第三块黑色积木，周拣暗示会再回访。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "xiaoman",
+        "zheyanshou",
+        "black_ink_eye_ch005"
+      ]
+    },
+    {
+      "index": 2,
+      "start_line": 73,
+      "end_line": 160,
+      "location": "临时安置点外至路边",
+      "summary": "许灯要求记录小满可见拾手、遮眼拒令和油墨污染；周拣隐忍不报，随即收到YG-1-0211-044第二张工单。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "work_order_yg1_0211_044"
+      ]
+    },
+    {
+      "index": 3,
+      "start_line": 161,
+      "end_line": 250,
+      "location": "临潮社区7栋2单元楼道",
+      "summary": "周拣抵达会敲门垃圾桶现场，听马管理员和住户证词，确认桶内像楼道且会模仿门铃，三次敲击触发十秒开盖倒计时。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "ma_property_manager_ch006",
+        "pajama_elder_ch006",
+        "mother_with_child_ch006",
+        "knocking_food_waste_bin_ch006"
+      ]
+    },
+    {
+      "index": 4,
+      "start_line": 251,
+      "end_line": 372,
+      "location": "临潮社区7栋2单元楼道垃圾桶前",
+      "summary": "周拣判断开盖会放出黑气，询问住户后改以敲门回应敲门；敲门手首次出现并敲三下，令App把确认方式改为待复核。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "qiaomenshou",
+        "knocking_food_waste_bin_ch006"
+      ]
+    },
+    {
+      "index": 5,
+      "start_line": 373,
+      "end_line": 459,
+      "location": "临潮社区7栋2单元楼道垃圾桶前",
+      "summary": "门牌短暂浮现收件人YH-0713；周拣按新提示局部开盖，看见桶内竖着的楼道与无门牌门，桶盖内侧有湿亮黑袋标记。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "qiaomenshou",
+        "knocking_food_waste_bin_ch006",
+        "black_bag_market_mark"
+      ]
+    },
+    {
+      "index": 6,
+      "start_line": 461,
+      "end_line": 515,
+      "location": "临潮社区7栋2单元一楼防火门前",
+      "summary": "许灯联想到黑袋市场，周拣判断错误分类已成生意；黑袋油墨化成牵引黑线钻向防火门，门后三响触发延伸工单确认。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "qiaomenshou",
+        "black_bag_market_mark",
+        "work_order_yg1_0211_044"
+      ]
+    }
+  ],
+  "chapter_meta": {},
+  "dominant_strand": "quest",
+  "summary_text": "---\nchapter: 0006\ntime: \"第1天夜晚10:03\"\nlocation: \"临潮社区7栋2单元\"\ncharacters: [\"周拣\", \"许灯\", \"小满\", \"敲门手\"]\nstate_changes: [\"周拣: 调查小满→接第二张工单\", \"敲门手: 未出场→首次回应敲击\", \"黑袋市场: 伏线→标记现身\"]\nhook_type: \"延伸工单危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n周拣离开小满前确认油墨眼睛仍在窥伺，随后带伤接到会敲门垃圾桶工单。他用敲门手回应三响，避开开盖污染，局部开盖却见桶内楼道与黑袋标记，黑线钻入防火门，延伸工单逼近。\n## 伏笔\n- [埋设] 安置点走廊摄像头被人调阅\n- [埋设] 门牌浮现“收件人：YH-0713”\n- [埋设] 桶盖内侧黑袋市场标记\n- [埋设] 防火门后三响触发延伸工单\n## 承接点\n追踪黑袋标记与防火门后的延伸工单。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}
