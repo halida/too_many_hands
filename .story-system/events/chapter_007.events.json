@@ -1,0 +1,170 @@
+[
+  {
+    "event_id": "evt-ch007-001",
+    "chapter": 7,
+    "event_type": "open_loop_closed",
+    "subject": "work_order_yg1_0211_044",
+    "payload": {
+      "content": "上一章黑袋标记牵向防火门并触发的延伸工单在本章被周拣接收，防火门后展开临潮社区7栋2单元一楼夜间楼道清洁规则。",
+      "closed_loop": "防火门后三响触发延伸工单",
+      "payoff": "延伸工单内容确认为一楼各户垃圾袋袋口朝向复核与待回收倒计时"
+    }
+  },
+  {
+    "event_id": "evt-ch007-002",
+    "chapter": 7,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "task.current",
+      "old": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认",
+      "new": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的",
+      "evidence": "App显示外来标记已移除、未完成投放0户、本层暂不回收；随后106门缝滑出黑袋夜市临时入场券。"
+    }
+  },
+  {
+    "event_id": "evt-ch007-003",
+    "chapter": 7,
+    "event_type": "world_rule_revealed",
+    "subject": "night_corridor_cleaning_rule_ch007",
+    "payload": {
+      "rule_content": "临潮社区7栋2单元夜间楼道清洁提示：本单元所有门前垃圾袋须袋口朝下；袋口朝上视为未完成投放；未完成投放累计三户，本层全体住户转入待回收；处置人员可在不惊扰住户前提下分类调整；住户开门确认时提示其保持原状。",
+      "rule_category": "夜间楼道清洁临时规则",
+      "scope": "临潮社区7栋2单元一楼住户门前垃圾投放"
+    }
+  },
+  {
+    "event_id": "evt-ch007-004",
+    "chapter": 7,
+    "event_type": "world_rule_revealed",
+    "subject": "night_corridor_cleaning_rule_ch007",
+    "payload": {
+      "rule_content": "防火门上的临时规则纸只有周拣能看见，马管理员看不见规则文本，但能看见垃圾袋鼓动等物理异常。",
+      "rule_category": "异常可见性差异",
+      "scope": "普通人、处置人员与夜间规则文本的感知边界"
+    }
+  },
+  {
+    "event_id": "evt-ch007-005",
+    "chapter": 7,
+    "event_type": "world_rule_revealed",
+    "subject": "night_corridor_cleaning_rule_ch007",
+    "payload": {
+      "rule_content": "一楼未完成投放按户数与投放动作计算，不按实际是否住人计算；101登记空置仍被算一户，103未投垃圾也被黑油补规则判为未完成投放。",
+      "rule_category": "规则计数/户数判定",
+      "scope": "101空置户与103未投放户"
+    }
+  },
+  {
+    "event_id": "evt-ch007-006",
+    "chapter": 7,
+    "event_type": "world_rule_broken",
+    "subject": "zhoujian",
+    "payload": {
+      "rule_content": "规则5要求住户开门确认时提示保持原状；周拣移动102白袋半寸、遮挡身份并只向门缝提示保持原状，避免门缝黑油借确认贴入102。",
+      "rule_category": "措辞漏洞破解",
+      "scope": "102住户开门确认场景",
+      "evidence": "102门慢慢关上，黑油线留在垃圾袋移开的半寸地砖处，未贴进门缝。"
+    }
+  },
+  {
+    "event_id": "evt-ch007-007",
+    "chapter": 7,
+    "event_type": "world_rule_broken",
+    "subject": "zhoujian",
+    "payload": {
+      "rule_content": "103没有投垃圾被判未完成时，周拣用公共废纸篓的广告纸临时构造透明小袋投放物并袋口朝下，绕过未投放即未完成的补充规则。",
+      "rule_category": "分类对象构造",
+      "scope": "103独居老人门前未投放场景",
+      "evidence": "广告纸被装入透明小袋并袋口朝下后，App未完成投放降至1户，老人未开门。"
+    }
+  },
+  {
+    "event_id": "evt-ch007-008",
+    "chapter": 7,
+    "event_type": "world_rule_broken",
+    "subject": "black_bag_market_mark",
+    "payload": {
+      "rule_content": "106黑袋袋口朝下却仍计入未完成，真正问题是袋底上藏有外来交易标记；周拣以分类依据指出袋口方向被伪规则挟持并抠除袋底黑标，使App复核为外来标记已移除。",
+      "rule_category": "伪规则识别/外来标记移除",
+      "scope": "106门前标准黑袋",
+      "evidence": "袋底黑标脱落后，App显示未完成投放0户、本层状态暂不回收。"
+    }
+  },
+  {
+    "event_id": "evt-ch007-009",
+    "chapter": 7,
+    "event_type": "character_state_changed",
+    "subject": "shihuangshou",
+    "payload": {
+      "field": "condition.aftereffect",
+      "old": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌",
+      "new": "处理102黑油与106袋底黑标后缺指边缘渗黑油并新增袋口状黑斑，污染范围约半个指节；暂时仍可使用",
+      "evidence": "许灯询问污染范围，周拣回答半个指节，并称暂时没有申请报废。"
+    }
+  },
+  {
+    "event_id": "evt-ch007-010",
+    "chapter": 7,
+    "event_type": "character_state_changed",
+    "subject": "qiaomenshou",
+    "payload": {
+      "field": "ability_state",
+      "old": "从周拣袖口首次探出，可敲门回应异常敲击并卡住规则边缘；使用后需记账且仍有寻找下一扇门的倾向",
+      "new": "在防火门前主动敲一声提醒门后还有门，但被周拣压住袖口，未参与本次延伸工单处理",
+      "evidence": "敲门手在袖口里动了一下，只敲一声；周拣压住袖口说不用你。"
+    }
+  },
+  {
+    "event_id": "evt-ch007-011",
+    "chapter": 7,
+    "event_type": "artifact_obtained",
+    "subject": "zhoujian",
+    "payload": {
+      "artifact_id": "black_bag_night_market_ticket_ch007",
+      "name": "黑袋夜市临时入场券",
+      "owner": "zhoujian",
+      "description": "106门缝下滑出的黑色薄卡，正面是袋口朝下图案，背面写有凭此券可携带一件错误分类物入场。",
+      "evidence": "周拣用封存夹夹起黑色卡片并收进证物袋。"
+    }
+  },
+  {
+    "event_id": "evt-ch007-012",
+    "chapter": 7,
+    "event_type": "open_loop_created",
+    "subject": "black_bag_night_market_ticket_ch007",
+    "payload": {
+      "content": "黑袋夜市临时入场券注明凭券可携带一件错误分类物入场，并推荐入场物为YH-0713右手，卡片图案还一点点转向周拣右手。",
+      "loop_type": "黑袋夜市/主角身体交易危机",
+      "unanswered_question": "黑袋夜市为什么把周拣右手视为推荐入场物，拾荒手污染是否会把他的右手变成可交易的错误分类物？",
+      "urgency": 95,
+      "planted_chapter": 7,
+      "expected_payoff": "后续进入或追查黑袋夜市时解释YH-0713右手的商品化风险。"
+    }
+  },
+  {
+    "event_id": "evt-ch007-013",
+    "chapter": 7,
+    "event_type": "open_loop_created",
+    "subject": "black_bag_market_mark",
+    "payload": {
+      "content": "一楼状态恢复后，公共废纸篓里传出像塑料袋被攥出的笑声，暗示黑袋夜市或外来标记源头仍在现场观察周拣。",
+      "loop_type": "监视者/黑袋源头",
+      "unanswered_question": "公共废纸篓里的笑声来自谁，黑袋夜市是否一直借社区垃圾容器监看处置人员？",
+      "urgency": 80,
+      "planted_chapter": 7,
+      "expected_payoff": "后续黑袋夜市线索追踪或社区垃圾容器异常复发时回收。"
+    }
+  },
+  {
+    "event_id": "evt-ch007-014",
+    "chapter": 7,
+    "event_type": "promise_paid_off",
+    "subject": "black_bag_market_mark",
+    "payload": {
+      "content": "上一章桶盖内侧黑袋标记指向有人将错误分类做成生意，本章通过106袋底外来交易标记与黑袋夜市入场券确认其交易入口。",
+      "paid_off_loop": "桶盖内侧黑袋市场标记",
+      "payoff": "标记源头明确导向黑袋夜市，可携带错误分类物入场"
+    }
+  }
+]

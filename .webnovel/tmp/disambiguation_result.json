@@ -6,119 +6,114 @@
       "entity_id": "zhoujian",
       "entity_type": "角色",
       "confidence": 0.99,
-      "basis": "本章主视角人物，离开小满观察室后接到第二张工单，并在临潮社区使用敲门手处理会敲门垃圾桶。"
+      "basis": "本章主视角人物，接受延伸工单并完成一楼异常垃圾袋复核；入场券推荐物直接指向其右手。"
     },
     {
       "mention": "许灯",
       "entity_id": "xudeng",
       "entity_type": "角色",
       "confidence": 0.98,
-      "basis": "安置点门口提示摄像头被调阅，后在耳机中为临潮社区工单提供备案信息与规则提醒。"
-    },
-    {
-      "mention": "小满",
-      "entity_id": "xiaoman",
-      "entity_type": "角色",
-      "confidence": 0.96,
-      "basis": "承接上一章观察室目击者，确认遮眼手保护她；她藏起第三块黑色积木并等待周拣回访。"
-    },
-    {
-      "mention": "遮眼手",
-      "entity_id": "zheyanshou",
-      "entity_type": "物品",
-      "confidence": 0.95,
-      "basis": "开章仍撑在周拣手背上，防范空气净化器上的油墨眼睛，撤回后造成周拣左眼疼痛。"
+      "basis": "全章通过耳机提供规则提醒和住户登记信息，并询问拾荒手污染范围。"
     },
     {
       "mention": "拾荒手",
       "entity_id": "shihuangshou",
       "entity_type": "物品",
-      "confidence": 0.93,
-      "basis": "周拣右掌持续感到拾荒手缺指位置发麻，作为上一案能力代价延续。"
-    },
-    {
-      "mention": "墙角油墨眼睛 / 黑色油墨 / 油墨眼睛",
-      "entity_id": "black_ink_eye_ch005",
-      "entity_type": "物品",
-      "confidence": 0.9,
-      "basis": "仍贴在三号观察室空气净化器上，处于闭眼状态但周拣认为只是暂时不看。"
+      "confidence": 0.96,
+      "basis": "周拣用于复核袋口、压袋、处理黑油和抠除106袋底黑标的异常手，缺指处新增黑斑。"
     },
     {
       "mention": "敲门手",
       "entity_id": "qiaomenshou",
       "entity_type": "物品",
       "confidence": 0.94,
-      "basis": "从周拣袖口探出的新异常手，指节发黑、带门缝纹路，能在空气中敲门并回应垃圾桶敲击。"
+      "basis": "在袖口里动并敲一声提醒门后还有门，随后被周拣压住未使用。"
     },
     {
-      "mention": "会主动敲门的厨余垃圾桶 / 绿色垃圾桶",
-      "entity_id": "knocking_food_waste_bin_ch006",
-      "entity_type": "物品",
-      "confidence": 0.95,
-      "basis": "第二张夜间环境异常工单对象，位于临潮社区7栋2单元，桶内像竖着的楼道并可敲门回应。"
-    },
-    {
-      "mention": "YG-1-0211-044 / 第二张工单",
+      "mention": "延伸工单 / 工单App / YG-1-0211-044后续",
       "entity_id": "work_order_yg1_0211_044",
       "entity_type": "物品",
-      "confidence": 0.96,
-      "basis": "周拣手机App弹出的夜间环境异常临时处置工单，地点临潮社区7栋2单元，对象为会主动敲门的厨余垃圾桶。"
+      "confidence": 0.95,
+      "basis": "上一章工单触发追踪标记，本章选择接收并加载夜间楼道清洁临时规则。"
     },
     {
-      "mention": "临潮社区7栋2单元",
+      "mention": "临潮社区7栋2单元 / 一楼走廊",
       "entity_id": "linchao_community_building7_unit2",
       "entity_type": "地点",
-      "confidence": 0.94,
-      "basis": "第二张工单地点，楼道摄像头坏三个月，楼梯间角落放置异常厨余垃圾桶。"
+      "confidence": 0.96,
+      "basis": "本章延伸工单发生地，防火门后仍是一楼走廊，101至106住户被纳入规则判断。"
     },
     {
-      "mention": "黑袋标记 / 黑袋市场",
+      "mention": "黑袋标记 / 外来交易标记 / 黑袋夜市",
       "entity_id": "black_bag_market_mark",
       "entity_type": "势力",
-      "confidence": 0.86,
-      "basis": "桶盖内侧出现袋口朝下的黑袋图案，许灯直接联想到黑袋市场，周拣判断有人把错误分类做成生意。"
+      "confidence": 0.9,
+      "basis": "黑袋标记从桶盖延伸至106袋底，脱落后给出黑袋夜市入场券，确定与交易体系相关。"
     },
     {
-      "mention": "马管理员 / 马物业管理员",
+      "mention": "黑袋夜市临时入场券 / 黑色卡片",
+      "entity_id": "black_bag_night_market_ticket_ch007",
+      "entity_type": "物品",
+      "confidence": 0.94,
+      "basis": "106门缝滑出的黑色卡片，正面袋口朝下图案，背面写明黑袋夜市临时入场券。"
+    },
+    {
+      "mention": "夜间楼道清洁提示 / 临时规则",
+      "entity_id": "night_corridor_cleaning_rule_ch007",
+      "entity_type": "物品",
+      "confidence": 0.93,
+      "basis": "防火门上出现的黑边白底规则纸，只有周拣可见，用于判定袋口朝向与待回收状态。"
+    },
+    {
+      "mention": "马管理员",
       "entity_id": "ma_property_manager_ch006",
       "entity_type": "角色",
-      "confidence": 0.78,
-      "basis": "临潮社区物业管理员，曾掀开桶盖一眼并描述桶内像楼道；姓名仅姓马，中置信度接受为装饰人物。"
+      "confidence": 0.82,
+      "basis": "上一章已出场的临潮社区物业管理员，本章仍在楼梯平台后，能看见垃圾袋异动但看不见规则纸。"
     },
     {
       "mention": "睡衣大爷",
       "entity_id": "pajama_elder_ch006",
       "entity_type": "角色",
-      "confidence": 0.68,
-      "basis": "楼道住户，听见桶内像有人敲门并曾敲桶盖两下；姓名未明，中置信度接受为装饰人物。"
+      "confidence": 0.72,
+      "basis": "上一章住户，本章继续抱怨夜间检查和垃圾袋朝向，姓名未明但身份连续。"
     },
     {
-      "mention": "抱孩子的女人",
+      "mention": "抱孩子的女人 / 102女住户",
       "entity_id": "mother_with_child_ch006",
       "entity_type": "角色",
-      "confidence": 0.66,
-      "basis": "楼道住户，称垃圾桶学她家门铃响，姓名未明，中置信度接受为装饰人物。"
+      "confidence": 0.75,
+      "basis": "上一章提供门铃线索，本章确认其家在102并提醒丈夫要开门。"
+    },
+    {
+      "mention": "102门内男人 / 抱孩子女人的丈夫",
+      "entity_id": "husband_102_ch007",
+      "entity_type": "角色",
+      "confidence": 0.67,
+      "basis": "102门内短暂出声并试图开门，姓名未明，按装饰住户处理。"
+    },
+    {
+      "mention": "103独居老人",
+      "entity_id": "elder_103_ch007",
+      "entity_type": "角色",
+      "confidence": 0.62,
+      "basis": "许灯称103为独居老人，门后有咳嗽声但未开门，姓名未明。"
     }
   ],
   "warnings": [
     {
       "code": "index_unavailable",
-      "message": "python命令不可用；python3调用索引脚本因缺少pydantic失败，本章消歧基于state.json、上一章artifacts、大纲与正文上下文。"
+      "message": "索引脚本因运行环境缺少pydantic无法执行；本章消歧基于state.json、上一章artifacts与正文上下文。"
     },
     {
       "code": "medium_confidence_entity",
-      "entity_id": "ma_property_manager_ch006",
-      "message": "马管理员仅有姓氏和功能性出场，按中置信度装饰人物处理。"
+      "entity_id": "husband_102_ch007",
+      "message": "102门内男人无姓名，仅短暂参与规则5开门确认场景，按中置信度装饰人物处理。"
     },
     {
       "code": "medium_confidence_entity",
-      "entity_id": "pajama_elder_ch006",
-      "message": "睡衣大爷姓名未明，主要承担目击证词和规则测试信息。"
-    },
-    {
-      "code": "medium_confidence_entity",
-      "entity_id": "mother_with_child_ch006",
-      "message": "抱孩子的女人姓名未明，主要提供垃圾桶模仿门铃的信息。"
+      "entity_id": "elder_103_ch007",
+      "message": "103独居老人仅由登记信息和咳嗽声确认，按中置信度装饰人物处理。"
     }
   ]
 }

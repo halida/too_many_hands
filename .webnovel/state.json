@@ -32,9 +32,9 @@
     "cultivation_subtiers": "每级按污染扩散范围、规则强度、可回收性划分低/中/高危"
   },
   "progress": {
-    "current_chapter": 6,
-    "total_words": 23455,
-    "last_updated": "2026-06-04 10:38:33",
+    "current_chapter": 7,
+    "total_words": 28010,
+    "last_updated": "2026-06-04 14:44:45",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -50,7 +50,8 @@
       "3": "chapter_committed",
       "4": "chapter_committed",
       "5": "chapter_committed",
-      "6": "chapter_committed"
+      "6": "chapter_committed",
+      "7": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -61,7 +62,7 @@
       "bottleneck": ""
     },
     "location": {
-      "current": "临潮社区7栋2单元楼道",
+      "current": "临潮社区7栋2单元一楼走廊",
       "last_chapter": 0
     },
     "golden_finger": {
@@ -82,14 +83,19 @@
       "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
     },
     "task": {
-      "current": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认"
+      "current": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的"
     },
     "ability_usage": {
       "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
     },
     "physical_condition": {
       "left_eye": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住",
-      "right_hand": "拾荒手缺指位置持续发麻；看见“收件人：YH-0713”后右掌再次发麻"
+      "right_hand": "右掌承受拾荒手处理黑油和抠除袋底黑标的反噬，拾荒手缺指旁新增约半个指节的袋口状黑斑，疼痛明显但暂可使用"
+    },
+    "inventory": {
+      "evidence": {
+        "black_bag_night_market_ticket": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手"
+      }
     }
   },
   "relationships": {},
@@ -107,11 +113,11 @@
   "review_checkpoints": [],
   "chapter_meta": {},
   "strand_tracker": {
-    "last_quest_chapter": 6,
+    "last_quest_chapter": 7,
     "last_fire_chapter": 0,
     "last_constellation_chapter": 0,
     "current_dominant": "quest",
-    "chapters_since_switch": 5,
+    "chapters_since_switch": 6,
     "history": [
       {
         "chapter": 2,
@@ -132,6 +138,10 @@
       {
         "chapter": 6,
         "dominant": "quest"
+      },
+      {
+        "chapter": 7,
+        "dominant": "quest"
       }
     ]
   },
@@ -144,17 +154,17 @@
         "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
       },
       "location": {
-        "current": "临潮社区7栋2单元楼道"
+        "current": "临潮社区7栋2单元一楼走廊"
       },
       "task": {
-        "current": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认"
+        "current": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的"
       },
       "ability_usage": {
         "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
       },
       "physical_condition": {
         "left_eye": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住",
-        "right_hand": "拾荒手缺指位置持续发麻；看见“收件人：YH-0713”后右掌再次发麻"
+        "right_hand": "右掌承受拾荒手处理黑油和抠除袋底黑标的反噬，拾荒手缺指旁新增约半个指节的袋口状黑斑，疼痛明显但暂可使用"
       },
       "golden_finger": {
         "skills": [
@@ -162,6 +172,11 @@
           "遮眼手",
           "敲门手"
         ]
+      },
+      "inventory": {
+        "evidence": {
+          "black_bag_night_market_ticket": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手"
+        }
       }
     },
     "breathing_garbage_bags_ch001": {
@@ -191,7 +206,7 @@
     },
     "shihuangshou": {
       "condition": {
-        "aftereffect": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌",
+        "aftereffect": "处理102黑油与106袋底黑标后缺指边缘渗黑油并新增袋口状黑斑，污染范围约半个指节；暂时仍可使用",
         "observed_by": "小满可直接看见拾荒手并指出其食指缺损"
       }
     },
@@ -237,16 +252,19 @@
       "status": "仍贴在空气净化器上并处于闭眼状态；周拣判断它不是睡着，只是暂时不看"
     },
     "work_order_yg1_0211_044": {
-      "status": "临时匹配周拣；对象为会主动敲门的厨余垃圾桶；处置进度已从待分类推进到已回应敲击、允许局部开盖，章末触发追踪标记并询问是否接收延伸工单"
+      "status": "延伸工单已接收并完成一楼楼道清洁复核；101、102、103、106异常投放处理完毕，外来标记已移除，本层状态暂不回收"
     },
     "knocking_food_waste_bin_ch006": {
       "status": "桶内像竖着的楼道，尽头有无门牌的门；桶盖内侧有袋口朝下的黑袋标记，标记渗出黑线指向防火门"
     },
     "qiaomenshou": {
-      "ability_state": "从周拣袖口首次探出，可敲门回应异常敲击并卡住规则边缘；使用后需记账且仍有寻找下一扇门的倾向"
+      "ability_state": "在防火门前主动敲一声提醒门后还有门，但被周拣压住袖口，未参与本次延伸工单处理"
     },
     "black_bag_market_mark": {
-      "clue_status": "以袋口朝下黑袋图案形式出现在垃圾桶桶盖内侧，牵出黑线追踪，指向有人将错误分类做成生意"
+      "clue_status": "标记确认可藏在106黑袋袋底并伪装成投放方向规则；被抠除后生成黑袋夜市临时入场券，交易入口初步显形"
+    },
+    "linchao_community_building7_unit2": {
+      "anomaly_status": "一楼夜间楼道清洁异常暂时解除，未完成投放归零；仍残留黑袋夜市监视笑声与入场券线索"
     }
   }
 }

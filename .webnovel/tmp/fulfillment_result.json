@@ -1,66 +1,73 @@
 {
   "planned_nodes": [
     {
-      "node_id": "ch006-node-01",
-      "description": "承接小满说“那只手在保护我”，周拣离开三号观察室前确认遮眼手仍在防范墙角油墨眼睛，并答应会回访小满",
+      "node_id": "ch007-node-01",
+      "description": "承接防火门后的黑线与延伸工单，周拣在许灯提醒下选择接收，加载临潮社区7栋2单元夜间楼道清洁临时规则",
       "status": "covered",
-      "evidence_lines": [3, 72]
+      "evidence_lines": [3, 65]
     },
     {
-      "node_id": "ch006-node-02",
-      "description": "周拣在左眼和右手均未恢复的状态下接到第二张夜间环境异常临时处置工单，目标为会主动敲门的厨余垃圾桶",
+      "node_id": "ch007-node-02",
+      "description": "周拣进入防火门后的一楼走廊，App显示101、102、103、106为异常户，未完成投放4户并启动三分钟待回收倒计时",
       "status": "covered",
-      "evidence_lines": [109, 160]
+      "evidence_lines": [101, 135]
     },
     {
-      "node_id": "ch006-node-03",
-      "description": "临潮社区7栋2单元楼道中，工单规则要求听见桶内连续三次敲击后十秒内开盖确认分类，否则拒收对象可自行寻找收件人",
+      "node_id": "ch007-node-03",
+      "description": "周拣用拾荒手处理101空置户黑袋，确认规则按户数而非住人计算，未完成投放降至3户",
       "status": "covered",
-      "evidence_lines": [161, 219]
+      "evidence_lines": [171, 239]
     },
     {
-      "node_id": "ch006-node-04",
-      "description": "周拣判断直接开盖会释放污染，利用敲门手回应桶内敲击，卡住规则边缘，使确认方式变更为待复核",
+      "node_id": "ch007-node-04",
+      "description": "102住户即将开门时，周拣利用规则5措辞、移动垃圾袋半寸并以工牌背面规避身份确认，阻断黑油贴入门缝",
       "status": "covered",
-      "evidence_lines": [251, 372]
+      "evidence_lines": [241, 359]
     },
     {
-      "node_id": "ch006-node-05",
-      "description": "周拣局部开盖确认桶内不是普通厨余，而像一段竖着的楼道，桶盖内侧显出黑袋标记",
+      "node_id": "ch007-node-05",
+      "description": "103没有投垃圾也被判未完成，周拣用公共废纸篓广告纸临时构造投放物并袋口朝下，使未完成投放降至1户",
       "status": "covered",
-      "evidence_lines": [401, 469]
+      "evidence_lines": [361, 405]
     },
     {
-      "node_id": "ch006-node-06",
-      "description": "黑袋标记流出牵引黑线，指向防火门并触发追踪标记，工单询问是否接收延伸工单",
+      "node_id": "ch007-node-06",
+      "description": "106袋口本来朝下却仍异常，周拣识破袋底外来黑袋标记，强行抠除标记并使本层状态变为暂不回收",
       "status": "covered",
-      "evidence_lines": [473, 515]
+      "evidence_lines": [407, 557]
+    },
+    {
+      "node_id": "ch007-node-07",
+      "description": "106门缝滑出黑袋夜市临时入场券，推荐入场物指向YH-0713右手，形成下一阶段黑袋夜市钩子",
+      "status": "covered",
+      "evidence_lines": [559, 611]
     }
   ],
   "covered_nodes": [
-    "ch006-node-01",
-    "ch006-node-02",
-    "ch006-node-03",
-    "ch006-node-04",
-    "ch006-node-05",
-    "ch006-node-06"
+    "ch007-node-01",
+    "ch007-node-02",
+    "ch007-node-03",
+    "ch007-node-04",
+    "ch007-node-05",
+    "ch007-node-06",
+    "ch007-node-07"
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "node_id": "ch006-extra-01",
-      "description": "走廊摄像头被人调阅，促使许灯要求周拣立刻离开安置点，暗示油墨眼睛和白天系统之外仍有监控者",
-      "evidence_lines": [11, 28]
+      "node_id": "ch007-extra-01",
+      "description": "敲门手在袖口中只敲一声提醒周拣门后还有门，但周拣压住袖口决定不用它，延续异常手自主性风险",
+      "evidence_lines": [87, 99]
     },
     {
-      "node_id": "ch006-extra-02",
-      "description": "门牌号下短暂浮现“收件人：YH-0713”，将垃圾桶拒收规则与周拣自身工号再次绑定",
-      "evidence_lines": [373, 385]
+      "node_id": "ch007-extra-02",
+      "description": "马管理员看不见临时规则纸但能看见垃圾袋异动，确认普通人对规则文本与异常实体的可见性存在差异",
+      "evidence_lines": [71, 77, 199, 207]
     },
     {
-      "node_id": "ch006-extra-03",
-      "description": "小满把第三块黑色积木藏进口袋，形成可随身延续的未分类线索",
-      "evidence_lines": [47, 49]
+      "node_id": "ch007-extra-03",
+      "description": "公共废纸篓在恢复正常后发出类似塑料袋被攥的笑声，暗示黑袋夜市或标记源头仍在观察周拣",
+      "evidence_lines": [583, 589]
     }
   ]
 }

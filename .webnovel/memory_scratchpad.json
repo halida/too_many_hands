@@ -865,12 +865,12 @@
       "payload": {
         "old_value": "强行复核第三袋后少掉半截食指，只剩四根半手指"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "state_change:shihuangshou:condition.aftereffect:4"
       ],
-      "updated_at": "2026-06-04T10:12:40"
+      "updated_at": "2026-06-04T14:44:45"
     },
     {
       "id": "mem-character_state-26cfbc4fb219385c",
@@ -1512,12 +1512,12 @@
         "tier": "重要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 5,
       "evidence": [
         "entity_new:shihuangshou:5"
       ],
-      "updated_at": "2026-06-04T10:23:25"
+      "updated_at": "2026-06-04T14:44:46"
     },
     {
       "id": "mem-character_state-77418c0c94e1e36a",
@@ -1637,12 +1637,12 @@
       "payload": {
         "old_value": "老港区临时安置点儿童观察室3号"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "state_change:zhoujian:location.current:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:45"
     },
     {
       "id": "mem-character_state-0a4414072c231435",
@@ -1654,12 +1654,12 @@
       "payload": {
         "old_value": "追查YG-0尾号071旧纸质工单目击者小满；已确认小满未遮眼并能看见周拣的异常手，三号观察室出现油墨眼睛"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "state_change:zhoujian:task.current:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:45"
     },
     {
       "id": "mem-character_state-d8eba7a52f93da41",
@@ -1688,12 +1688,12 @@
       "payload": {
         "old_value": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "state_change:zhoujian:physical_condition.right_hand:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:45"
     },
     {
       "id": "mem-character_state-ed702174fc1b3623",
@@ -1773,12 +1773,12 @@
       "payload": {
         "old_value": null
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "state_change:work_order_yg1_0211_044:status:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:45"
     },
     {
       "id": "mem-character_state-e5cf8daae8ac91e4",
@@ -1807,12 +1807,12 @@
       "payload": {
         "old_value": null
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "state_change:qiaomenshou:ability_state:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:45"
     },
     {
       "id": "mem-character_state-66365d59826f1b1d",
@@ -1824,12 +1824,12 @@
       "payload": {
         "old_value": null
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "state_change:black_bag_market_mark:clue_status:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:45"
     },
     {
       "id": "mem-character_state-68a728fa09c0a9d4",
@@ -1842,12 +1842,12 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "entity_new:zhoujian:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:46"
     },
     {
       "id": "mem-character_state-df3d681c9912a55c",
@@ -1860,12 +1860,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "entity_new:xudeng:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:46"
     },
     {
       "id": "mem-character_state-5c9e39e6c5f706f5",
@@ -1878,12 +1878,12 @@
         "tier": "主要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "entity_new:qiaomenshou:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:46"
     },
     {
       "id": "mem-character_state-3b71479f803b8b56",
@@ -1896,12 +1896,12 @@
         "tier": "主要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "entity_new:work_order_yg1_0211_044:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:46"
     },
     {
       "id": "mem-character_state-f7414200ba07af0d",
@@ -1932,12 +1932,12 @@
         "tier": "重要",
         "type": "地点"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "entity_new:linchao_community_building7_unit2:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:46"
     },
     {
       "id": "mem-character_state-a4b1f0d0d68cacdb",
@@ -1950,12 +1950,12 @@
         "tier": "主要",
         "type": "势力"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "entity_new:black_bag_market_mark:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:46"
     },
     {
       "id": "mem-character_state-bec4885a8c6bd8bb",
@@ -1968,12 +1968,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "entity_new:ma_property_manager_ch006:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:46"
     },
     {
       "id": "mem-character_state-044525c71904a79a",
@@ -1986,12 +1986,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "entity_new:pajama_elder_ch006:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:46"
     },
     {
       "id": "mem-character_state-9ddbd48c4c4a836e",
@@ -2004,12 +2004,417 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 6,
       "evidence": [
         "entity_new:mother_with_child_ch006:6"
       ],
-      "updated_at": "2026-06-04T10:38:33"
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-aa1cc7e319ec95d2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "location.current",
+      "value": "临潮社区7栋2单元一楼走廊",
+      "payload": {
+        "old_value": "临潮社区7栋2单元楼道"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "state_change:zhoujian:location.current:7"
+      ],
+      "updated_at": "2026-06-04T14:44:45"
+    },
+    {
+      "id": "mem-character_state-f820349bda0ce594",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "task.current",
+      "value": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的",
+      "payload": {
+        "old_value": "处理YG-1-0211-044会主动敲门的厨余垃圾桶；已触发黑袋标记追踪和延伸工单确认"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "state_change:zhoujian:task.current:7"
+      ],
+      "updated_at": "2026-06-04T14:44:45"
+    },
+    {
+      "id": "mem-character_state-7c5a61c2a0c6e675",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "value": "右掌承受拾荒手处理黑油和抠除袋底黑标的反噬，拾荒手缺指旁新增约半个指节的袋口状黑斑，疼痛明显但暂可使用",
+      "payload": {
+        "old_value": "拾荒手缺指位置持续发麻；看见“收件人：YH-0713”后右掌再次发麻"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.right_hand:7"
+      ],
+      "updated_at": "2026-06-04T14:44:45"
+    },
+    {
+      "id": "mem-character_state-31deca5cd4137412",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "inventory.evidence.black_bag_night_market_ticket",
+      "value": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "state_change:zhoujian:inventory.evidence.black_bag_night_market_ticket:7"
+      ],
+      "updated_at": "2026-06-04T14:44:45"
+    },
+    {
+      "id": "mem-character_state-2199b0d044601e1d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "work_order_yg1_0211_044",
+      "field": "status",
+      "value": "延伸工单已接收并完成一楼楼道清洁复核；101、102、103、106异常投放处理完毕，外来标记已移除，本层状态暂不回收",
+      "payload": {
+        "old_value": "临时匹配周拣；对象为会主动敲门的厨余垃圾桶；处置进度已从待分类推进到已回应敲击、允许局部开盖，章末触发追踪标记并询问是否接收延伸工单"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "state_change:work_order_yg1_0211_044:status:7"
+      ],
+      "updated_at": "2026-06-04T14:44:45"
+    },
+    {
+      "id": "mem-character_state-c66a4627995562a9",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "condition.aftereffect",
+      "value": "处理102黑油与106袋底黑标后缺指边缘渗黑油并新增袋口状黑斑，污染范围约半个指节；暂时仍可使用",
+      "payload": {
+        "old_value": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "state_change:shihuangshou:condition.aftereffect:7"
+      ],
+      "updated_at": "2026-06-04T14:44:45"
+    },
+    {
+      "id": "mem-character_state-7315a784a2a70443",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "qiaomenshou",
+      "field": "ability_state",
+      "value": "在防火门前主动敲一声提醒门后还有门，但被周拣压住袖口，未参与本次延伸工单处理",
+      "payload": {
+        "old_value": "从周拣袖口首次探出，可敲门回应异常敲击并卡住规则边缘；使用后需记账且仍有寻找下一扇门的倾向"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "state_change:qiaomenshou:ability_state:7"
+      ],
+      "updated_at": "2026-06-04T14:44:45"
+    },
+    {
+      "id": "mem-character_state-c6279740c745910c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_market_mark",
+      "field": "clue_status",
+      "value": "标记确认可藏在106黑袋袋底并伪装成投放方向规则；被抠除后生成黑袋夜市临时入场券，交易入口初步显形",
+      "payload": {
+        "old_value": "以袋口朝下黑袋图案形式出现在垃圾桶桶盖内侧，牵出黑线追踪，指向有人将错误分类做成生意"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "state_change:black_bag_market_mark:clue_status:7"
+      ],
+      "updated_at": "2026-06-04T14:44:45"
+    },
+    {
+      "id": "mem-character_state-7ab78a10fb8bfcd8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "linchao_community_building7_unit2",
+      "field": "anomaly_status",
+      "value": "一楼夜间楼道清洁异常暂时解除，未完成投放归零；仍残留黑袋夜市监视笑声与入场券线索",
+      "payload": {
+        "old_value": "老小区楼道，摄像头坏了三个月，出现会主动敲门的厨余垃圾桶与防火门延伸异常"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "state_change:linchao_community_building7_unit2:anomaly_status:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-b6ec8978f17a5926",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "first_seen",
+      "value": "周拣",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:zhoujian:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-81c22b98c57b7442",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "first_seen",
+      "value": "许灯",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:xudeng:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-00373d072b5f0ed2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "first_seen",
+      "value": "拾荒手",
+      "payload": {
+        "tier": "主要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:shihuangshou:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-09bca8f0b20b6dea",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "qiaomenshou",
+      "field": "first_seen",
+      "value": "敲门手",
+      "payload": {
+        "tier": "主要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:qiaomenshou:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-ca90e2aec9151927",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "work_order_yg1_0211_044",
+      "field": "first_seen",
+      "value": "夜间环境异常临时处置工单YG-1-0211-044",
+      "payload": {
+        "tier": "主要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:work_order_yg1_0211_044:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-031ca541f6b12cdc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "night_corridor_cleaning_rule_ch007",
+      "field": "first_seen",
+      "value": "临潮社区7栋2单元夜间楼道清洁提示",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:night_corridor_cleaning_rule_ch007:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-4ef1c3b3d0ba4df8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_night_market_ticket_ch007",
+      "field": "first_seen",
+      "value": "黑袋夜市临时入场券",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:black_bag_night_market_ticket_ch007:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-26c692c6c1b7b38d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_market_mark",
+      "field": "first_seen",
+      "value": "黑袋市场标记",
+      "payload": {
+        "tier": "主要",
+        "type": "势力"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:black_bag_market_mark:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-a7a232234e5a5265",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "linchao_community_building7_unit2",
+      "field": "first_seen",
+      "value": "临潮社区7栋2单元",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:linchao_community_building7_unit2:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-e7190b9b792e2f76",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "ma_property_manager_ch006",
+      "field": "first_seen",
+      "value": "马管理员",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:ma_property_manager_ch006:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-c6edcfe68677c4dd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "pajama_elder_ch006",
+      "field": "first_seen",
+      "value": "睡衣大爷",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:pajama_elder_ch006:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-09398a18096e0937",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mother_with_child_ch006",
+      "field": "first_seen",
+      "value": "抱孩子的女人",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:mother_with_child_ch006:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-c5e3d0d84b40d6ee",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "husband_102_ch007",
+      "field": "first_seen",
+      "value": "102门内男人",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:husband_102_ch007:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-character_state-3a53053d6c49b49d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "elder_103_ch007",
+      "field": "first_seen",
+      "value": "103独居老人",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "entity_new:elder_103_ch007:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
     }
   ],
   "story_facts": [],
@@ -2265,6 +2670,114 @@
         "memory_facts:world_rule:6"
       ],
       "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-world_rule-aba075b7472ab01c",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "夜间楼道清洁临时规则",
+      "field": "world_rule_revealed",
+      "value": "临潮社区7栋2单元夜间楼道清洁提示：本单元所有门前垃圾袋须袋口朝下；袋口朝上视为未完成投放；未完成投放累计三户，本层全体住户转入待回收；处置人员可在不惊扰住户前提下分类调整；住户开门确认时提示其保持原状。",
+      "payload": {
+        "scope": "临潮社区7栋2单元一楼住户门前垃圾投放",
+        "rule_text": "临潮社区7栋2单元夜间楼道清洁提示：本单元所有门前垃圾袋须袋口朝下；袋口朝上视为未完成投放；未完成投放累计三户，本层全体住户转入待回收；处置人员可在不惊扰住户前提下分类调整；住户开门确认时提示其保持原状。"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:world_rule:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-world_rule-cf82b2d070e51b78",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "异常可见性差异",
+      "field": "world_rule_revealed",
+      "value": "防火门上的临时规则纸只有周拣能看见，马管理员看不见规则文本，但能看见垃圾袋鼓动等物理异常。",
+      "payload": {
+        "scope": "普通人、处置人员与夜间规则文本的感知边界",
+        "rule_text": "防火门上的临时规则纸只有周拣能看见，马管理员看不见规则文本，但能看见垃圾袋鼓动等物理异常。"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:world_rule:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-world_rule-7b191e83ffdece4d",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "规则计数/户数判定",
+      "field": "world_rule_revealed",
+      "value": "一楼未完成投放按户数与投放动作计算，不按实际是否住人计算；101登记空置仍被算一户，103未投垃圾也被黑油补规则判为未完成投放。",
+      "payload": {
+        "scope": "101空置户与103未投放户",
+        "rule_text": "一楼未完成投放按户数与投放动作计算，不按实际是否住人计算；101登记空置仍被算一户，103未投垃圾也被黑油补规则判为未完成投放。"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:world_rule:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-world_rule-bb54739e3d5f1d83",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "措辞漏洞破解",
+      "field": "world_rule_broken",
+      "value": "规则5要求住户开门确认时提示保持原状；周拣移动102白袋半寸、遮挡身份并只向门缝提示保持原状，避免门缝黑油借确认贴入102。",
+      "payload": {
+        "scope": "102住户开门确认场景",
+        "rule_text": "规则5要求住户开门确认时提示保持原状；周拣移动102白袋半寸、遮挡身份并只向门缝提示保持原状，避免门缝黑油借确认贴入102。"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:world_rule:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-world_rule-4543e65eec44eb5d",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "分类对象构造",
+      "field": "world_rule_broken",
+      "value": "103没有投垃圾被判未完成时，周拣用公共废纸篓的广告纸临时构造透明小袋投放物并袋口朝下，绕过未投放即未完成的补充规则。",
+      "payload": {
+        "scope": "103独居老人门前未投放场景",
+        "rule_text": "103没有投垃圾被判未完成时，周拣用公共废纸篓的广告纸临时构造透明小袋投放物并袋口朝下，绕过未投放即未完成的补充规则。"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:world_rule:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-world_rule-8e2bb55a1e601a91",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "伪规则识别/外来标记移除",
+      "field": "world_rule_broken",
+      "value": "106黑袋袋口朝下却仍计入未完成，真正问题是袋底上藏有外来交易标记；周拣以分类依据指出袋口方向被伪规则挟持并抠除袋底黑标，使App复核为外来标记已移除。",
+      "payload": {
+        "scope": "106门前标准黑袋",
+        "rule_text": "106黑袋袋口朝下却仍计入未完成，真正问题是袋底上藏有外来交易标记；周拣以分类依据指出袋口方向被伪规则挟持并抠除袋底黑标，使App复核为外来标记已移除。"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:world_rule:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
     }
   ],
   "timeline": [],
@@ -2648,13 +3161,72 @@
         "memory_facts:open_loop:6"
       ],
       "updated_at": "2026-06-04T10:38:33"
+    },
+    {
+      "id": "mem-open_loop-f174fda9c29fda20",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "黑袋夜市临时入场券注明凭券可携带一件错误分类物入场，并推荐入场物为YH-0713右手，卡片图案还一点点转向周拣右手。",
+      "field": "status",
+      "value": "黑袋夜市临时入场券注明凭券可携带一件错误分类物入场，并推荐入场物为YH-0713右手，卡片图案还一点点转向周拣右手。",
+      "payload": {
+        "urgency": 95.0,
+        "planted_chapter": 7,
+        "expected_payoff": "后续进入或追查黑袋夜市时解释YH-0713右手的商品化风险。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:open_loop:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    },
+    {
+      "id": "mem-open_loop-5e349f847db28b4c",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "一楼状态恢复后，公共废纸篓里传出像塑料袋被攥出的笑声，暗示黑袋夜市或外来标记源头仍在现场观察周拣。",
+      "field": "status",
+      "value": "一楼状态恢复后，公共废纸篓里传出像塑料袋被攥出的笑声，暗示黑袋夜市或外来标记源头仍在现场观察周拣。",
+      "payload": {
+        "urgency": 80.0,
+        "planted_chapter": 7,
+        "expected_payoff": "后续黑袋夜市线索追踪或社区垃圾容器异常复发时回收。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:open_loop:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
     }
   ],
-  "reader_promises": [],
+  "reader_promises": [
+    {
+      "id": "mem-reader_promise-5b93915552e6716f",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "上一章桶盖内侧黑袋标记指向有人将错误分类做成生意，本章通过106袋底外来交易标记与黑袋夜市入场券确认其交易入口。",
+      "field": "promise",
+      "value": "上一章桶盖内侧黑袋标记指向有人将错误分类做成生意，本章通过106袋底外来交易标记与黑袋夜市入场券确认其交易入口。",
+      "payload": {
+        "promise_type": "promise_paid_off",
+        "target": "black_bag_market_mark"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:reader_promise:7"
+      ],
+      "updated_at": "2026-06-04T14:44:46"
+    }
+  ],
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-06-04T10:38:33",
-    "total_items": 148
+    "last_updated": "2026-06-04T14:44:46",
+    "total_items": 180
   }
 }

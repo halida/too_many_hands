@@ -3,7 +3,7 @@
     "schema_version": "story-system/v1",
     "contract_type": "MASTER_SETTING",
     "generator_version": "phase1",
-    "query": "周拣接第二张工单，处理会主动敲门的垃圾桶。"
+    "query": "周拣追踪黑袋标记，确认黑市介入。"
   },
   "route": {
     "primary_genre": "规则动物园",
@@ -148,6 +148,16 @@
       "reason": "keyword_or_alias_match"
     },
     {
+      "table": "爽点与节奏",
+      "id": "PA-032",
+      "summary": "留存止血期的核心不是完美调整，而是先把读者拉回主线上，重新建立追更理由。",
+      "reasoning_rule": "悬疑",
+      "priority_rank": 999,
+      "chapter_keyword_score": 1,
+      "combined_rank_score": 0.6,
+      "inject_target": "CHAPTER_BRIEF.writing_guidance"
+    },
+    {
       "table": "写作技法",
       "id": "WT-071",
       "summary": "规则文本的恐怖感来自它把荒谬危险写得像普通管理要求。",
@@ -221,16 +231,6 @@
       "table": "爽点与节奏",
       "id": "PA-017",
       "summary": "全球系统化开篇的节奏要在几句宣告内完成旧秩序崩塌，并马上用第一轮异变兑现规则不是吓唬人。",
-      "reasoning_rule": "悬疑",
-      "priority_rank": 999,
-      "chapter_keyword_score": 0,
-      "combined_rank_score": 0.0,
-      "inject_target": "CHAPTER_BRIEF.writing_guidance"
-    },
-    {
-      "table": "爽点与节奏",
-      "id": "PA-072",
-      "summary": "规则类爽点不是暴力碾压，而是读者和主角一起把无解局面推成可解。",
       "reasoning_rule": "悬疑",
       "priority_rank": 999,
       "chapter_keyword_score": 0,
