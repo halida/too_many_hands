@@ -1,8 +1,8 @@
 {
-  "chapter": 3,
+  "chapter": 4,
   "issues": [],
   "issues_count": 0,
   "blocking_count": 0,
   "has_blocking": false,
-  "summary": "0个问题：0个阻断，0个高优；上一轮许灯信息获取边界问题已修复：第373行改为通过调度后台同步文字获知异常。"
+  "summary": "0个问题：0个阻断，0个高优"
 }

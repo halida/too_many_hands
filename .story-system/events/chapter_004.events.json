@@ -1,0 +1,163 @@
+[
+  {
+    "event_id": "evt-ch004-001",
+    "chapter": 4,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "task.current",
+      "old": "工单YG-1-0203-117：三袋异常生活垃圾已完成临时封存，封存完成度100%；处置人员字段变为待复核，并新增YH-0713回收完成记录",
+      "new": "周拣将三只封存箱带回夜间环卫处；App仍显示三袋异常生活垃圾已完成临时封存、处置人员待复核，以及YH-0713回收完成",
+      "evidence": "周拣返处后查看工单App，确认【处置人员：待复核】和【YH-0713：回收完成】仍在。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-002",
+    "chapter": 4,
+    "event_type": "world_rule_revealed",
+    "subject": "night_sanitation_office",
+    "payload": {
+      "rule_content": "夜间环卫处白天和夜里不是一个地方：白班窗口不受理夜间异常描述，白班系统会把夜间异常工单简化为低危标签复核或不可见备注。",
+      "rule_category": "昼夜流程割裂/信息遮蔽",
+      "scope": "夜间环卫处白班窗口、暂存仓与夜间异常处置记录"
+    }
+  },
+  {
+    "event_id": "evt-ch004-003",
+    "chapter": 4,
+    "event_type": "character_state_changed",
+    "subject": "wugang_night_env_platform",
+    "payload": {
+      "field": "records.YG-1-0203-117.day_shift_view",
+      "old": "夜间端显示三袋异常生活垃圾已完成临时封存，处置人员待复核",
+      "new": "白班窗口只显示YG-1-0203-117为生活垃圾标签复核，风险等级低，处置建议为退回原投放点补贴分类",
+      "evidence": "登记员查询白班系统后显示【生活垃圾标签复核】【风险等级：低】【处置建议：退回原投放点补贴分类】。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-004",
+    "chapter": 4,
+    "event_type": "relationship_changed",
+    "subject": "xudeng",
+    "payload": {
+      "to_entity": "zhoujian",
+      "relationship_type": "协助隐瞒/临时同盟",
+      "old": "许灯远程协助周拣处理三袋异常垃圾并提醒风险",
+      "new": "许灯在白班窗口主动介入，阻止周拣复述夜班异常，用低危复核件暂存申请和姓名备案保护他不被白班流程送入复核",
+      "evidence": "许灯说白天别说夜班的事，代周拣走低危复核件暂存流程，并提示别在窗口填工号。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-005",
+    "chapter": 4,
+    "event_type": "character_state_changed",
+    "subject": "third_sealed_box_yh0713",
+    "payload": {
+      "field": "anomaly.behavior",
+      "old": "第三袋/第三箱会用周拣声音复述“回收完成”，并关联处置对象YH-0713",
+      "new": "第三只封存箱在白班前厅和暂存仓内继续发声，先用周拣声音说“回收完成”，后又叫出许灯名字，模仿或识别能力增强",
+      "evidence": "第三箱在前厅发出周拣声音说回收完成，入仓时贴近许灯手背又用周拣声音叫许灯。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-006",
+    "chapter": 4,
+    "event_type": "world_rule_revealed",
+    "subject": "temporary_storage_warehouse_3",
+    "payload": {
+      "rule_content": "白天暂存只接收低危复核件，不记录夜间异常描述，不得进行二次分类；入库后夜间备注会显示为不可见。",
+      "rule_category": "白班暂存规则",
+      "scope": "夜间环卫处暂存仓三号及白天暂存流程"
+    }
+  },
+  {
+    "event_id": "evt-ch004-007",
+    "chapter": 4,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "identity.day_shift_risk",
+      "old": "周拣在夜间系统中处置人员待复核，YH-0713又被记录为回收完成",
+      "new": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西",
+      "evidence": "周拣按住手机又收回，判断下一步是把他也送进复核；许灯说系统会认他为一件流程异常的东西。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-008",
+    "chapter": 4,
+    "event_type": "character_state_changed",
+    "subject": "sealed_boxes_ch004",
+    "payload": {
+      "field": "storage.status",
+      "old": "三只封存箱由周拣从白鸥街转运回夜间环卫处，尚未完成白班交接",
+      "new": "三只封存箱按低危复核件暂存入暂存仓三号；三号位已占用，入库类型低危复核件，夜间备注不可见，复核时间待定",
+      "evidence": "周拣将三箱推进三号位并按下暂存锁，屏幕显示三号位已占用、入库类型低危复核件、夜间备注不可见。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-009",
+    "chapter": 4,
+    "event_type": "character_state_changed",
+    "subject": "shihuangshou",
+    "payload": {
+      "field": "condition.aftereffect",
+      "old": "强行复核第三袋后少掉半截食指，只剩四根半手指",
+      "new": "拾荒手少掉的半截食指没有跟着回到身体里，疼痛却留在周拣掌心，并与YH-0713热意搅在一起",
+      "evidence": "周拣返处途中右手抽动，袖口里拾荒手没动，少掉的半截食指带来的疼痛留在掌心。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-010",
+    "chapter": 4,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "physical_condition.left_eye",
+      "old": "遮眼手撤回一半后刺痛仍未消失，像有看不见的砂",
+      "new": "遮眼手撤回后左眼仍像进了一粒灰，眨一下磨一下；看到旧纸质工单上“状态：未遮眼”时又疼，像砂磨出血",
+      "evidence": "本章开头写左眼如进灰，末尾看到未遮眼字样后左眼忽然又疼。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-011",
+    "chapter": 4,
+    "event_type": "open_loop_created",
+    "subject": "paper_work_order_yg0_071",
+    "payload": {
+      "content": "许灯从调度台下找到一张白班系统没有记录、也没有入库记录的旧纸质《夜间环境异常临时处置单》，编号残缺为YG-0-……-071，尾号同样是071。",
+      "loop_type": "旧工单/档案缺失",
+      "unanswered_question": "这张YG-0尾号071的纸质工单属于哪次夜间异常，为什么它不在白班系统和入库记录中，又与YH-0713有什么关系？",
+      "urgency": 85,
+      "planted_chapter": 4,
+      "expected_payoff": "后续追查纸质工单来源、YG-0旧编号体系与071尾号关联。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-012",
+    "chapter": 4,
+    "event_type": "open_loop_created",
+    "subject": "xiaoman",
+    "payload": {
+      "content": "旧纸质工单备注写有“目击者：小满”“状态：未遮眼”，该目击者尚未出场，且未遮眼状态触发周拣左眼疼痛。",
+      "loop_type": "人物线索/遮眼规则",
+      "unanswered_question": "小满是谁，为什么作为目击者被标注为未遮眼，未遮眼状态与周拣的遮眼手、左眼反噬有什么联系？",
+      "urgency": 80,
+      "planted_chapter": 4,
+      "expected_payoff": "后续寻找小满或解释未遮眼记录与遮眼手规则。"
+    }
+  },
+  {
+    "event_id": "evt-ch004-013",
+    "chapter": 4,
+    "event_type": "open_loop_created",
+    "subject": "night_sanitation_office",
+    "payload": {
+      "content": "白天系统显示暂存仓昨晚没有入库记录，夜间备注不可见，白班窗口不得受理夜间异常描述，显示夜间发生的事会在天亮后被降格、遮蔽或抹除。",
+      "loop_type": "世界规则/系统遮蔽",
+      "unanswered_question": "白天系统为何不承认夜间异常记录，夜班事件是被谁、用什么规则转换成不可见备注的？",
+      "urgency": 75,
+      "planted_chapter": 4,
+      "expected_payoff": "后续揭示夜间环卫处昼夜系统割裂的原因和幕后管理机制。"
+    }
+  }
+]

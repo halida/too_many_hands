@@ -6,108 +6,134 @@
       "entity_id": "zhoujian",
       "entity_type": "角色",
       "confidence": 0.99,
-      "basis": "全章主视角处置人员，工单App显示处置人员YH-0713，第三袋也将YH-0713标为处置对象。"
+      "basis": "本章主视角人物，返处交接三只封存箱，工牌与手机记录继续显示YH-0713待复核/回收完成。"
     },
     {
       "mention": "许灯",
       "entity_id": "xudeng",
       "entity_type": "角色",
-      "confidence": 0.97,
-      "basis": "耳机中远程支援、查询封条格式并提醒周拣撤离和不要强行复核第三袋。"
+      "confidence": 0.98,
+      "basis": "在白班窗口介入，提醒白天别说夜班的事，协助暂存三箱并交出旧纸质工单。"
     },
     {
-      "mention": "老陈 / 保安",
-      "entity_id": "baioujie_baoan",
+      "mention": "白班登记员 / 登记员",
+      "entity_id": "day_shift_registrar",
       "entity_type": "角色",
+      "confidence": 0.86,
+      "basis": "窗口后办理工牌扫描、工单查询与暂存盖章的白班员工，本章首次明确职能出场。"
+    },
+    {
+      "mention": "白班员工 / 吃包子的白班员工",
+      "entity_id": "day_shift_staff_front_hall",
+      "entity_type": "角色",
+      "confidence": 0.74,
+      "basis": "前厅两个白班员工只短暂对话与旁观，姓名未明，按中置信度作为装饰群像接受。"
+    },
+    {
+      "mention": "三只封存箱 / 三箱 / 第一只 / 第二只 / 第三只",
+      "entity_id": "sealed_boxes_ch004",
+      "entity_type": "物品",
       "confidence": 0.9,
-      "basis": "巷口保安继续在场，关心妻子是否在家并在遮眼影响后记忆模糊。"
+      "basis": "承载上一章三袋异常垃圾的三只封存箱，本章进入夜间环卫处白班前厅和暂存仓三号。"
     },
     {
-      "mention": "老陈老婆 / 女人",
-      "entity_id": "chen_xiufen",
-      "entity_type": "角色",
-      "confidence": 0.7,
-      "basis": "未直接出场，仅通过老陈提及和第二袋模仿其电话尾音出现，沿用上一章妻子实体，保留中置信度。"
+      "mention": "三袋异常生活垃圾 / 昨夜异常生活垃圾",
+      "entity_id": "breathing_garbage_bags_ch001",
+      "entity_type": "物品",
+      "confidence": 0.95,
+      "basis": "上一章已封存的三袋异常垃圾，本章以封存箱状态移交并继续发声。"
+    },
+    {
+      "mention": "第三只封存箱 / 第三箱",
+      "entity_id": "third_sealed_box_yh0713",
+      "entity_type": "物品",
+      "confidence": 0.9,
+      "basis": "本章第三箱最重，内有周拣声音并说回收完成、叫出许灯，建议从三箱中拆出重要子实体。"
+    },
+    {
+      "mention": "拾荒手",
+      "entity_id": "shihuangshou",
+      "entity_type": "物品",
+      "confidence": 0.93,
+      "basis": "周拣袖口里的异常手，本章少掉半截食指，疼痛留在周拣掌心。"
     },
     {
       "mention": "遮眼手",
       "entity_id": "zheyanshou",
       "entity_type": "物品",
-      "confidence": 0.92,
-      "basis": "趴在周拣左手背、影响老陈视线和记忆，随后缩回袖口，与上一章青灰色遮眼手能力一致。"
-    },
-    {
-      "mention": "拾荒手 / 灰白小手",
-      "entity_id": "shihuangshou",
-      "entity_type": "物品",
       "confidence": 0.9,
-      "basis": "周拣叫“拾荒”后从袖口探出的灰白小手，用于抠第三袋标签复核，代价为少了半截食指。"
+      "basis": "上一章撤回后导致周拣左眼如进灰般疼痛，本章仅以撤回后的反噬状态出现。"
     },
     {
-      "mention": "三袋垃圾 / 第一袋 / 第二袋 / 第三袋",
-      "entity_id": "breathing_garbage_bags_ch001",
-      "entity_type": "物品",
-      "confidence": 0.92,
-      "basis": "延续前两章白鸥街三只异常垃圾袋，本章全部临时封存，第三袋揭示与YH-0713回收完成记录相关。"
-    },
-    {
-      "mention": "YH-WB3-临封-071封条",
-      "entity_id": "internal_seal_yh_wb3_071",
-      "entity_type": "物品",
-      "confidence": 0.95,
-      "basis": "第二袋内露出的封条编号与上一章章末一致，许灯确认格式属于外包三队临时封存编号。"
-    },
-    {
-      "mention": "外包三队 / WB3",
-      "entity_id": "night_sanitation_outsource_team_3",
-      "entity_type": "组织",
-      "confidence": 0.94,
-      "basis": "正文明确WB3即外包三队，也是周拣班组。"
-    },
-    {
-      "mention": "工单App / 调度后台 / 系统",
+      "mention": "工单App / 白班系统 / 夜间环境异常处置平台 / 系统",
       "entity_id": "wugang_night_env_platform",
       "entity_type": "组织",
-      "confidence": 0.9,
-      "basis": "负责显示封存完成度、二次确认、调度后台同步与YH-0713回收完成新记录。"
+      "confidence": 0.88,
+      "basis": "同一机构下的夜间与白班系统呈现数据割裂：夜间记录回收完成，白班只显示低危标签复核。"
     },
     {
-      "mention": "白鸥街17号后巷 / 巷口 / 分类线",
-      "entity_id": "baiou_street_17_back_alley",
+      "mention": "夜间环卫处",
+      "entity_id": "night_sanitation_office",
       "entity_type": "地点",
-      "confidence": 0.95,
-      "basis": "全章处置现场，延续前两章临时投放点和分类线。"
+      "confidence": 0.93,
+      "basis": "周拣返程交接所在地，白天前厅与夜间后门呈现不同规则和可见信息。"
     },
     {
-      "mention": "封存科",
-      "entity_id": "seal_department",
+      "mention": "暂存仓三号 / 三号位",
+      "entity_id": "temporary_storage_warehouse_3",
+      "entity_type": "地点",
+      "confidence": 0.92,
+      "basis": "三只封存箱最终入库地点，系统显示低危复核件、夜间备注不可见、复核时间待定。"
+    },
+    {
+      "mention": "外包三队 / 外包三队临时处置员",
+      "entity_id": "night_sanitation_outsource_team_3",
       "entity_type": "组织",
-      "confidence": 0.78,
-      "basis": "系统提示内部封存物按流程需移交封存科，但未正面出场；按中置信度接受并记录warning。"
+      "confidence": 0.92,
+      "basis": "白班窗口以外包三队临时处置员替代周拣工号办理暂存。"
     },
     {
-      "mention": "旧码头片区临封件",
-      "entity_id": "old_dock_temp_seal_batch",
+      "mention": "WB3封条",
+      "entity_id": "internal_seal_yh_wb3_071",
       "entity_type": "物品",
-      "confidence": 0.74,
-      "basis": "许灯仅从编号顺序推测071尾号对应去年旧码头片区一批临封件，记录不保证还在；按中置信度接受。"
+      "confidence": 0.88,
+      "basis": "第二箱中仍有封条刮擦声，许灯询问第二袋里是否真有WB3封条，延续上一章线索。"
+    },
+    {
+      "mention": "旧纸质工单 / 夜间环境异常临时处置单 / YG-0-……-071",
+      "entity_id": "paper_work_order_yg0_071",
+      "entity_type": "物品",
+      "confidence": 0.95,
+      "basis": "许灯从调度台下找到的无入库记录旧纸单，尾号071，写有目击者小满、状态未遮眼，是本章关键新线索。"
+    },
+    {
+      "mention": "小满",
+      "entity_id": "xiaoman",
+      "entity_type": "角色",
+      "confidence": 0.82,
+      "basis": "只在旧纸质工单上以目击者出现，尚未正面出场但姓名明确。"
     }
   ],
   "warnings": [
     {
       "code": "medium_confidence_entity",
-      "entity_id": "chen_xiufen",
-      "message": "本章仅以老陈老婆和第二袋模仿电话尾音形式出现，沿用上一章秀芬实体。"
+      "entity_id": "day_shift_staff_front_hall",
+      "message": "白班员工为无名群像，只短暂旁观和对话。"
     },
     {
-      "code": "medium_confidence_entity",
-      "entity_id": "seal_department",
-      "message": "封存科只在系统流程与许灯提醒中提及，未正面出场。"
+      "code": "new_entity_from_text",
+      "entity_id": "day_shift_registrar",
+      "message": "白班登记员首次出场，姓名未明但职能明确。"
     },
     {
-      "code": "medium_confidence_entity",
-      "entity_id": "old_dock_temp_seal_batch",
-      "message": "旧码头片区临封件为许灯基于编号顺序推测，记录可能不存在。"
+      "code": "new_entity_from_text",
+      "entity_id": "temporary_storage_warehouse_3",
+      "message": "暂存仓三号首次作为明确地点和规则节点出现。"
+    },
+    {
+      "code": "new_entity_from_text",
+      "entity_id": "paper_work_order_yg0_071",
+      "message": "旧纸质工单为本章新增关键线索实体。"
     },
     {
       "code": "index_unavailable",

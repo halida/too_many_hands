@@ -131,12 +131,12 @@
         "tier": "重要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 1,
       "evidence": [
         "entity_new:xudeng:1"
       ],
-      "updated_at": "2026-06-03T23:46:21"
+      "updated_at": "2026-06-04T10:12:40"
     },
     {
       "id": "mem-character_state-a94271d974935ccd",
@@ -185,12 +185,12 @@
         "tier": "重要",
         "type": "组织"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 1,
       "evidence": [
         "entity_new:wugang_night_env_platform:1"
       ],
-      "updated_at": "2026-06-03T23:46:21"
+      "updated_at": "2026-06-04T10:12:41"
     },
     {
       "id": "mem-character_state-20005f7e94463355",
@@ -534,12 +534,12 @@
       "payload": {
         "old_value": "工单YG-1-0203-117：三袋异常垃圾现场复核，第二袋已临时判定为不可回收物并建议二次封存"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "state_change:zhoujian:task.current:3"
       ],
-      "updated_at": "2026-06-04T09:25:44"
+      "updated_at": "2026-06-04T10:12:40"
     },
     {
       "id": "mem-character_state-5748641140b7de86",
@@ -551,12 +551,12 @@
       "payload": {
         "old_value": "YH-0713为周拣工号/处置人员编号"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "state_change:zhoujian:identity.system_status:3"
       ],
-      "updated_at": "2026-06-04T09:25:44"
+      "updated_at": "2026-06-04T10:12:40"
     },
     {
       "id": "mem-character_state-d958ed5daeef4a98",
@@ -568,12 +568,12 @@
       "payload": {
         "old_value": "因维持遮眼手多次刺痛、短暂发黑，存在眼部反噬风险"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "state_change:zhoujian:physical_condition.left_eye:3"
       ],
-      "updated_at": "2026-06-04T09:25:44"
+      "updated_at": "2026-06-04T10:12:40"
     },
     {
       "id": "mem-character_state-b8150ab46ebcad43",
@@ -585,12 +585,12 @@
       "payload": {
         "old_value": null
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "state_change:zhoujian:physical_condition.right_hand:3"
       ],
-      "updated_at": "2026-06-04T09:25:44"
+      "updated_at": "2026-06-04T10:12:40"
     },
     {
       "id": "mem-character_state-9ff7d358d9b7d5ee",
@@ -654,12 +654,12 @@
         "tier": "主角",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "entity_new:zhoujian:3"
       ],
-      "updated_at": "2026-06-04T09:25:44"
+      "updated_at": "2026-06-04T10:12:40"
     },
     {
       "id": "mem-character_state-4ada370d861736a3",
@@ -672,12 +672,12 @@
         "tier": "重要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "entity_new:shihuangshou:3"
       ],
-      "updated_at": "2026-06-04T09:25:44"
+      "updated_at": "2026-06-04T10:12:41"
     },
     {
       "id": "mem-character_state-f7c2e9783162e968",
@@ -780,12 +780,467 @@
         "tier": "重要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "entity_new:zheyanshou:3"
       ],
-      "updated_at": "2026-06-04T09:25:44"
+      "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-character_state-e9173b78353aa8d1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "task.current",
+      "value": "三只封存箱已带回夜间环卫处并以低危复核件名义入暂存仓三号；YH-0713回收完成记录仍存在",
+      "payload": {
+        "old_value": "工单YG-1-0203-117：三袋异常生活垃圾已完成临时封存，封存完成度100%；处置人员字段变为待复核，并新增YH-0713回收完成记录"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:zhoujian:task.current:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-15583c554aba5d9a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "identity.system_status",
+      "value": "白班工牌扫描显示人员状态待复核；若亮出夜间记录，可能被白班流程认定为流程异常对象并送入复核",
+      "payload": {
+        "old_value": "YH-0713同时被第三袋旧标签标为处置对象，并在工单App中出现回收完成记录"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:zhoujian:identity.system_status:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-e8ea726af8685084",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.left_eye",
+      "value": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧",
+      "payload": {
+        "old_value": "遮眼手撤回一半后刺痛仍未消失，像有看不见的砂"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.left_eye:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-0c0f0595dbd45a19",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "value": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起",
+      "payload": {
+        "old_value": "强行复核第三袋时掌心YH-0713烫如火铁，拾荒手受损时右手猛抽"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.right_hand:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-8abf6fe5e6a21908",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "condition.aftereffect",
+      "value": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌",
+      "payload": {
+        "old_value": "强行复核第三袋后少掉半截食指，只剩四根半手指"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:shihuangshou:condition.aftereffect:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-26cfbc4fb219385c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zheyanshou",
+      "field": "aftereffect",
+      "value": "遮眼手已撤回，但周拣左眼持续异物感；旧工单“未遮眼”记录疑似与其能力规则相关",
+      "payload": {
+        "old_value": "二号袋封存后撤回一半；老陈对异常细节记忆被模糊"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:zheyanshou:aftereffect:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-808d0f75d2001057",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "wugang_night_env_platform",
+      "field": "records.YG-1-0203-117.day_shift_view",
+      "value": "白班端只显示生活垃圾标签复核、风险低、建议退回原投放点补贴分类",
+      "payload": {
+        "old_value": "夜间端显示三袋异常生活垃圾已完成临时封存、处置人员待复核、YH-0713回收完成"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:wugang_night_env_platform:records.YG-1-0203-117.day_shift_view:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-57e3f443735903e6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "night_sanitation_office",
+      "field": "day_night_rule",
+      "value": "白天前厅执行普通窗口流程，不受理夜间异常描述，夜间记录会被简化或设为不可见备注",
+      "payload": {
+        "old_value": "夜间后门执行异常处置与封存流程"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:night_sanitation_office:day_night_rule:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-5a25dca999c7de42",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "sealed_boxes_ch004",
+      "field": "storage.status",
+      "value": "三只封存箱以低危复核件名义入暂存仓三号，夜间备注不可见，复核时间待定",
+      "payload": {
+        "old_value": "三只封存箱随周拣从白鸥街转运回夜间环卫处，未完成白班交接"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:sealed_boxes_ch004:storage.status:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-1624b2a947b2ab49",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_sealed_box_yh0713",
+      "field": "anomaly.behavior",
+      "value": "在前厅说“回收完成”，在暂存仓贴近许灯时用周拣声音叫出“许灯”，模仿或识别能力增强",
+      "payload": {
+        "old_value": "能用周拣声音复述“回收完成”"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:third_sealed_box_yh0713:anomaly.behavior:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-7e44b772d9475202",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "internal_seal_yh_wb3_071",
+      "field": "trace.current_location",
+      "value": "随第二只封存箱入暂存仓三号，箱内仍有封条刮擦箱壁的声音",
+      "payload": {
+        "old_value": "第二袋内部封存条，格式确认属外包三队临时封存编号，疑似去年旧码头片区临封件"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:internal_seal_yh_wb3_071:trace.current_location:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-53937e445a09c1f4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "paper_work_order_yg0_071",
+      "field": "status",
+      "value": "许灯从昨晚调度台下面发现的旧纸质《夜间环境异常临时处置单》；编号残缺为YG-0-……-071，目击者小满，状态未遮眼；白天系统无此单",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:paper_work_order_yg0_071:status:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-034797ce3820aac4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xiaoman",
+      "field": "clue_status",
+      "value": "旧纸质工单上的目击者，状态标注为未遮眼，尚未正面出场",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:xiaoman:clue_status:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-dadca44684237067",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "first_seen",
+      "value": "周拣",
+      "payload": {
+        "tier": "主角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:zhoujian:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-756cff21ec72e9c8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "first_seen",
+      "value": "许灯",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:xudeng:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-1de87959df39cbd0",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "day_shift_registrar",
+      "field": "first_seen",
+      "value": "白班登记员",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:day_shift_registrar:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-44a7eeb1803e059b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "day_shift_staff_front_hall",
+      "field": "first_seen",
+      "value": "前厅白班员工",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:day_shift_staff_front_hall:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-2842d8c8e99c85ed",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "night_sanitation_office",
+      "field": "first_seen",
+      "value": "夜间环卫处",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:night_sanitation_office:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-dd50aec9754e7686",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "temporary_storage_warehouse_3",
+      "field": "first_seen",
+      "value": "暂存仓三号",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:temporary_storage_warehouse_3:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-1b8c2d18ea3aeeb8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "sealed_boxes_ch004",
+      "field": "first_seen",
+      "value": "三只封存箱",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:sealed_boxes_ch004:4"
+      ],
+      "updated_at": "2026-06-04T10:12:40"
+    },
+    {
+      "id": "mem-character_state-d4c0b70445812766",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_sealed_box_yh0713",
+      "field": "first_seen",
+      "value": "第三只封存箱",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:third_sealed_box_yh0713:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-character_state-2f3fc94d556224f8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "paper_work_order_yg0_071",
+      "field": "first_seen",
+      "value": "YG-0尾号071旧纸质工单",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:paper_work_order_yg0_071:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-character_state-7eac4448860859af",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xiaoman",
+      "field": "first_seen",
+      "value": "小满",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:xiaoman:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-character_state-08ad3f5d3a12297f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "wugang_night_env_platform",
+      "field": "first_seen",
+      "value": "夜间环境异常处置平台/白班系统",
+      "payload": {
+        "tier": "重要",
+        "type": "组织"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:wugang_night_env_platform:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-character_state-b3ae2e690b6d9253",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "first_seen",
+      "value": "拾荒手",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:shihuangshou:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-character_state-db7d2666f15e13d9",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zheyanshou",
+      "field": "first_seen",
+      "value": "遮眼手",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "entity_new:zheyanshou:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
     }
   ],
   "story_facts": [],
@@ -933,6 +1388,42 @@
         "memory_facts:world_rule:3"
       ],
       "updated_at": "2026-06-04T09:25:44"
+    },
+    {
+      "id": "mem-world_rule-7b076a1d6655efb9",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "昼夜流程割裂/信息遮蔽",
+      "field": "world_rule_revealed",
+      "value": "夜间环卫处白天和夜里不是一个地方：白班窗口不受理夜间异常描述，白班系统会把夜间异常工单简化为低危标签复核或不可见备注。",
+      "payload": {
+        "scope": "夜间环卫处白班窗口、暂存仓与夜间异常处置记录",
+        "rule_text": "夜间环卫处白天和夜里不是一个地方：白班窗口不受理夜间异常描述，白班系统会把夜间异常工单简化为低危标签复核或不可见备注。"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "memory_facts:world_rule:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-world_rule-9b1e96d56ce3f24c",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "白班暂存规则",
+      "field": "world_rule_revealed",
+      "value": "白天暂存只接收低危复核件，不记录夜间异常描述，不得进行二次分类；入库后夜间备注会显示为不可见。",
+      "payload": {
+        "scope": "夜间环卫处暂存仓三号及白天暂存流程",
+        "rule_text": "白天暂存只接收低危复核件，不记录夜间异常描述，不得进行二次分类；入库后夜间备注会显示为不可见。"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "memory_facts:world_rule:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
     }
   ],
   "timeline": [],
@@ -1076,13 +1567,73 @@
         "memory_facts:open_loop:3"
       ],
       "updated_at": "2026-06-04T09:25:44"
+    },
+    {
+      "id": "mem-open_loop-54353785b60b02ce",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "许灯从调度台下找到一张白班系统没有记录、也没有入库记录的旧纸质《夜间环境异常临时处置单》，编号残缺为YG-0-……-071，尾号同样是071。",
+      "field": "status",
+      "value": "许灯从调度台下找到一张白班系统没有记录、也没有入库记录的旧纸质《夜间环境异常临时处置单》，编号残缺为YG-0-……-071，尾号同样是071。",
+      "payload": {
+        "urgency": 85.0,
+        "planted_chapter": 4,
+        "expected_payoff": "后续追查纸质工单来源、YG-0旧编号体系与071尾号关联。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "memory_facts:open_loop:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-open_loop-cbe1ddf33b4ca315",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "旧纸质工单备注写有“目击者：小满”“状态：未遮眼”，该目击者尚未出场，且未遮眼状态触发周拣左眼疼痛。",
+      "field": "status",
+      "value": "旧纸质工单备注写有“目击者：小满”“状态：未遮眼”，该目击者尚未出场，且未遮眼状态触发周拣左眼疼痛。",
+      "payload": {
+        "urgency": 80.0,
+        "planted_chapter": 4,
+        "expected_payoff": "后续寻找小满或解释未遮眼记录与遮眼手规则。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "memory_facts:open_loop:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
+    },
+    {
+      "id": "mem-open_loop-f84286710d95ed35",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "白天系统显示暂存仓昨晚没有入库记录，夜间备注不可见，白班窗口不得受理夜间异常描述，显示夜间发生的事会在天亮后被降格、遮蔽或抹除。",
+      "field": "status",
+      "value": "白天系统显示暂存仓昨晚没有入库记录，夜间备注不可见，白班窗口不得受理夜间异常描述，显示夜间发生的事会在天亮后被降格、遮蔽或抹除。",
+      "payload": {
+        "urgency": 75.0,
+        "planted_chapter": 4,
+        "expected_payoff": "后续揭示夜间环卫处昼夜系统割裂的原因和幕后管理机制。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "memory_facts:open_loop:4"
+      ],
+      "updated_at": "2026-06-04T10:12:41"
     }
   ],
   "reader_promises": [],
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-06-04T09:25:44",
-    "total_items": 60
+    "last_updated": "2026-06-04T10:12:41",
+    "total_items": 91
   }
 }

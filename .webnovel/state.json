@@ -32,9 +32,9 @@
     "cultivation_subtiers": "每级按污染扩散范围、规则强度、可回收性划分低/中/高危"
   },
   "progress": {
-    "current_chapter": 3,
-    "total_words": 12189,
-    "last_updated": "2026-06-04 09:25:44",
+    "current_chapter": 4,
+    "total_words": 16069,
+    "last_updated": "2026-06-04 10:12:40",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -47,7 +47,8 @@
     "chapter_status": {
       "1": "chapter_committed",
       "2": "chapter_committed",
-      "3": "chapter_committed"
+      "3": "chapter_committed",
+      "4": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -71,17 +72,18 @@
     "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
     "identity": {
       "work_id": "YH-0713",
-      "system_status": "YH-0713同时被第三袋旧标签标为处置对象，并在工单App中出现回收完成记录"
+      "system_status": "白班工牌扫描显示人员状态待复核；若亮出夜间记录，可能被白班流程认定为流程异常对象并送入复核",
+      "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
     },
     "task": {
-      "current": "工单YG-1-0203-117：三袋异常生活垃圾已完成临时封存，封存完成度100%；处置人员字段变为待复核，并新增YH-0713回收完成记录"
+      "current": "三只封存箱已带回夜间环卫处并以低危复核件名义入暂存仓三号；YH-0713回收完成记录仍存在"
     },
     "ability_usage": {
       "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
     },
     "physical_condition": {
-      "left_eye": "遮眼手撤回一半后刺痛仍未消失，像有看不见的砂",
-      "right_hand": "强行复核第三袋时掌心YH-0713烫如火铁，拾荒手受损时右手猛抽"
+      "left_eye": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧",
+      "right_hand": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起"
     }
   },
   "relationships": {},
@@ -99,11 +101,11 @@
   "review_checkpoints": [],
   "chapter_meta": {},
   "strand_tracker": {
-    "last_quest_chapter": 3,
+    "last_quest_chapter": 4,
     "last_fire_chapter": 0,
     "last_constellation_chapter": 0,
     "current_dominant": "quest",
-    "chapters_since_switch": 2,
+    "chapters_since_switch": 3,
     "history": [
       {
         "chapter": 2,
@@ -111,6 +113,10 @@
       },
       {
         "chapter": 3,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 4,
         "dominant": "quest"
       }
     ]
@@ -120,20 +126,21 @@
       "occupation": "雾港市夜间环卫异常处置人员；夜间环卫服务外包三队",
       "identity": {
         "work_id": "YH-0713",
-        "system_status": "YH-0713同时被第三袋旧标签标为处置对象，并在工单App中出现回收完成记录"
+        "system_status": "白班工牌扫描显示人员状态待复核；若亮出夜间记录，可能被白班流程认定为流程异常对象并送入复核",
+        "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
       },
       "location": {
         "current": "老港区白鸥街17号后巷临时投放点"
       },
       "task": {
-        "current": "工单YG-1-0203-117：三袋异常生活垃圾已完成临时封存，封存完成度100%；处置人员字段变为待复核，并新增YH-0713回收完成记录"
+        "current": "三只封存箱已带回夜间环卫处并以低危复核件名义入暂存仓三号；YH-0713回收完成记录仍存在"
       },
       "ability_usage": {
         "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
       },
       "physical_condition": {
-        "left_eye": "遮眼手撤回一半后刺痛仍未消失，像有看不见的砂",
-        "right_hand": "强行复核第三袋时掌心YH-0713烫如火铁，拾荒手受损时右手猛抽"
+        "left_eye": "遮眼手撤回后左眼仍像进灰，看到旧纸质工单“状态：未遮眼”时疼痛加剧",
+        "right_hand": "拾荒手缺失半截食指的疼痛留在周拣掌心，并与手套下YH-0713热意搅在一起"
       }
     },
     "breathing_garbage_bags_ch001": {
@@ -157,14 +164,44 @@
     },
     "internal_seal_yh_wb3_071": {
       "trace": {
-        "clue_status": "格式确认属外包三队临时封存编号；071尾号疑似去年旧码头片区一批临封件，但记录可能已不在"
+        "clue_status": "格式确认属外包三队临时封存编号；071尾号疑似去年旧码头片区一批临封件，但记录可能已不在",
+        "current_location": "随第二只封存箱入暂存仓三号，箱内仍有封条刮擦箱壁的声音"
       }
     },
     "shihuangshou": {
-      "condition": "强行复核第三袋后少掉半截食指，只剩四根半手指"
+      "condition": {
+        "aftereffect": "少掉的半截食指没有回到身体里，疼痛持续反馈到周拣右掌"
+      }
     },
     "zheyanshou": {
-      "usage_state": "二号袋封存后撤回一半；老陈对异常细节记忆被模糊"
+      "usage_state": "二号袋封存后撤回一半；老陈对异常细节记忆被模糊",
+      "aftereffect": "遮眼手已撤回，但周拣左眼持续异物感；旧工单“未遮眼”记录疑似与其能力规则相关"
+    },
+    "wugang_night_env_platform": {
+      "records": {
+        "YG-1-0203-117": {
+          "day_shift_view": "白班端只显示生活垃圾标签复核、风险低、建议退回原投放点补贴分类"
+        }
+      }
+    },
+    "night_sanitation_office": {
+      "day_night_rule": "白天前厅执行普通窗口流程，不受理夜间异常描述，夜间记录会被简化或设为不可见备注"
+    },
+    "sealed_boxes_ch004": {
+      "storage": {
+        "status": "三只封存箱以低危复核件名义入暂存仓三号，夜间备注不可见，复核时间待定"
+      }
+    },
+    "third_sealed_box_yh0713": {
+      "anomaly": {
+        "behavior": "在前厅说“回收完成”，在暂存仓贴近许灯时用周拣声音叫出“许灯”，模仿或识别能力增强"
+      }
+    },
+    "paper_work_order_yg0_071": {
+      "status": "许灯从昨晚调度台下面发现的旧纸质《夜间环境异常临时处置单》；编号残缺为YG-0-……-071，目击者小满，状态未遮眼；白天系统无此单"
+    },
+    "xiaoman": {
+      "clue_status": "旧纸质工单上的目击者，状态标注为未遮眼，尚未正面出场"
     }
   }
 }
