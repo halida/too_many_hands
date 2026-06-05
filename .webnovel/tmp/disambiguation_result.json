@@ -2,87 +2,98 @@
   "pending": [],
   "accepted": [
     {
-      "mention": "周拣 / YH-0713",
+      "mention": "周拣 / YH-0713 / 执行人员",
       "entity_id": "zhoujian",
       "entity_type": "角色",
       "confidence": 0.99,
-      "basis": "本章主视角人物，汇总证据、提交异常报告，并接受第三中转站旧系统核验临时工单。"
+      "basis": "本章主视角人物，按临时工单单人抵达第三中转站并应对旧系统核验。"
     },
     {
       "mention": "许灯",
       "entity_id": "xudeng",
       "entity_type": "角色",
-      "confidence": 0.98,
-      "basis": "本章与周拣共同整理报告、跑字段、查询权限，并被罗闻批复切出现场调度。"
+      "confidence": 0.97,
+      "basis": "本章虽未直接出场对话，但明确其账号被罗闻批复切出工单备注权限，承接第10章关系状态。"
     },
     {
-      "mention": "第三中转站旧系统 / 旧转运系统 / 旧系统",
-      "entity_id": "third_transfer_station_old_system",
-      "entity_type": "地点",
-      "confidence": 0.94,
-      "basis": "本章报告对象、旧回执来源和临时工单名称均指向该旧系统，延续第9章源头线索。"
-    },
-    {
-      "mention": "罗闻 / 副主任",
+      "mention": "罗闻",
       "entity_id": "luowen",
       "entity_type": "角色",
       "confidence": 0.96,
-      "basis": "内部批复发送人明确为罗闻，且权限要求副主任及以上，与大纲关键人物一致。"
+      "basis": "本章老梁直接问是否罗闻叫周拣来，且许灯权限切断来自罗闻上一章批复。"
     },
     {
-      "mention": "拾荒手 / 右手 / 袋口黑斑",
-      "entity_id": "shihuangshou",
-      "entity_type": "物品",
-      "confidence": 0.93,
-      "basis": "周拣右手掌心袋口黑斑在提交报告、旧系统回执和临时工单出现时产生收紧、张开、对准屏幕等反应。"
+      "mention": "老梁",
+      "entity_id": "laoliang",
+      "entity_type": "角色",
+      "confidence": 0.95,
+      "basis": "门岗窗口胸牌明确写老梁，作为第三中转站门岗/老员工首次出场并持续引导周拣。"
     },
     {
-      "mention": "夜间环卫处异常工单系统 / 夜间工单App",
+      "mention": "第三中转站 / 雾港市第三垃圾转运中转站",
+      "entity_id": "third_transfer_station",
+      "entity_type": "地点",
+      "confidence": 0.78,
+      "basis": "本章主要现场地点；与旧系统关联紧密但具体指向站点实体，置信度中等采用并预警。"
+    },
+    {
+      "mention": "第三中转站旧系统 / 旧系统",
+      "entity_id": "third_transfer_station_old_system",
+      "entity_type": "地点",
+      "confidence": 0.91,
+      "basis": "工单名称、核验对象、新旧规则冲突和旧转运流程均延续该系统线索。"
+    },
+    {
+      "mention": "夜间工单App / 工单App",
       "entity_id": "night_work_order_system",
       "entity_type": "物品",
+      "confidence": 0.9,
+      "basis": "本章App持续发送定位、入站登记、路线偏离和移动待转运物指令。"
+    },
+    {
+      "mention": "拾荒手 / 右手 / 袋口黑斑 / 敲门手",
+      "entity_id": "shihuangshou",
+      "entity_type": "物品",
+      "confidence": 0.86,
+      "basis": "右手袋口黑斑与箱内敲击同步张开；文中也写敲门手在袖口里动，因本章现象主要体现于右手袋口，合并记录并预警。"
+    },
+    {
+      "mention": "待转运物-临时核验-0713 / 灰色转运箱",
+      "entity_id": "transfer_box_yh0713_ch011",
+      "entity_type": "物品",
+      "confidence": 0.76,
+      "basis": "箱体编号清晰，但其与周拣/YH-0713右手/旧回执对象的真实归属尚未揭示，作为新物品实体采用并预警。"
+    },
+    {
+      "mention": "停在十三点五十八的腕表",
+      "entity_id": "stopped_watch_1358",
+      "entity_type": "物品",
       "confidence": 0.88,
-      "basis": "报告受理系统与临时工单生成载体均为夜间环卫处工单系统/App，是本章关键流程实体。"
-    },
-    {
-      "mention": "夜间环卫处三楼档案室 / 档案室",
-      "entity_id": "night_sanitation_archive_room",
-      "entity_type": "地点",
-      "confidence": 0.9,
-      "basis": "本章主要场景，周拣与许灯在此汇总证据、提交报告并接收旧系统与罗闻批复。"
-    },
-    {
-      "mention": "第三中转站旧系统样本 / 隔离盒",
-      "entity_id": "third_transfer_station_old_system_sample_ch009",
-      "entity_type": "物品",
-      "confidence": 0.9,
-      "basis": "第9章形成的隔离盒样本在本章作为核心证据提交，并被第七条禁止携带未登记封存物离处针对。"
-    },
-    {
-      "mention": "YH-0713-EX-010异常报告 / 异常报告",
-      "entity_id": "abnormal_report_yh0713_ex010",
-      "entity_type": "物品",
-      "confidence": 0.92,
-      "basis": "本章新生成的报告编号明确为YH-0713-EX-010，并触发旧系统回执和罗闻批复。"
-    },
-    {
-      "mention": "旧转运系统回执 / TR-OLD-0713-000",
-      "entity_id": "old_transfer_receipt_tr_old_0713_000",
-      "entity_type": "物品",
-      "confidence": 0.93,
-      "basis": "灰色窗口明确显示回执编号TR-OLD-0713-000、接收时间七年前、对象待转运物YH-0713。"
-    },
-    {
-      "mention": "第三中转站旧系统核验临时工单",
-      "entity_id": "temporary_work_order_third_transfer_station_check_ch010",
-      "entity_type": "物品",
-      "confidence": 0.91,
-      "basis": "夜间工单App章末生成并由周拣接受，执行人员周拣、调度支持无、明日九点前抵达第三中转站。"
+      "basis": "周拣出发携带的关键证物，延续前章证据链。"
     }
   ],
   "warnings": [
     {
+      "mention": "第三中转站",
+      "chosen_id": "third_transfer_station",
+      "confidence": 0.78,
+      "reason": "第三中转站既是现场地点，也是旧系统核验对象语义的一部分；本章按地点实体新增/更新，系统规则仍归 third_transfer_station_old_system。"
+    },
+    {
+      "mention": "待转运物-临时核验-0713",
+      "chosen_id": "transfer_box_yh0713_ch011",
+      "confidence": 0.76,
+      "reason": "文本明确为灰色转运箱编号，不直接等同周拣本人或右手，但与YH-0713归属漏洞高度相关。"
+    },
+    {
+      "mention": "敲门手",
+      "chosen_id": "shihuangshou",
+      "confidence": 0.86,
+      "reason": "句中写敲门手在袖口里动，但状态变化主要落在右手袋口黑斑；若后续敲门手作为独立能力增强，应拆分到 qiaomenshou。"
+    },
+    {
       "code": "index_unavailable",
-      "message": "索引脚本运行失败：python命令不存在，python3环境缺少pydantic；本章消歧依据state、上一章摘要、大纲与正文上下文完成。"
+      "message": "索引脚本运行失败：python命令不存在，python3环境缺少pydantic；本章消歧依据state、上一章摘要与正文上下文完成。"
     }
   ]
 }

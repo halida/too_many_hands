@@ -1,0 +1,164 @@
+[
+  {
+    "event_id": "evt-ch011-001",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "location.current",
+      "old": "夜间环卫处三楼档案室",
+      "new": "雾港市第三垃圾转运中转站",
+      "evidence": "周拣于八点五十七抵达雾港西郊旧货运路口，站在第三中转站铁门前并完成定位确认。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-002",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "inventory.evidence.current_carried",
+      "old": "第三中转站旧系统样本隔离盒、复印件、照片、停在十三点五十八的腕表等证据集中在档案室",
+      "new": "登记过的证物装进工作包，未登记完的留在档案室保险柜；铅灰色隔离盒不能带走，随身仅带复印件、照片和停在十三点五十八的腕表",
+      "evidence": "第25-34行周拣把证物分成两份，隔离盒不能带走。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-003",
+    "chapter": 11,
+    "event_type": "relationship_changed",
+    "subject": "laoliang",
+    "payload": {
+      "to_entity": "zhoujian",
+      "relationship_type": "现场引导与规则警示",
+      "old": null,
+      "new": "老梁作为第三中转站门岗首次接触周拣，识别罗闻与周拣右手风险，提示别信新规则并教他避开登记陷阱",
+      "evidence": "老梁问是否罗闻叫他来，提醒新贴规则别急着信，并指导登记簿与待核验写法。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-004",
+    "chapter": 11,
+    "event_type": "world_rule_revealed",
+    "subject": "third_transfer_station_old_system",
+    "payload": {
+      "rule_content": "第三中转站现场新规则可能是伪装或诱导，旧线与旧墙字仍会对新物压占、待转运物移动和称重流程产生约束；正确做法不是盲信新规，也不是简单反着做，而是辨认新旧规则冲突。",
+      "rule_category": "第三中转站新旧规则冲突",
+      "scope": "入站登记、黄色安全线、黑色旧线、转运车间、复核称重台"
+    }
+  },
+  {
+    "event_id": "evt-ch011-005",
+    "chapter": 11,
+    "event_type": "world_rule_revealed",
+    "subject": "third_transfer_station_old_system",
+    "payload": {
+      "rule_content": "第三中转站登记簿的是否为待转运物栏不能勾否，勾是会被称重，留空会被补录；写待核验可绕过自动判定并完成入站登记。",
+      "rule_category": "旧系统登记漏洞",
+      "scope": "来访人员登记、待转运物身份判定、复核称重流程"
+    }
+  },
+  {
+    "event_id": "evt-ch011-006",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "task.current",
+      "old": "已提交YH-0713-EX-010异常报告并接受第三中转站旧系统核验临时工单；明日09:00前需单人抵达第三中转站，调度支持为无",
+      "new": "已单人抵达第三中转站并完成入站登记；在老梁提示下进入转运车间，发现编号待转运物-临时核验-0713的灰色转运箱与新旧规则冲突，正面临是否移动箱子的危险选择",
+      "evidence": "App确认抵达、入站登记完成，并在车间要求移动待转运物YH-0713至复核称重台。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-007",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "physical_condition.right_hand",
+      "old": "右手袋口黑斑在提交报告进度条卡住时被从手套内拽动；旧系统显示等待接收YH-0713后袋口张开一点，并正对屏幕，像认得临时工单",
+      "new": "周拣换新右手手套后，掌心袋口黑斑仍顶开皮革细缝；靠近0713待转运箱与称重流程时右手抽动，箱内敲击响起后袋口黑斑张开，袖口里的敲门手也产生响应",
+      "evidence": "第35-39行袋口顶开手套，第397-407行右手靠称重台会被以为带货，第533-536行袋口张开。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-008",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "third_transfer_station_old_system",
+    "payload": {
+      "field": "known_clues",
+      "old": "旧系统废弃七年却能接收YH-0713-EX-010报告并返回TR-OLD-0713-000回执；回执显示七年前已接收待转运物YH-0713，处理意见为路线正确、暂缓归还，并要求现行系统查询时维持废弃状态；章末状态为等待接收YH-0713且路线分配完成",
+      "new": "第三中转站现场以临时核验点形式运转，新规则禁止询问七年前转运记录并要求移动待转运物，但旧墙字显示禁止移动待转运物；编号待转运物-临时核验-0713的灰色转运箱会从看见周拣开始触发十分钟规则",
+      "evidence": "新规则第5条禁止询问七年前转运记录，车间旧墙字写禁止移动待转运物，老梁称十分钟从箱子看见周拣开始。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-009",
+    "chapter": 11,
+    "event_type": "artifact_obtained",
+    "subject": "zhoujian",
+    "payload": {
+      "artifact_id": "stopped_watch_1358",
+      "name": "停在十三点五十八的腕表",
+      "owner": "zhoujian",
+      "description": "周拣不能携带铅灰色隔离盒前往第三中转站，只随身带走复印件、照片和这块停在十三点五十八的腕表。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-010",
+    "chapter": 11,
+    "event_type": "open_loop_closed",
+    "subject": "zhoujian",
+    "payload": {
+      "content": "第10章周拣将以无调度支持身份进入等待接收YH-0713的第三中转站，本章兑现为他单人抵达并被工单App确认进入旧系统核验现场。",
+      "closed_loop": "ch010-open-loop-third-transfer-station-entry",
+      "payoff_chapter": 11,
+      "evidence": "工单App显示执行人员已抵达，注意本工单不提供调度接入。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-011",
+    "chapter": 11,
+    "event_type": "open_loop_created",
+    "subject": "laoliang",
+    "payload": {
+      "content": "老梁熟悉罗闻、旧线和第三中转站陷阱，却回避说明旧线会怎样，只说知道的人都被转走了。",
+      "loop_type": "人物秘密/旧站往事",
+      "unanswered_question": "老梁到底经历过七年前第三中转站事件的什么，他为何能在新旧规则之间保护周拣？",
+      "urgency": 75,
+      "planted_chapter": 11,
+      "expected_payoff": "后续通过老梁身份、瘸腿来源与七年前转运记录揭示第三中转站旧系统真相。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-012",
+    "chapter": 11,
+    "event_type": "open_loop_created",
+    "subject": "transfer_box_yh0713_ch011",
+    "payload": {
+      "content": "编号待转运物-临时核验-0713的灰色转运箱自动开锁并从箱内敲门，App要求周拣移动它，但旧墙字明确禁止移动待转运物。",
+      "loop_type": "现场危机/规则冲突",
+      "unanswered_question": "0713转运箱里敲门的东西是谁，周拣若移动或不移动箱子会触发哪一套规则？",
+      "urgency": 100,
+      "planted_chapter": 11,
+      "loop_deadline": "十分钟规则倒计时结束前",
+      "expected_payoff": "下一章需解决是否移动箱子、如何绕过称重台与YH-0713归属判定。"
+    }
+  },
+  {
+    "event_id": "evt-ch011-013",
+    "chapter": 11,
+    "event_type": "open_loop_created",
+    "subject": "third_transfer_station_old_system",
+    "payload": {
+      "content": "第三中转站新规则第5条写着归属为YH编号者优先转运，且现场禁止询问七年前转运记录。",
+      "loop_type": "制度黑箱/旧案禁问",
+      "unanswered_question": "七年前的YH-0713转运记录为何被禁止询问，所谓归属为YH编号者优先转运是否会把周拣本人送上称重台？",
+      "urgency": 90,
+      "planted_chapter": 11,
+      "expected_payoff": "后续核验复核称重台与七年前转运记录时揭示。"
+    }
+  }
+]

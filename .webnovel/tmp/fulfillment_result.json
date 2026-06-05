@@ -1,66 +1,66 @@
 {
   "planned_nodes": [
     {
-      "node_id": "ch010-node-01",
-      "description": "承接第9章锁定第三中转站旧系统，周拣与许灯在夜间环卫处档案室汇总旧封存条、黑袋夜市入场券、右手预估单、临时降污建议、停表和隔离盒等证据。",
+      "node_id": "ch011-node-01",
+      "description": "承接第10章临时工单，周拣在无调度支持状态下按时前往第三中转站，并确认许灯已被切出工单备注权限。",
       "status": "covered",
-      "evidence_lines": [3, 45]
+      "evidence_lines": [3, 23, 41, 72]
     },
     {
-      "node_id": "ch010-node-02",
-      "description": "周拣决定提交异常报告，并将报告对象写为第三中转站旧系统，承担封存间违规和自身被查风险。",
+      "node_id": "ch011-node-02",
+      "description": "周拣出发前整理证物：登记过的带走，未登记完的留保险柜，铅灰色隔离盒不能带走，只带复印件、照片和停在十三点五十八的腕表。",
       "status": "covered",
-      "evidence_lines": [47, 107]
+      "evidence_lines": [25, 35]
     },
     {
-      "node_id": "ch010-node-03",
-      "description": "异常报告提交后，旧转运系统返回七年前的回执，显示接收单位为第三中转站、对象为待转运物YH-0713、处理意见为路线正确暂缓归还。",
+      "node_id": "ch011-node-03",
+      "description": "第三中转站现场出现新旧规则冲突：黄色安全线、新规则牌、禁止询问七年前转运记录、现场禁止上传影像，老梁提醒别信墙上的新规则。",
       "status": "covered",
-      "evidence_lines": [189, 253]
+      "evidence_lines": [45, 57, 125, 171]
     },
     {
-      "node_id": "ch010-node-04",
-      "description": "周拣和许灯查询旧系统状态，发现系统废弃七年且废弃签名需副主任及以上权限，周拣将权限指向罗闻。",
+      "node_id": "ch011-node-04",
+      "description": "周拣在老梁提示下破解入站登记陷阱，没有跨黄线也没有勾选是否为待转运物，而是在最后一栏写下待核验，完成入站登记。",
       "status": "covered",
-      "evidence_lines": [271, 299]
+      "evidence_lines": [187, 311]
     },
     {
-      "node_id": "ch010-node-05",
-      "description": "罗闻批复将第三中转站旧系统核验纳入夜间临时工单，指定周拣明日九点单人执行，许灯不得随行或调用现场权限。",
+      "node_id": "ch011-node-05",
+      "description": "老梁带周拣进入站内，揭示不能盲信新规也不能反着做；中转站内黄线、黑线、空磅、旧转运轨和错乱时钟共同构成现场规则压力。",
       "status": "covered",
-      "evidence_lines": [321, 345]
+      "evidence_lines": [321, 379]
     },
     {
-      "node_id": "ch010-node-06",
-      "description": "周拣接受第三中转站旧系统核验临时工单，旧窗口随即分配路线，并明确要求不要带调度员。",
+      "node_id": "ch011-node-06",
+      "description": "周拣发现编号0713的待转运箱，App要求移动到复核称重台；他通过旧墙字发现旧规则禁止移动待转运物，章末箱内敲击与右手袋口黑斑同时响应。",
       "status": "covered",
-      "evidence_lines": [427, 461]
+      "evidence_lines": [381, 554]
     }
   ],
   "covered_nodes": [
-    "ch010-node-01",
-    "ch010-node-02",
-    "ch010-node-03",
-    "ch010-node-04",
-    "ch010-node-05",
-    "ch010-node-06"
+    "ch011-node-01",
+    "ch011-node-02",
+    "ch011-node-03",
+    "ch011-node-04",
+    "ch011-node-05",
+    "ch011-node-06"
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "node_id": "ch010-extra-01",
-      "description": "旧系统不仅回执七年前数据，还能实时归档档案室语音，证明废弃系统仍具备监听与记录能力。",
-      "evidence_lines": [255, 266]
+      "node_id": "ch011-extra-01",
+      "description": "老梁知道罗闻，并称工单叫周拣来比罗闻还麻烦，暗示他熟悉旧系统与上级流程的危险。",
+      "evidence_lines": [101, 112]
     },
     {
-      "node_id": "ch010-extra-02",
-      "description": "许灯说明断线处理流程：不追线、不补派，超过四小时执行人员转入待复核，强化周拣单人执行的风险。",
-      "evidence_lines": [383, 404]
+      "node_id": "ch011-extra-02",
+      "description": "登记簿压住旧黑线，黑线从水泥中渗出，老梁称旧线不欢迎新东西压着，知道的人都被转走了。",
+      "evidence_lines": [241, 267]
     },
     {
-      "node_id": "ch010-extra-03",
-      "description": "周拣右手袋口黑斑在旧系统等待接收YH-0713时张开并对准屏幕，像认得旧系统工单。",
-      "evidence_lines": [405, 449]
+      "node_id": "ch011-extra-03",
+      "description": "App上的09:17被周拣判断不是倒计时也不是当前时间，而是箱子第一次看见他的时间，十分钟规则从箱子看见他开始计算。",
+      "evidence_lines": [425, 451]
     }
   ]
 }

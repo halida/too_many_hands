@@ -3,7 +3,7 @@
     "schema_version": "story-system/v1",
     "contract_type": "MASTER_SETTING",
     "generator_version": "phase1",
-    "query": "周拣把前两案线索汇总到第三中转站。"
+    "query": "周拣进入第三中转站调查旧系统。"
   },
   "route": {
     "primary_genre": "规则动物园",
@@ -148,6 +148,16 @@
       "reason": "keyword_or_alias_match"
     },
     {
+      "table": "命名规则",
+      "id": "NR-039",
+      "summary": "祈使句章名天然带压迫和规则感，适合危险临界点、禁令触发点和认知翻面章节。",
+      "reasoning_rule": "悬疑",
+      "priority_rank": 999,
+      "chapter_keyword_score": 1,
+      "combined_rank_score": 0.6,
+      "inject_target": "CHAPTER_BRIEF.writing_guidance"
+    },
+    {
       "table": "写作技法",
       "id": "WT-071",
       "summary": "规则文本的恐怖感来自它把荒谬危险写得像普通管理要求。",
@@ -193,16 +203,6 @@
       "summary": "规则公告场景的重点不是恐怖辞藻，而是让人知道照做才能活。",
       "reasoning_rule": "悬疑",
       "priority_rank": 0,
-      "chapter_keyword_score": 0,
-      "combined_rank_score": 0.0,
-      "inject_target": "CHAPTER_BRIEF.writing_guidance"
-    },
-    {
-      "table": "命名规则",
-      "id": "NR-021",
-      "summary": "地理与阶级型卷名能快速告诉读者这一卷主角进入了哪片新世界、面对哪种新规则。",
-      "reasoning_rule": "悬疑",
-      "priority_rank": 999,
       "chapter_keyword_score": 0,
       "combined_rank_score": 0.0,
       "inject_target": "CHAPTER_BRIEF.writing_guidance"

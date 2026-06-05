@@ -1,0 +1,872 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 11,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_011.json",
+    "review": "chapter_011.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      {
+        "node_id": "ch011-node-01",
+        "description": "承接第10章临时工单，周拣在无调度支持状态下按时前往第三中转站，并确认许灯已被切出工单备注权限。",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          23,
+          41,
+          72
+        ]
+      },
+      {
+        "node_id": "ch011-node-02",
+        "description": "周拣出发前整理证物：登记过的带走，未登记完的留保险柜，铅灰色隔离盒不能带走，只带复印件、照片和停在十三点五十八的腕表。",
+        "status": "covered",
+        "evidence_lines": [
+          25,
+          35
+        ]
+      },
+      {
+        "node_id": "ch011-node-03",
+        "description": "第三中转站现场出现新旧规则冲突：黄色安全线、新规则牌、禁止询问七年前转运记录、现场禁止上传影像，老梁提醒别信墙上的新规则。",
+        "status": "covered",
+        "evidence_lines": [
+          45,
+          57,
+          125,
+          171
+        ]
+      },
+      {
+        "node_id": "ch011-node-04",
+        "description": "周拣在老梁提示下破解入站登记陷阱，没有跨黄线也没有勾选是否为待转运物，而是在最后一栏写下待核验，完成入站登记。",
+        "status": "covered",
+        "evidence_lines": [
+          187,
+          311
+        ]
+      },
+      {
+        "node_id": "ch011-node-05",
+        "description": "老梁带周拣进入站内，揭示不能盲信新规也不能反着做；中转站内黄线、黑线、空磅、旧转运轨和错乱时钟共同构成现场规则压力。",
+        "status": "covered",
+        "evidence_lines": [
+          321,
+          379
+        ]
+      },
+      {
+        "node_id": "ch011-node-06",
+        "description": "周拣发现编号0713的待转运箱，App要求移动到复核称重台；他通过旧墙字发现旧规则禁止移动待转运物，章末箱内敲击与右手袋口黑斑同时响应。",
+        "status": "covered",
+        "evidence_lines": [
+          381,
+          554
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch011-node-01",
+      "ch011-node-02",
+      "ch011-node-03",
+      "ch011-node-04",
+      "ch011-node-05",
+      "ch011-node-06"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch011-extra-01",
+        "description": "老梁知道罗闻，并称工单叫周拣来比罗闻还麻烦，暗示他熟悉旧系统与上级流程的危险。",
+        "evidence_lines": [
+          101,
+          112
+        ]
+      },
+      {
+        "node_id": "ch011-extra-02",
+        "description": "登记簿压住旧黑线，黑线从水泥中渗出，老梁称旧线不欢迎新东西压着，知道的人都被转走了。",
+        "evidence_lines": [
+          241,
+          267
+        ]
+      },
+      {
+        "node_id": "ch011-extra-03",
+        "description": "App上的09:17被周拣判断不是倒计时也不是当前时间，而是箱子第一次看见他的时间，十分钟规则从箱子看见他开始计算。",
+        "evidence_lines": [
+          425,
+          451
+        ]
+      }
+    ]
+  },
+  "review_result": {
+    "blocking_count": 0,
+    "chapter": 11,
+    "issues": [],
+    "issues_count": 0,
+    "has_blocking": false,
+    "summary": "0个问题：0个阻断，0个高优"
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      {
+        "node_id": "ch011-node-01",
+        "description": "承接第10章临时工单，周拣在无调度支持状态下按时前往第三中转站，并确认许灯已被切出工单备注权限。",
+        "status": "covered",
+        "evidence_lines": [
+          3,
+          23,
+          41,
+          72
+        ]
+      },
+      {
+        "node_id": "ch011-node-02",
+        "description": "周拣出发前整理证物：登记过的带走，未登记完的留保险柜，铅灰色隔离盒不能带走，只带复印件、照片和停在十三点五十八的腕表。",
+        "status": "covered",
+        "evidence_lines": [
+          25,
+          35
+        ]
+      },
+      {
+        "node_id": "ch011-node-03",
+        "description": "第三中转站现场出现新旧规则冲突：黄色安全线、新规则牌、禁止询问七年前转运记录、现场禁止上传影像，老梁提醒别信墙上的新规则。",
+        "status": "covered",
+        "evidence_lines": [
+          45,
+          57,
+          125,
+          171
+        ]
+      },
+      {
+        "node_id": "ch011-node-04",
+        "description": "周拣在老梁提示下破解入站登记陷阱，没有跨黄线也没有勾选是否为待转运物，而是在最后一栏写下待核验，完成入站登记。",
+        "status": "covered",
+        "evidence_lines": [
+          187,
+          311
+        ]
+      },
+      {
+        "node_id": "ch011-node-05",
+        "description": "老梁带周拣进入站内，揭示不能盲信新规也不能反着做；中转站内黄线、黑线、空磅、旧转运轨和错乱时钟共同构成现场规则压力。",
+        "status": "covered",
+        "evidence_lines": [
+          321,
+          379
+        ]
+      },
+      {
+        "node_id": "ch011-node-06",
+        "description": "周拣发现编号0713的待转运箱，App要求移动到复核称重台；他通过旧墙字发现旧规则禁止移动待转运物，章末箱内敲击与右手袋口黑斑同时响应。",
+        "status": "covered",
+        "evidence_lines": [
+          381,
+          554
+        ]
+      }
+    ],
+    "covered_nodes": [
+      "ch011-node-01",
+      "ch011-node-02",
+      "ch011-node-03",
+      "ch011-node-04",
+      "ch011-node-05",
+      "ch011-node-06"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "node_id": "ch011-extra-01",
+        "description": "老梁知道罗闻，并称工单叫周拣来比罗闻还麻烦，暗示他熟悉旧系统与上级流程的危险。",
+        "evidence_lines": [
+          101,
+          112
+        ]
+      },
+      {
+        "node_id": "ch011-extra-02",
+        "description": "登记簿压住旧黑线，黑线从水泥中渗出，老梁称旧线不欢迎新东西压着，知道的人都被转走了。",
+        "evidence_lines": [
+          241,
+          267
+        ]
+      },
+      {
+        "node_id": "ch011-extra-03",
+        "description": "App上的09:17被周拣判断不是倒计时也不是当前时间，而是箱子第一次看见他的时间，十分钟规则从箱子看见他开始计算。",
+        "evidence_lines": [
+          425,
+          451
+        ]
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "pending": [],
+    "accepted": [
+      {
+        "mention": "周拣 / YH-0713 / 执行人员",
+        "entity_id": "zhoujian",
+        "entity_type": "角色",
+        "confidence": 0.99,
+        "basis": "本章主视角人物，按临时工单单人抵达第三中转站并应对旧系统核验。"
+      },
+      {
+        "mention": "许灯",
+        "entity_id": "xudeng",
+        "entity_type": "角色",
+        "confidence": 0.97,
+        "basis": "本章虽未直接出场对话，但明确其账号被罗闻批复切出工单备注权限，承接第10章关系状态。"
+      },
+      {
+        "mention": "罗闻",
+        "entity_id": "luowen",
+        "entity_type": "角色",
+        "confidence": 0.96,
+        "basis": "本章老梁直接问是否罗闻叫周拣来，且许灯权限切断来自罗闻上一章批复。"
+      },
+      {
+        "mention": "老梁",
+        "entity_id": "laoliang",
+        "entity_type": "角色",
+        "confidence": 0.95,
+        "basis": "门岗窗口胸牌明确写老梁，作为第三中转站门岗/老员工首次出场并持续引导周拣。"
+      },
+      {
+        "mention": "第三中转站 / 雾港市第三垃圾转运中转站",
+        "entity_id": "third_transfer_station",
+        "entity_type": "地点",
+        "confidence": 0.78,
+        "basis": "本章主要现场地点；与旧系统关联紧密但具体指向站点实体，置信度中等采用并预警。"
+      },
+      {
+        "mention": "第三中转站旧系统 / 旧系统",
+        "entity_id": "third_transfer_station_old_system",
+        "entity_type": "地点",
+        "confidence": 0.91,
+        "basis": "工单名称、核验对象、新旧规则冲突和旧转运流程均延续该系统线索。"
+      },
+      {
+        "mention": "夜间工单App / 工单App",
+        "entity_id": "night_work_order_system",
+        "entity_type": "物品",
+        "confidence": 0.9,
+        "basis": "本章App持续发送定位、入站登记、路线偏离和移动待转运物指令。"
+      },
+      {
+        "mention": "拾荒手 / 右手 / 袋口黑斑 / 敲门手",
+        "entity_id": "shihuangshou",
+        "entity_type": "物品",
+        "confidence": 0.86,
+        "basis": "右手袋口黑斑与箱内敲击同步张开；文中也写敲门手在袖口里动，因本章现象主要体现于右手袋口，合并记录并预警。"
+      },
+      {
+        "mention": "待转运物-临时核验-0713 / 灰色转运箱",
+        "entity_id": "transfer_box_yh0713_ch011",
+        "entity_type": "物品",
+        "confidence": 0.76,
+        "basis": "箱体编号清晰，但其与周拣/YH-0713右手/旧回执对象的真实归属尚未揭示，作为新物品实体采用并预警。"
+      },
+      {
+        "mention": "停在十三点五十八的腕表",
+        "entity_id": "stopped_watch_1358",
+        "entity_type": "物品",
+        "confidence": 0.88,
+        "basis": "周拣出发携带的关键证物，延续前章证据链。"
+      }
+    ],
+    "warnings": [
+      {
+        "mention": "第三中转站",
+        "chosen_id": "third_transfer_station",
+        "confidence": 0.78,
+        "reason": "第三中转站既是现场地点，也是旧系统核验对象语义的一部分；本章按地点实体新增/更新，系统规则仍归 third_transfer_station_old_system。"
+      },
+      {
+        "mention": "待转运物-临时核验-0713",
+        "chosen_id": "transfer_box_yh0713_ch011",
+        "confidence": 0.76,
+        "reason": "文本明确为灰色转运箱编号，不直接等同周拣本人或右手，但与YH-0713归属漏洞高度相关。"
+      },
+      {
+        "mention": "敲门手",
+        "chosen_id": "shihuangshou",
+        "confidence": 0.86,
+        "reason": "句中写敲门手在袖口里动，但状态变化主要落在右手袋口黑斑；若后续敲门手作为独立能力增强，应拆分到 qiaomenshou。"
+      },
+      {
+        "code": "index_unavailable",
+        "message": "索引脚本运行失败：python命令不存在，python3环境缺少pydantic；本章消歧依据state、上一章摘要与正文上下文完成。"
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "evt-ch011-001",
+      "chapter": 11,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "location.current",
+        "old": "夜间环卫处三楼档案室",
+        "new": "雾港市第三垃圾转运中转站",
+        "evidence": "周拣于八点五十七抵达雾港西郊旧货运路口，站在第三中转站铁门前并完成定位确认。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-002",
+      "chapter": 11,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "inventory.evidence.current_carried",
+        "old": "第三中转站旧系统样本隔离盒、复印件、照片、停在十三点五十八的腕表等证据集中在档案室",
+        "new": "登记过的证物装进工作包，未登记完的留在档案室保险柜；铅灰色隔离盒不能带走，随身仅带复印件、照片和停在十三点五十八的腕表",
+        "evidence": "第25-34行周拣把证物分成两份，隔离盒不能带走。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-003",
+      "chapter": 11,
+      "event_type": "relationship_changed",
+      "subject": "laoliang",
+      "payload": {
+        "to_entity": "zhoujian",
+        "relationship_type": "现场引导与规则警示",
+        "old": null,
+        "new": "老梁作为第三中转站门岗首次接触周拣，识别罗闻与周拣右手风险，提示别信新规则并教他避开登记陷阱",
+        "evidence": "老梁问是否罗闻叫他来，提醒新贴规则别急着信，并指导登记簿与待核验写法。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-004",
+      "chapter": 11,
+      "event_type": "world_rule_revealed",
+      "subject": "third_transfer_station_old_system",
+      "payload": {
+        "rule_content": "第三中转站现场新规则可能是伪装或诱导，旧线与旧墙字仍会对新物压占、待转运物移动和称重流程产生约束；正确做法不是盲信新规，也不是简单反着做，而是辨认新旧规则冲突。",
+        "rule_category": "第三中转站新旧规则冲突",
+        "scope": "入站登记、黄色安全线、黑色旧线、转运车间、复核称重台"
+      }
+    },
+    {
+      "event_id": "evt-ch011-005",
+      "chapter": 11,
+      "event_type": "world_rule_revealed",
+      "subject": "third_transfer_station_old_system",
+      "payload": {
+        "rule_content": "第三中转站登记簿的是否为待转运物栏不能勾否，勾是会被称重，留空会被补录；写待核验可绕过自动判定并完成入站登记。",
+        "rule_category": "旧系统登记漏洞",
+        "scope": "来访人员登记、待转运物身份判定、复核称重流程"
+      }
+    },
+    {
+      "event_id": "evt-ch011-006",
+      "chapter": 11,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "task.current",
+        "old": "已提交YH-0713-EX-010异常报告并接受第三中转站旧系统核验临时工单；明日09:00前需单人抵达第三中转站，调度支持为无",
+        "new": "已单人抵达第三中转站并完成入站登记；在老梁提示下进入转运车间，发现编号待转运物-临时核验-0713的灰色转运箱与新旧规则冲突，正面临是否移动箱子的危险选择",
+        "evidence": "App确认抵达、入站登记完成，并在车间要求移动待转运物YH-0713至复核称重台。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-007",
+      "chapter": 11,
+      "event_type": "character_state_changed",
+      "subject": "zhoujian",
+      "payload": {
+        "field": "physical_condition.right_hand",
+        "old": "右手袋口黑斑在提交报告进度条卡住时被从手套内拽动；旧系统显示等待接收YH-0713后袋口张开一点，并正对屏幕，像认得临时工单",
+        "new": "周拣换新右手手套后，掌心袋口黑斑仍顶开皮革细缝；靠近0713待转运箱与称重流程时右手抽动，箱内敲击响起后袋口黑斑张开，袖口里的敲门手也产生响应",
+        "evidence": "第35-39行袋口顶开手套，第397-407行右手靠称重台会被以为带货，第533-536行袋口张开。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-008",
+      "chapter": 11,
+      "event_type": "character_state_changed",
+      "subject": "third_transfer_station_old_system",
+      "payload": {
+        "field": "known_clues",
+        "old": "旧系统废弃七年却能接收YH-0713-EX-010报告并返回TR-OLD-0713-000回执；回执显示七年前已接收待转运物YH-0713，处理意见为路线正确、暂缓归还，并要求现行系统查询时维持废弃状态；章末状态为等待接收YH-0713且路线分配完成",
+        "new": "第三中转站现场以临时核验点形式运转，新规则禁止询问七年前转运记录并要求移动待转运物，但旧墙字显示禁止移动待转运物；编号待转运物-临时核验-0713的灰色转运箱会从看见周拣开始触发十分钟规则",
+        "evidence": "新规则第5条禁止询问七年前转运记录，车间旧墙字写禁止移动待转运物，老梁称十分钟从箱子看见周拣开始。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-009",
+      "chapter": 11,
+      "event_type": "artifact_obtained",
+      "subject": "zhoujian",
+      "payload": {
+        "artifact_id": "stopped_watch_1358",
+        "name": "停在十三点五十八的腕表",
+        "owner": "zhoujian",
+        "description": "周拣不能携带铅灰色隔离盒前往第三中转站，只随身带走复印件、照片和这块停在十三点五十八的腕表。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-010",
+      "chapter": 11,
+      "event_type": "open_loop_closed",
+      "subject": "zhoujian",
+      "payload": {
+        "content": "第10章周拣将以无调度支持身份进入等待接收YH-0713的第三中转站，本章兑现为他单人抵达并被工单App确认进入旧系统核验现场。",
+        "closed_loop": "ch010-open-loop-third-transfer-station-entry",
+        "payoff_chapter": 11,
+        "evidence": "工单App显示执行人员已抵达，注意本工单不提供调度接入。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-011",
+      "chapter": 11,
+      "event_type": "open_loop_created",
+      "subject": "laoliang",
+      "payload": {
+        "content": "老梁熟悉罗闻、旧线和第三中转站陷阱，却回避说明旧线会怎样，只说知道的人都被转走了。",
+        "loop_type": "人物秘密/旧站往事",
+        "unanswered_question": "老梁到底经历过七年前第三中转站事件的什么，他为何能在新旧规则之间保护周拣？",
+        "urgency": 75,
+        "planted_chapter": 11,
+        "expected_payoff": "后续通过老梁身份、瘸腿来源与七年前转运记录揭示第三中转站旧系统真相。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-012",
+      "chapter": 11,
+      "event_type": "open_loop_created",
+      "subject": "transfer_box_yh0713_ch011",
+      "payload": {
+        "content": "编号待转运物-临时核验-0713的灰色转运箱自动开锁并从箱内敲门，App要求周拣移动它，但旧墙字明确禁止移动待转运物。",
+        "loop_type": "现场危机/规则冲突",
+        "unanswered_question": "0713转运箱里敲门的东西是谁，周拣若移动或不移动箱子会触发哪一套规则？",
+        "urgency": 100,
+        "planted_chapter": 11,
+        "loop_deadline": "十分钟规则倒计时结束前",
+        "expected_payoff": "下一章需解决是否移动箱子、如何绕过称重台与YH-0713归属判定。"
+      }
+    },
+    {
+      "event_id": "evt-ch011-013",
+      "chapter": 11,
+      "event_type": "open_loop_created",
+      "subject": "third_transfer_station_old_system",
+      "payload": {
+        "content": "第三中转站新规则第5条写着归属为YH编号者优先转运，且现场禁止询问七年前转运记录。",
+        "loop_type": "制度黑箱/旧案禁问",
+        "unanswered_question": "七年前的YH-0713转运记录为何被禁止询问，所谓归属为YH编号者优先转运是否会把周拣本人送上称重台？",
+        "urgency": 90,
+        "planted_chapter": 11,
+        "expected_payoff": "后续核验复核称重台与七年前转运记录时揭示。"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "zhoujian",
+      "field": "location.current",
+      "old": "夜间环卫处三楼档案室",
+      "new": "雾港市第三垃圾转运中转站"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "inventory.evidence.current_carried",
+      "old": "第三中转站旧系统样本隔离盒、复印件、照片、停在十三点五十八的腕表等证据集中在档案室",
+      "new": "登记过的证物装进工作包，未登记完的留在档案室保险柜；铅灰色隔离盒不能带走，随身仅带复印件、照片和停在十三点五十八的腕表"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "task.current",
+      "old": "已提交YH-0713-EX-010异常报告并接受第三中转站旧系统核验临时工单；明日09:00前需单人抵达第三中转站，调度支持为无",
+      "new": "已单人抵达第三中转站并完成入站登记；在老梁提示下进入转运车间，发现编号待转运物-临时核验-0713的灰色转运箱与新旧规则冲突，正面临是否移动箱子的危险选择"
+    },
+    {
+      "entity_id": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "old": "右手袋口黑斑在提交报告进度条卡住时被从手套内拽动；旧系统显示等待接收YH-0713后袋口张开一点，并正对屏幕，像认得临时工单",
+      "new": "换新右手手套后袋口黑斑仍顶开皮革细缝；靠近0713待转运箱与称重流程时抽动，箱内敲击响起后袋口黑斑张开，袖口里的敲门手也产生响应"
+    },
+    {
+      "entity_id": "xudeng",
+      "field": "work_order_access.third_transfer_station_check",
+      "old": "被罗闻批复切出第三中转站旧系统核验工单：不得随行，不得调用本次工单现场权限，查看详情显示权限不足",
+      "new": "罗闻批复后账号连第三中转站旧系统核验工单备注都看不到，无法给周拣提供现场调度支持"
+    },
+    {
+      "entity_id": "third_transfer_station_old_system",
+      "field": "known_clues",
+      "old": "旧系统废弃七年却能接收YH-0713-EX-010报告并返回TR-OLD-0713-000回执；回执显示七年前已接收待转运物YH-0713，处理意见为路线正确、暂缓归还，并要求现行系统查询时维持废弃状态；章末状态为等待接收YH-0713且路线分配完成",
+      "new": "第三中转站现场以临时核验点形式运转，新规则禁止询问七年前转运记录并要求移动待转运物，但旧墙字显示禁止移动待转运物；编号待转运物-临时核验-0713的灰色转运箱会从看见周拣开始触发十分钟规则"
+    },
+    {
+      "entity_id": "third_transfer_station_old_system",
+      "field": "site_rules.ch011",
+      "old": null,
+      "new": "新规则、黄色安全线和工单App会诱导处置人员进入称重/归属判定；旧黑线与旧墙字仍存在约束，必须等待墙皮露出旧字并避开直接用手撕墙"
+    },
+    {
+      "entity_id": "transfer_box_yh0713_ch011",
+      "field": "status",
+      "old": null,
+      "new": "灰色转运箱新蓝标编号待转运物-临时核验-0713，锁扣自行弹开，箱内有敲门声；App判定目标已发现并要求移动至复核称重台"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "zhoujian",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "核心",
+      "is_protagonist": true,
+      "payload": {
+        "name": "周拣",
+        "aliases": [
+          "YH-0713",
+          "执行人员"
+        ],
+        "description": "雾港市夜间环卫异常处置人员，本章在无调度支持下进入第三中转站旧系统核验现场，依靠老梁提示识别新旧规则陷阱。"
+      }
+    },
+    {
+      "entity_id": "laoliang",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "name": "老梁",
+        "aliases": [
+          "门岗老梁",
+          "第三中转站门岗"
+        ],
+        "description": "第三中转站门岗/老员工，灰蓝工服、腿瘸，熟悉罗闻和站内新旧规则冲突，提醒周拣别急着信新规则并教他避开登记与称重陷阱。"
+      }
+    },
+    {
+      "entity_id": "third_transfer_station",
+      "action": "upsert",
+      "entity_type": "地点",
+      "tier": "重要",
+      "payload": {
+        "name": "雾港市第三垃圾转运中转站",
+        "aliases": [
+          "第三中转站",
+          "第三垃圾转运中转站",
+          "市政异常管理局临时核验点"
+        ],
+        "description": "雾港西郊旧货运路口尽头的垃圾转运中转站，本章作为市政异常管理局临时核验点开放，内部存在黄色安全线、黑色旧线、办公楼、转运车间、复核称重台和错乱时钟。"
+      }
+    },
+    {
+      "entity_id": "transfer_box_yh0713_ch011",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "待转运物-临时核验-0713",
+        "aliases": [
+          "0713转运箱",
+          "灰色转运箱",
+          "待转运物YH-0713"
+        ],
+        "description": "第三中转站转运车间内的新蓝标灰色转运箱，编号为待转运物-临时核验-0713，锁扣会自行弹开并从箱内传出敲门声，触发App要求移动至复核称重台。"
+      }
+    },
+    {
+      "entity_id": "third_transfer_station_old_system",
+      "action": "upsert",
+      "entity_type": "地点",
+      "tier": "重要",
+      "payload": {
+        "name": "第三中转站旧系统",
+        "aliases": [
+          "旧系统",
+          "旧转运系统",
+          "第三中转站旧规则"
+        ],
+        "description": "废弃七年却仍能影响现场的旧转运系统；本章表现为黑色旧线、旧墙字和待转运物规则，与新贴规则和工单App指令发生冲突。"
+      }
+    },
+    {
+      "entity_id": "night_work_order_system",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "夜间环卫处异常工单系统",
+        "aliases": [
+          "夜间工单App",
+          "工单App"
+        ],
+        "description": "本章持续向周拣发送第三中转站核验指令，包括定位确认、禁止调度接入、入站登记、路线偏离和移动待转运物至复核称重台。"
+      }
+    },
+    {
+      "entity_id": "stopped_watch_1358",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "重要",
+      "payload": {
+        "name": "停在十三点五十八的腕表",
+        "aliases": [
+          "十三点五十八腕表",
+          "停表"
+        ],
+        "description": "周拣本章随身带入第三中转站的登记证物之一，与旧系统时间错位线索相关。"
+      }
+    },
+    {
+      "entity_id": "shihuangshou",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "核心",
+      "payload": {
+        "name": "拾荒手",
+        "aliases": [
+          "右手",
+          "袋口黑斑",
+          "YH-0713右手"
+        ],
+        "description": "周拣右手中的拾手污染表现，本章换新手套后仍顶开细缝，在0713转运箱敲击和称重规则逼近时张开并与袖口里的敲门手产生联动。"
+      }
+    },
+    {
+      "entity_id": "xudeng",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "name": "许灯",
+        "description": "夜间环卫处调度员，本章未能支援周拣；罗闻批复后她的账号连第三中转站旧系统核验工单备注都无法查看。"
+      }
+    },
+    {
+      "entity_id": "luowen",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "name": "罗闻",
+        "aliases": [
+          "罗副主任",
+          "副主任"
+        ],
+        "description": "夜间环卫处副主任级人物，本章虽未正面出场，但其批复造成许灯权限被切断，老梁也知道他与周拣工单有关。"
+      }
+    }
+  ],
+  "entities_appeared": [
+    {
+      "id": "zhoujian",
+      "type": "角色",
+      "mentions": [
+        "周拣",
+        "YH-0713",
+        "执行人员"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "xudeng",
+      "type": "角色",
+      "mentions": [
+        "许灯"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "luowen",
+      "type": "角色",
+      "mentions": [
+        "罗闻"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "laoliang",
+      "type": "角色",
+      "mentions": [
+        "老梁"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "third_transfer_station",
+      "type": "地点",
+      "mentions": [
+        "第三中转站",
+        "雾港市第三垃圾转运中转站",
+        "临时核验点"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "id": "third_transfer_station_old_system",
+      "type": "地点",
+      "mentions": [
+        "第三中转站旧系统",
+        "旧系统",
+        "旧墙字",
+        "旧线"
+      ],
+      "confidence": 0.91
+    },
+    {
+      "id": "night_work_order_system",
+      "type": "物品",
+      "mentions": [
+        "工单App",
+        "夜间工单App"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "shihuangshou",
+      "type": "物品",
+      "mentions": [
+        "右手",
+        "袋口黑斑",
+        "敲门手"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "id": "transfer_box_yh0713_ch011",
+      "type": "物品",
+      "mentions": [
+        "待转运物-临时核验-0713",
+        "灰色转运箱",
+        "待转运物YH-0713"
+      ],
+      "confidence": 0.76
+    },
+    {
+      "id": "stopped_watch_1358",
+      "type": "物品",
+      "mentions": [
+        "停在十三点五十八的腕表"
+      ],
+      "confidence": 0.88
+    }
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "start_line": 3,
+      "end_line": 40,
+      "location": "夜间环卫处休息室/档案室",
+      "summary": "周拣只闭眼三小时便准备出发，许灯因罗闻批复无法查看工单备注。他把登记证物装包，未登记证物留保险柜，不能带走铅灰色隔离盒，只带复印件、照片和停表。",
+      "characters": [
+        "zhoujian",
+        "xudeng",
+        "stopped_watch_1358"
+      ]
+    },
+    {
+      "index": 2,
+      "start_line": 41,
+      "end_line": 119,
+      "location": "第三中转站铁门外",
+      "summary": "周拣抵达雾港西郊第三中转站，App确认定位并强调无调度接入。门岗老梁核对工号，看见他右手后问是否罗闻叫来，并让无声铁门打开。",
+      "characters": [
+        "zhoujian",
+        "laoliang",
+        "night_work_order_system",
+        "third_transfer_station"
+      ]
+    },
+    {
+      "index": 3,
+      "start_line": 121,
+      "end_line": 185,
+      "location": "第三中转站门口规则牌",
+      "summary": "门内黄线通向办公楼，黑色旧线通向转运车间，新规则最后一条禁止询问七年前转运记录。周拣拍照被App禁止上传影像，老梁提醒新贴规则都别急着信。",
+      "characters": [
+        "zhoujian",
+        "laoliang",
+        "third_transfer_station_old_system"
+      ]
+    },
+    {
+      "index": 4,
+      "start_line": 187,
+      "end_line": 319,
+      "location": "门岗登记处",
+      "summary": "老梁把登记簿扔进黄线内，周拣用封存夹拖出，发现簿子压着渗出的黑色旧线。登记表询问是否为待转运物，老梁提示不能勾是、否或留空，周拣写下待核验完成入站。",
+      "characters": [
+        "zhoujian",
+        "laoliang",
+        "night_work_order_system",
+        "third_transfer_station_old_system"
+      ]
+    },
+    {
+      "index": 5,
+      "start_line": 321,
+      "end_line": 379,
+      "location": "第三中转站院内",
+      "summary": "周拣跨入门内却避开黄线，App连续提示路线偏离。老梁说明别信新规不等于反着做，并带他绕过空磅、旧转运轨和铁门；站内多只钟显示不同时间。",
+      "characters": [
+        "zhoujian",
+        "laoliang",
+        "night_work_order_system",
+        "third_transfer_station"
+      ]
+    },
+    {
+      "index": 6,
+      "start_line": 381,
+      "end_line": 451,
+      "location": "转运车间门口",
+      "summary": "车间规则要求发现待转运物后移动至复核称重台，且归属为YH编号者优先转运。编号0713灰色转运箱锁扣自开，App显示目标发现；周拣判断09:17是箱子看见他的时间。",
+      "characters": [
+        "zhoujian",
+        "laoliang",
+        "transfer_box_yh0713_ch011",
+        "night_work_order_system"
+      ]
+    },
+    {
+      "index": 7,
+      "start_line": 453,
+      "end_line": 554,
+      "location": "转运车间旧墙前",
+      "summary": "周拣没有按App移动箱子，而是等墙皮自行脱落，看见旧墙字写着禁止移动待转运物。箱内敲击声越来越近，右手袋口黑斑张开，章末他左手已扣住箱把。",
+      "characters": [
+        "zhoujian",
+        "laoliang",
+        "transfer_box_yh0713_ch011",
+        "shihuangshou",
+        "third_transfer_station_old_system"
+      ]
+    }
+  ],
+  "chapter_meta": {},
+  "dominant_strand": "quest",
+  "summary_text": "---\nchapter: 0011\ntime: \"第3天08:15-11:47错位时段\"\nlocation: \"雾港市第三垃圾转运中转站\"\ncharacters: [\"周拣\", \"老梁\", \"许灯\", \"罗闻\"]\nstate_changes: [\"周拣: 档案室→第三中转站\", \"周拣: 单人工单→发现0713待转运箱\", \"右手: 袋口黑斑顶开手套→回应箱内敲击\"]\nhook_type: \"危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n周拣无调度抵达第三中转站，遇见门岗老梁。站内新旧规则冲突，登记簿、黄线和称重台都在诱导他变成待转运物。老梁教他写“待核验”入站；车间里0713箱自开敲门，旧墙字却写着禁止移动。\n## 伏笔\n- [埋设] 老梁熟悉罗闻和旧线，却不说知道的人被转去哪\n- [埋设] 0713转运箱从看见周拣起计算十分钟规则\n- [埋设] 新规则禁止询问七年前转运记录且YH编号优先转运\n## 承接点\n周拣已扣住箱把，必须在新旧规则间决定是否移动0713箱。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}

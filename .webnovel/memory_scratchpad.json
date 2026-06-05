@@ -3091,12 +3091,12 @@
       "payload": {
         "old_value": "夜间环卫处封存间"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "state_change:zhoujian:location.current:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:54"
     },
     {
       "id": "mem-character_state-a07e7ff21a55da91",
@@ -3108,12 +3108,12 @@
       "payload": {
         "old_value": "已验证袋爷给出的临时降污建议半真半假：能降读数但会把封存物商品化；下一步锁定第三中转站旧系统源头"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "state_change:zhoujian:task.current:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:54"
     },
     {
       "id": "mem-character_state-14c15cdd81d24739",
@@ -3125,12 +3125,12 @@
       "payload": {
         "old_value": "右手袋口黑斑持续疼痛，可协助绕过封存间正常门禁权限，并对第三中转站旧系统回执产生感应般的静止聆听反应"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "state_change:zhoujian:physical_condition.right_hand:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:54"
     },
     {
       "id": "mem-character_state-88f26180fe0047d7",
@@ -3176,12 +3176,12 @@
       "payload": {
         "old_value": "错误分类物临时降污建议模板来自旧转运系统，旧系统格式校验通过；回执源为第三中转站旧系统，回执时间七年前，编号中含0713"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "state_change:third_transfer_station_old_system:known_clues:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:54"
     },
     {
       "id": "mem-character_state-eb774cfacbb2ac2a",
@@ -3210,12 +3210,12 @@
       "payload": {
         "old_value": "可作为周拣远程调度支援参与旧系统追查"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "state_change:xudeng:work_order_access.third_transfer_station_check:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:54"
     },
     {
       "id": "mem-character_state-03607568953139d2",
@@ -3262,12 +3262,12 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "entity_new:zhoujian:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:54"
     },
     {
       "id": "mem-character_state-0d4fc45bd5425a2c",
@@ -3280,12 +3280,12 @@
         "tier": "重要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "entity_new:xudeng:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:55"
     },
     {
       "id": "mem-character_state-864db668a8a19735",
@@ -3298,12 +3298,12 @@
         "tier": "重要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "entity_new:luowen:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:55"
     },
     {
       "id": "mem-character_state-8a3351d26b6e5ed1",
@@ -3316,12 +3316,12 @@
         "tier": "重要",
         "type": "地点"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "entity_new:third_transfer_station_old_system:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:54"
     },
     {
       "id": "mem-character_state-73e00858439cc130",
@@ -3352,12 +3352,12 @@
         "tier": "重要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "entity_new:night_work_order_system:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:55"
     },
     {
       "id": "mem-character_state-52dadcd571ba473e",
@@ -3442,12 +3442,328 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 10,
       "evidence": [
         "entity_new:shihuangshou:10"
       ],
-      "updated_at": "2026-06-05T17:11:39"
+      "updated_at": "2026-06-05T18:44:55"
+    },
+    {
+      "id": "mem-character_state-59236f5c00597ba3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "location.current",
+      "value": "雾港市第三垃圾转运中转站",
+      "payload": {
+        "old_value": "夜间环卫处三楼档案室"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:zhoujian:location.current:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-6f8a1c1d4c1b363c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "inventory.evidence.current_carried",
+      "value": "登记过的证物装进工作包，未登记完的留在档案室保险柜；铅灰色隔离盒不能带走，随身仅带复印件、照片和停在十三点五十八的腕表",
+      "payload": {
+        "old_value": "第三中转站旧系统样本隔离盒、复印件、照片、停在十三点五十八的腕表等证据集中在档案室"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:zhoujian:inventory.evidence.current_carried:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-471476bc1da21e16",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "task.current",
+      "value": "已单人抵达第三中转站并完成入站登记；在老梁提示下进入转运车间，发现编号待转运物-临时核验-0713的灰色转运箱与新旧规则冲突，正面临是否移动箱子的危险选择",
+      "payload": {
+        "old_value": "已提交YH-0713-EX-010异常报告并接受第三中转站旧系统核验临时工单；明日09:00前需单人抵达第三中转站，调度支持为无"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:zhoujian:task.current:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-c3aef3be1c290166",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "value": "换新右手手套后袋口黑斑仍顶开皮革细缝；靠近0713待转运箱与称重流程时抽动，箱内敲击响起后袋口黑斑张开，袖口里的敲门手也产生响应",
+      "payload": {
+        "old_value": "右手袋口黑斑在提交报告进度条卡住时被从手套内拽动；旧系统显示等待接收YH-0713后袋口张开一点，并正对屏幕，像认得临时工单"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.right_hand:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-36d2a62f270f4ca2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "work_order_access.third_transfer_station_check",
+      "value": "罗闻批复后账号连第三中转站旧系统核验工单备注都看不到，无法给周拣提供现场调度支持",
+      "payload": {
+        "old_value": "被罗闻批复切出第三中转站旧系统核验工单：不得随行，不得调用本次工单现场权限，查看详情显示权限不足"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:xudeng:work_order_access.third_transfer_station_check:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-e99f42653e3f710a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system",
+      "field": "known_clues",
+      "value": "第三中转站现场以临时核验点形式运转，新规则禁止询问七年前转运记录并要求移动待转运物，但旧墙字显示禁止移动待转运物；编号待转运物-临时核验-0713的灰色转运箱会从看见周拣开始触发十分钟规则",
+      "payload": {
+        "old_value": "旧系统废弃七年却能接收YH-0713-EX-010报告并返回TR-OLD-0713-000回执；回执显示七年前已接收待转运物YH-0713，处理意见为路线正确、暂缓归还，并要求现行系统查询时维持废弃状态；章末状态为等待接收YH-0713且路线分配完成"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:third_transfer_station_old_system:known_clues:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-1bfdb257359ebb78",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system",
+      "field": "site_rules.ch011",
+      "value": "新规则、黄色安全线和工单App会诱导处置人员进入称重/归属判定；旧黑线与旧墙字仍存在约束，必须等待墙皮露出旧字并避开直接用手撕墙",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:third_transfer_station_old_system:site_rules.ch011:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-ac7460fde857a15c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "transfer_box_yh0713_ch011",
+      "field": "status",
+      "value": "灰色转运箱新蓝标编号待转运物-临时核验-0713，锁扣自行弹开，箱内有敲门声；App判定目标已发现并要求移动至复核称重台",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:transfer_box_yh0713_ch011:status:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-fcdf4ba72021caef",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "first_seen",
+      "value": "周拣",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:zhoujian:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-811ccafcf958536b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "laoliang",
+      "field": "first_seen",
+      "value": "老梁",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:laoliang:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-94c0acc26d816db8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station",
+      "field": "first_seen",
+      "value": "雾港市第三垃圾转运中转站",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:third_transfer_station:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-71cfb6fd0399b6d8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "transfer_box_yh0713_ch011",
+      "field": "first_seen",
+      "value": "待转运物-临时核验-0713",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:transfer_box_yh0713_ch011:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-a1c067d5a6bdf65a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system",
+      "field": "first_seen",
+      "value": "第三中转站旧系统",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:third_transfer_station_old_system:11"
+      ],
+      "updated_at": "2026-06-05T18:44:54"
+    },
+    {
+      "id": "mem-character_state-abb7abff0a8802d3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "night_work_order_system",
+      "field": "first_seen",
+      "value": "夜间环卫处异常工单系统",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:night_work_order_system:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
+    },
+    {
+      "id": "mem-character_state-f6f3b3ac839332e1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "stopped_watch_1358",
+      "field": "first_seen",
+      "value": "停在十三点五十八的腕表",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:stopped_watch_1358:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
+    },
+    {
+      "id": "mem-character_state-88a18337a988f7db",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "first_seen",
+      "value": "拾荒手",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:shihuangshou:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
+    },
+    {
+      "id": "mem-character_state-6c36a5aae0033e7d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "first_seen",
+      "value": "许灯",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:xudeng:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
+    },
+    {
+      "id": "mem-character_state-ec8fd96264e4935d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "luowen",
+      "field": "first_seen",
+      "value": "罗闻",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "entity_new:luowen:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
     }
   ],
   "story_facts": [],
@@ -3955,6 +4271,42 @@
         "memory_facts:world_rule:10"
       ],
       "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-world_rule-c19e85e59560f6d2",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "第三中转站新旧规则冲突",
+      "field": "world_rule_revealed",
+      "value": "第三中转站现场新规则可能是伪装或诱导，旧线与旧墙字仍会对新物压占、待转运物移动和称重流程产生约束；正确做法不是盲信新规，也不是简单反着做，而是辨认新旧规则冲突。",
+      "payload": {
+        "scope": "入站登记、黄色安全线、黑色旧线、转运车间、复核称重台",
+        "rule_text": "第三中转站现场新规则可能是伪装或诱导，旧线与旧墙字仍会对新物压占、待转运物移动和称重流程产生约束；正确做法不是盲信新规，也不是简单反着做，而是辨认新旧规则冲突。"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "memory_facts:world_rule:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
+    },
+    {
+      "id": "mem-world_rule-7a74e352cc2252d5",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "旧系统登记漏洞",
+      "field": "world_rule_revealed",
+      "value": "第三中转站登记簿的是否为待转运物栏不能勾否，勾是会被称重，留空会被补录；写待核验可绕过自动判定并完成入站登记。",
+      "payload": {
+        "scope": "来访人员登记、待转运物身份判定、复核称重流程",
+        "rule_text": "第三中转站登记簿的是否为待转运物栏不能勾否，勾是会被称重，留空会被补录；写待核验可绕过自动判定并完成入站登记。"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "memory_facts:world_rule:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
     }
   ],
   "timeline": [],
@@ -4558,6 +4910,66 @@
         "memory_facts:open_loop:10"
       ],
       "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-open_loop-35bbef49568366f8",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "老梁熟悉罗闻、旧线和第三中转站陷阱，却回避说明旧线会怎样，只说知道的人都被转走了。",
+      "field": "status",
+      "value": "老梁熟悉罗闻、旧线和第三中转站陷阱，却回避说明旧线会怎样，只说知道的人都被转走了。",
+      "payload": {
+        "urgency": 75.0,
+        "planted_chapter": 11,
+        "expected_payoff": "后续通过老梁身份、瘸腿来源与七年前转运记录揭示第三中转站旧系统真相。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "memory_facts:open_loop:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
+    },
+    {
+      "id": "mem-open_loop-a9bdb559ceded778",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "编号待转运物-临时核验-0713的灰色转运箱自动开锁并从箱内敲门，App要求周拣移动它，但旧墙字明确禁止移动待转运物。",
+      "field": "status",
+      "value": "编号待转运物-临时核验-0713的灰色转运箱自动开锁并从箱内敲门，App要求周拣移动它，但旧墙字明确禁止移动待转运物。",
+      "payload": {
+        "urgency": 100.0,
+        "planted_chapter": 11,
+        "expected_payoff": "下一章需解决是否移动箱子、如何绕过称重台与YH-0713归属判定。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "memory_facts:open_loop:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
+    },
+    {
+      "id": "mem-open_loop-23d1d91650a8967f",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第三中转站新规则第5条写着归属为YH编号者优先转运，且现场禁止询问七年前转运记录。",
+      "field": "status",
+      "value": "第三中转站新规则第5条写着归属为YH编号者优先转运，且现场禁止询问七年前转运记录。",
+      "payload": {
+        "urgency": 90.0,
+        "planted_chapter": 11,
+        "expected_payoff": "后续核验复核称重台与七年前转运记录时揭示。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "memory_facts:open_loop:11"
+      ],
+      "updated_at": "2026-06-05T18:44:55"
     }
   ],
   "reader_promises": [
@@ -4619,7 +5031,7 @@
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-06-05T17:11:39",
-    "total_items": 258
+    "last_updated": "2026-06-05T18:44:55",
+    "total_items": 281
   }
 }
