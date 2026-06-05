@@ -1,0 +1,175 @@
+[
+  {
+    "event_id": "evt-ch010-001",
+    "chapter": 10,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "location.current",
+      "old": "夜间环卫处封存间",
+      "new": "夜间环卫处三楼档案室",
+      "evidence": "深夜十一点，周拣和许灯在夜间环卫处三楼档案室整理第三中转站旧系统相关证据。"
+    }
+  },
+  {
+    "event_id": "evt-ch010-002",
+    "chapter": 10,
+    "event_type": "artifact_obtained",
+    "subject": "zhoujian",
+    "payload": {
+      "artifact_id": "abnormal_report_yh0713_ex010",
+      "name": "YH-0713-EX-010异常报告",
+      "owner": "zhoujian",
+      "description": "周拣以自己名义提交的异常报告，报告对象写为第三中转站旧系统，当前处置结论为待核验，建议核验地点为第三中转站。"
+    }
+  },
+  {
+    "event_id": "evt-ch010-003",
+    "chapter": 10,
+    "event_type": "artifact_obtained",
+    "subject": "zhoujian",
+    "payload": {
+      "artifact_id": "old_transfer_receipt_tr_old_0713_000",
+      "name": "旧转运系统回执TR-OLD-0713-000",
+      "owner": "zhoujian",
+      "description": "异常报告提交后弹出的灰色旧回执，接收时间为七年前23:27，接收单位第三中转站，对象为待转运物YH-0713，处理意见为路线正确、暂缓归还。"
+    }
+  },
+  {
+    "event_id": "evt-ch010-004",
+    "chapter": 10,
+    "event_type": "world_rule_revealed",
+    "subject": "third_transfer_station_old_system",
+    "payload": {
+      "rule_content": "第三中转站旧系统虽被标记为废弃七年，仍能对现行异常报告生成旧格式回执，并把当前语音追加归档。",
+      "rule_category": "废弃系统残留权限",
+      "scope": "旧转运系统、夜间环卫处异常工单系统、档案室语音记录"
+    }
+  },
+  {
+    "event_id": "evt-ch010-005",
+    "chapter": 10,
+    "event_type": "world_rule_revealed",
+    "subject": "night_work_order_system",
+    "payload": {
+      "rule_content": "夜间环卫处断线处理流程要求不追线、不补派，执行人员超过四小时会转入待复核。",
+      "rule_category": "夜间工单安全流程",
+      "scope": "单人执行工单、调度断线、待复核状态"
+    }
+  },
+  {
+    "event_id": "evt-ch010-006",
+    "chapter": 10,
+    "event_type": "character_state_changed",
+    "subject": "third_transfer_station_old_system",
+    "payload": {
+      "field": "known_clues",
+      "old": "错误分类物临时降污建议模板来自旧转运系统，旧系统格式校验通过；回执源为第三中转站旧系统，回执时间七年前，编号中含0713",
+      "new": "旧系统废弃七年却能接收YH-0713-EX-010报告并返回TR-OLD-0713-000回执；回执显示七年前已接收待转运物YH-0713，处理意见为路线正确、暂缓归还，并要求现行系统查询时维持废弃状态；章末状态为等待接收YH-0713且路线分配完成",
+      "evidence": "旧转运系统回执与章末灰色旧窗口均明确显示第三中转站旧系统、废弃状态、等待接收YH-0713。"
+    }
+  },
+  {
+    "event_id": "evt-ch010-007",
+    "chapter": 10,
+    "event_type": "relationship_changed",
+    "subject": "luowen",
+    "payload": {
+      "to_entity": "zhoujian",
+      "relationship_type": "上级指派单人高风险工单",
+      "old": "罗闻尚未正面介入周拣追查第三中转站旧系统的行动",
+      "new": "罗闻以副主任权限阅报并批复第三中转站旧系统核验，指定周拣明日09:00单人执行，禁止许灯随行和调用现场权限"
+    }
+  },
+  {
+    "event_id": "evt-ch010-008",
+    "chapter": 10,
+    "event_type": "relationship_changed",
+    "subject": "xudeng",
+    "payload": {
+      "to_entity": "zhoujian",
+      "relationship_type": "被切断的调度支援",
+      "old": "许灯可在周拣行动中提供远程调度和权限查询支持",
+      "new": "罗闻批复明确调度员许灯不得随行，不得调用本次工单现场权限；许灯打开批复详情时立刻显示权限不足"
+    }
+  },
+  {
+    "event_id": "evt-ch010-009",
+    "chapter": 10,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "task.current",
+      "old": "已验证袋爷给出的临时降污建议半真半假：能降读数但会把封存物商品化；下一步锁定第三中转站旧系统源头",
+      "new": "已提交YH-0713-EX-010异常报告并接受第三中转站旧系统核验临时工单；明日09:00前需单人抵达第三中转站，调度支持为无",
+      "evidence": "夜间工单App生成临时工单，周拣用左手点下接受，旧窗口补充路线分配完成、不要带调度员。"
+    }
+  },
+  {
+    "event_id": "evt-ch010-010",
+    "chapter": 10,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "physical_condition.right_hand",
+      "old": "右手袋口黑斑持续疼痛，可协助绕过封存间正常门禁权限，并对第三中转站旧系统回执产生感应般的静止聆听反应",
+      "new": "右手袋口黑斑在提交报告进度条卡住时被从手套内拽动；旧系统显示等待接收YH-0713后袋口张开一点，并正对屏幕，像认得临时工单",
+      "evidence": "第195-199行右手掌心忽然收紧，第409-449行袋口张开并正对旧系统窗口。"
+    }
+  },
+  {
+    "event_id": "evt-ch010-011",
+    "chapter": 10,
+    "event_type": "promise_created",
+    "subject": "zhoujian",
+    "payload": {
+      "content": "周拣接受第三中转站旧系统核验临时工单，承诺明日九点前单人抵达第三中转站，且没有许灯调度支持。",
+      "promise_type": "强制工单/任务承诺",
+      "deadline": "明日09:00前",
+      "evidence": "周拣用左手点下接受后，App显示工单已接受，旧窗口显示路线分配完成。"
+    }
+  },
+  {
+    "event_id": "evt-ch010-012",
+    "chapter": 10,
+    "event_type": "open_loop_created",
+    "subject": "third_transfer_station_old_system",
+    "payload": {
+      "content": "第三中转站旧系统废弃七年却在七年前23:27接收待转运物YH-0713，并对现时报告回执‘路线正确，暂缓归还’。",
+      "loop_type": "旧系统时间悖论",
+      "unanswered_question": "废弃七年的旧系统为何早在七年前就在等待这份报告，YH-0713到底是周拣、右手还是某件待转运物？",
+      "urgency": 95,
+      "planted_chapter": 10,
+      "expected_payoff": "后续进入第三中转站核验旧系统与七年前0713回执的真实来源。"
+    }
+  },
+  {
+    "event_id": "evt-ch010-013",
+    "chapter": 10,
+    "event_type": "open_loop_created",
+    "subject": "luowen",
+    "payload": {
+      "content": "罗闻几乎立刻阅报并批复周拣明日单人核验第三中转站，切断许灯随行和现场权限，备注仅写‘按流程处理’。",
+      "loop_type": "制度压力/上级动机",
+      "unanswered_question": "罗闻是否早知第三中转站旧系统与YH-0713的关系，他为何要把许灯切出现场？",
+      "urgency": 90,
+      "planted_chapter": 10,
+      "expected_payoff": "后续通过第三中转站任务观察罗闻权限与旧系统废弃签名之间的关联。"
+    }
+  },
+  {
+    "event_id": "evt-ch010-014",
+    "chapter": 10,
+    "event_type": "open_loop_created",
+    "subject": "zhoujian",
+    "payload": {
+      "content": "第三中转站旧系统章末显示‘等待接收：YH-0713’，临时工单要求周拣单人前往且不要带调度员，而断线超过四小时会转入待复核。",
+      "loop_type": "下一章任务危机",
+      "unanswered_question": "周拣进入第三中转站后会被当作执行人员还是待转运物接收，失去许灯调度后如何避免待复核？",
+      "urgency": 100,
+      "planted_chapter": 10,
+      "loop_deadline": "明日09:00第三中转站核验工单",
+      "expected_payoff": "第11章第三中转站现场执行时兑现。"
+    }
+  }
+]

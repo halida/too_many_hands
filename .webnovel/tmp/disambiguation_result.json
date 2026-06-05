@@ -2,109 +2,87 @@
   "pending": [],
   "accepted": [
     {
-      "mention": "周拣 / 周师傅 / YH-0713",
+      "mention": "周拣 / YH-0713",
       "entity_id": "zhoujian",
       "entity_type": "角色",
       "confidence": 0.99,
-      "basis": "本章主视角人物，拒卖右手、取回建议单并在封存间完成低危封存物测试。"
+      "basis": "本章主视角人物，汇总证据、提交异常报告，并接受第三中转站旧系统核验临时工单。"
     },
     {
       "mention": "许灯",
       "entity_id": "xudeng",
       "entity_type": "角色",
       "confidence": 0.98,
-      "basis": "持续通过耳机协助周拣，确认断线四小时、提醒违规并查询建议单旧格式来源。"
+      "basis": "本章与周拣共同整理报告、跑字段、查询权限，并被罗闻批复切出现场调度。"
     },
     {
-      "mention": "袋爷",
-      "entity_id": "daiye",
-      "entity_type": "角色",
-      "confidence": 0.96,
-      "basis": "黑袋市场估价者，给出三张十污点券和错误分类物临时降污建议。"
-    },
-    {
-      "mention": "拾荒手 / 右手 / 袋口状黑斑",
-      "entity_id": "shihuangshou",
-      "entity_type": "物品",
-      "confidence": 0.96,
-      "basis": "周拣右手内的拾荒手/黑斑在本章疼痛、开门、抗拒测试并抓住封存袋价签。"
-    },
-    {
-      "mention": "黑袋市场 / 黑袋市场的场内规则",
-      "entity_id": "black_bag_market",
-      "entity_type": "势力",
-      "confidence": 0.93,
-      "basis": "上章实体黑市，本章其规则与建议单影响夜间环卫处封存流程。"
-    },
-    {
-      "mention": "污点券 / 十污点券 / 二污点 / 三污点 / 四污点",
-      "entity_id": "stain_coupon",
-      "entity_type": "物品",
-      "confidence": 0.94,
-      "basis": "黑袋市场交易评级单位，本章从交易报价延伸到封存物被估价升值。"
-    },
-    {
-      "mention": "南桥路旧物循环早市 / 旧分类宣传站",
-      "entity_id": "nanqiao_old_sorting_station_market",
-      "entity_type": "地点",
-      "confidence": 0.91,
-      "basis": "周拣从黑袋市场出口回到下午两点的南桥路旧物循环早市。"
-    },
-    {
-      "mention": "红马甲大爷",
-      "entity_id": "red_vest_gatekeeper_ch008",
-      "entity_type": "角色",
-      "confidence": 0.84,
-      "basis": "上章入口守门角色，本章在早市出口处打瞌睡，登记本为空。"
-    },
-    {
-      "mention": "错误分类物临时降污建议 / 灰黑小票 / 建议单",
-      "entity_id": "temporary_decontamination_advice_ch009",
-      "entity_type": "物品",
-      "confidence": 0.93,
-      "basis": "袋爷给出的灰黑小票，列明折封条、补写待复核、静置十三分钟等可执行步骤。"
-    },
-    {
-      "mention": "夜间环卫处封存间",
-      "entity_id": "night_sanitation_storage_room",
-      "entity_type": "地点",
-      "confidence": 0.9,
-      "basis": "周拣傍晚六点进入测试低危封存物的官方封存场所。"
-    },
-    {
-      "mention": "临潮社区楼道残留：错误门牌油墨纤维 / 低危封存物 / 灰黑线头",
-      "entity_id": "wrong_doorplate_ink_fiber_ch009",
-      "entity_type": "物品",
-      "confidence": 0.9,
-      "basis": "第七章楼道留下的边角料，被周拣选为牺牲测试的低阶封存物。"
-    },
-    {
-      "mention": "第三中转站旧系统 / 三中 / 旧转运系统",
+      "mention": "第三中转站旧系统 / 旧转运系统 / 旧系统",
       "entity_id": "third_transfer_station_old_system",
       "entity_type": "地点",
-      "confidence": 0.86,
-      "basis": "许灯查到建议单模板编号来自旧转运系统，回执源明确为第三中转站旧系统。"
+      "confidence": 0.94,
+      "basis": "本章报告对象、旧回执来源和临时工单名称均指向该旧系统，延续第9章源头线索。"
+    },
+    {
+      "mention": "罗闻 / 副主任",
+      "entity_id": "luowen",
+      "entity_type": "角色",
+      "confidence": 0.96,
+      "basis": "内部批复发送人明确为罗闻，且权限要求副主任及以上，与大纲关键人物一致。"
+    },
+    {
+      "mention": "拾荒手 / 右手 / 袋口黑斑",
+      "entity_id": "shihuangshou",
+      "entity_type": "物品",
+      "confidence": 0.93,
+      "basis": "周拣右手掌心袋口黑斑在提交报告、旧系统回执和临时工单出现时产生收紧、张开、对准屏幕等反应。"
+    },
+    {
+      "mention": "夜间环卫处异常工单系统 / 夜间工单App",
+      "entity_id": "night_work_order_system",
+      "entity_type": "物品",
+      "confidence": 0.88,
+      "basis": "报告受理系统与临时工单生成载体均为夜间环卫处工单系统/App，是本章关键流程实体。"
+    },
+    {
+      "mention": "夜间环卫处三楼档案室 / 档案室",
+      "entity_id": "night_sanitation_archive_room",
+      "entity_type": "地点",
+      "confidence": 0.9,
+      "basis": "本章主要场景，周拣与许灯在此汇总证据、提交报告并接收旧系统与罗闻批复。"
+    },
+    {
+      "mention": "第三中转站旧系统样本 / 隔离盒",
+      "entity_id": "third_transfer_station_old_system_sample_ch009",
+      "entity_type": "物品",
+      "confidence": 0.9,
+      "basis": "第9章形成的隔离盒样本在本章作为核心证据提交，并被第七条禁止携带未登记封存物离处针对。"
+    },
+    {
+      "mention": "YH-0713-EX-010异常报告 / 异常报告",
+      "entity_id": "abnormal_report_yh0713_ex010",
+      "entity_type": "物品",
+      "confidence": 0.92,
+      "basis": "本章新生成的报告编号明确为YH-0713-EX-010，并触发旧系统回执和罗闻批复。"
+    },
+    {
+      "mention": "旧转运系统回执 / TR-OLD-0713-000",
+      "entity_id": "old_transfer_receipt_tr_old_0713_000",
+      "entity_type": "物品",
+      "confidence": 0.93,
+      "basis": "灰色窗口明确显示回执编号TR-OLD-0713-000、接收时间七年前、对象待转运物YH-0713。"
+    },
+    {
+      "mention": "第三中转站旧系统核验临时工单",
+      "entity_id": "temporary_work_order_third_transfer_station_check_ch010",
+      "entity_type": "物品",
+      "confidence": 0.91,
+      "basis": "夜间工单App章末生成并由周拣接受，执行人员周拣、调度支持无、明日九点前抵达第三中转站。"
     }
   ],
   "warnings": [
     {
       "code": "index_unavailable",
-      "message": "索引脚本因运行环境缺少pydantic无法执行；本章消歧基于上一章commit/events、章节brief与正文上下文。"
-    },
-    {
-      "code": "new_entity_auto_accepted",
-      "entity_id": "temporary_decontamination_advice_ch009",
-      "message": "错误分类物临时降污建议为本章新关键物品，正文条款完整且反复验证，置信度>0.8自动采用。"
-    },
-    {
-      "code": "new_entity_auto_accepted",
-      "entity_id": "wrong_doorplate_ink_fiber_ch009",
-      "message": "错误门牌油墨纤维为本章牺牲测试物，来源与功能明确，置信度>0.8自动采用。"
-    },
-    {
-      "code": "new_entity_auto_accepted",
-      "entity_id": "third_transfer_station_old_system",
-      "message": "第三中转站旧系统为章末锁定的新源头线索，回执源明示，置信度>0.8自动采用。"
+      "message": "索引脚本运行失败：python命令不存在，python3环境缺少pydantic；本章消歧依据state、上一章摘要、大纲与正文上下文完成。"
     }
   ]
 }

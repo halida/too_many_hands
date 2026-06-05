@@ -378,12 +378,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 2,
       "evidence": [
         "entity_new:luowen:2"
       ],
-      "updated_at": "2026-06-04T00:04:17"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-79d885c5300ff851",
@@ -2211,12 +2211,12 @@
         "tier": "主要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 7,
       "evidence": [
         "entity_new:shihuangshou:7"
       ],
-      "updated_at": "2026-06-04T14:44:46"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-09bca8f0b20b6dea",
@@ -2759,12 +2759,12 @@
       "payload": {
         "old_value": "南桥路旧分类宣传站地下黑袋市场"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 9,
       "evidence": [
         "state_change:zhoujian:location.current:9"
       ],
-      "updated_at": "2026-06-05T15:55:58"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-a9c05874d7c3d3e4",
@@ -2776,12 +2776,12 @@
       "payload": {
         "old_value": "已进入南桥路旧分类宣传站地下黑袋市场；确认入场券来自临潮社区，袋爷将YH-0713右手估价为三十污点券并提示原持有人待复核"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 9,
       "evidence": [
         "state_change:zhoujian:task.current:9"
       ],
-      "updated_at": "2026-06-05T15:55:58"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-8693cef7d5c666aa",
@@ -2793,12 +2793,12 @@
       "payload": {
         "old_value": "右掌袋口状黑斑在黑袋市场中被袋口与污点券吸引，疼痛加重并在章末张开一点；被袋爷列为错误分类物YH-0713右手"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 9,
       "evidence": [
         "state_change:zhoujian:physical_condition.right_hand:9"
       ],
-      "updated_at": "2026-06-05T15:55:58"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-af0c8c5f967e6abf",
@@ -2895,12 +2895,12 @@
       "payload": {
         "old_value": null
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 9,
       "evidence": [
         "state_change:third_transfer_station_old_system:known_clues:9"
       ],
-      "updated_at": "2026-06-05T15:55:58"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-301b05bf8e38cdcc",
@@ -2930,12 +2930,12 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 9,
       "evidence": [
         "entity_new:zhoujian:9"
       ],
-      "updated_at": "2026-06-05T15:55:58"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-92b57aac420d0429",
@@ -2948,12 +2948,12 @@
         "tier": "重要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 9,
       "evidence": [
         "entity_new:xudeng:9"
       ],
-      "updated_at": "2026-06-05T15:55:58"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-9b629d17f6c58101",
@@ -3038,12 +3038,12 @@
         "tier": "重要",
         "type": "地点"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 9,
       "evidence": [
         "entity_new:third_transfer_station_old_system:9"
       ],
-      "updated_at": "2026-06-05T15:55:58"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-334874acc857512e",
@@ -3056,12 +3056,12 @@
         "tier": "重要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 9,
       "evidence": [
         "entity_new:third_transfer_station_old_system_sample_ch009:9"
       ],
-      "updated_at": "2026-06-05T15:55:58"
+      "updated_at": "2026-06-05T17:11:39"
     },
     {
       "id": "mem-character_state-746e2aae622bc3ed",
@@ -3080,6 +3080,374 @@
         "entity_new:nanqiao_old_sorting_station_market:9"
       ],
       "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-917dc7b3e13d59c1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "location.current",
+      "value": "夜间环卫处三楼档案室",
+      "payload": {
+        "old_value": "夜间环卫处封存间"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:zhoujian:location.current:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-a07e7ff21a55da91",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "task.current",
+      "value": "已提交YH-0713-EX-010异常报告并接受第三中转站旧系统核验临时工单；明日09:00前需单人抵达第三中转站，调度支持为无",
+      "payload": {
+        "old_value": "已验证袋爷给出的临时降污建议半真半假：能降读数但会把封存物商品化；下一步锁定第三中转站旧系统源头"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:zhoujian:task.current:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-14c15cdd81d24739",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "value": "右手袋口黑斑在提交报告进度条卡住时被从手套内拽动；旧系统显示等待接收YH-0713后袋口张开一点，并正对屏幕，像认得临时工单",
+      "payload": {
+        "old_value": "右手袋口黑斑持续疼痛，可协助绕过封存间正常门禁权限，并对第三中转站旧系统回执产生感应般的静止聆听反应"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.right_hand:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-88f26180fe0047d7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "inventory.evidence.abnormal_report_yh0713_ex010",
+      "value": "YH-0713-EX-010异常报告：周拣以自己名义提交，报告对象为第三中转站旧系统，处置结论待核验，建议核验地点第三中转站",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:zhoujian:inventory.evidence.abnormal_report_yh0713_ex010:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-3efa1a978769b059",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "inventory.evidence.old_transfer_receipt_tr_old_0713_000",
+      "value": "旧转运系统回执TR-OLD-0713-000：接收时间七年前23:27，接收单位第三中转站，对象待转运物YH-0713，处理意见路线正确、暂缓归还",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:zhoujian:inventory.evidence.old_transfer_receipt_tr_old_0713_000:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-5c52a10899d4cc47",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system",
+      "field": "known_clues",
+      "value": "旧系统废弃七年却能接收YH-0713-EX-010报告并返回TR-OLD-0713-000回执；回执显示七年前已接收待转运物YH-0713，处理意见为路线正确、暂缓归还，并要求现行系统查询时维持废弃状态；章末状态为等待接收YH-0713且路线分配完成",
+      "payload": {
+        "old_value": "错误分类物临时降污建议模板来自旧转运系统，旧系统格式校验通过；回执源为第三中转站旧系统，回执时间七年前，编号中含0713"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:third_transfer_station_old_system:known_clues:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-eb774cfacbb2ac2a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system",
+      "field": "status",
+      "value": "系统权限栏显示废弃七年且无废弃签名；现仍可归档语音、发出回执、分配第三中转站路线并等待接收YH-0713",
+      "payload": {
+        "old_value": "废弃"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:third_transfer_station_old_system:status:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-51b5cf1017ced946",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "work_order_access.third_transfer_station_check",
+      "value": "被罗闻批复切出第三中转站旧系统核验工单：不得随行，不得调用本次工单现场权限，查看详情显示权限不足",
+      "payload": {
+        "old_value": "可作为周拣远程调度支援参与旧系统追查"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:xudeng:work_order_access.third_transfer_station_check:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-03607568953139d2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "luowen",
+      "field": "intervention.ch010",
+      "value": "以副主任权限阅报并批复第三中转站旧系统核验：执行人员周拣，明日09:00，单人执行，许灯不得随行或调用现场权限，禁止携带未登记封存物离处",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:luowen:intervention.ch010:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-6e83534a4f54062b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "night_work_order_system",
+      "field": "temporary_work_order.third_transfer_station_check",
+      "value": "临时工单已生成并被周拣接受：工单名称第三中转站旧系统核验，执行人员周拣，调度支持无，旧窗口补充路线分配完成并提示不要带调度员",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "state_change:night_work_order_system:temporary_work_order.third_transfer_station_check:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-90023ef0bd21a67c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "first_seen",
+      "value": "周拣",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:zhoujian:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-0d4fc45bd5425a2c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "first_seen",
+      "value": "许灯",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:xudeng:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-864db668a8a19735",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "luowen",
+      "field": "first_seen",
+      "value": "罗闻",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:luowen:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-8a3351d26b6e5ed1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system",
+      "field": "first_seen",
+      "value": "第三中转站旧系统",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:third_transfer_station_old_system:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-73e00858439cc130",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "night_sanitation_archive_room",
+      "field": "first_seen",
+      "value": "夜间环卫处三楼档案室",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:night_sanitation_archive_room:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-71af684f01655b99",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "night_work_order_system",
+      "field": "first_seen",
+      "value": "夜间环卫处异常工单系统",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:night_work_order_system:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-52dadcd571ba473e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "abnormal_report_yh0713_ex010",
+      "field": "first_seen",
+      "value": "YH-0713-EX-010异常报告",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:abnormal_report_yh0713_ex010:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-df4cf1b850130c33",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_transfer_receipt_tr_old_0713_000",
+      "field": "first_seen",
+      "value": "旧转运系统回执TR-OLD-0713-000",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:old_transfer_receipt_tr_old_0713_000:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-624b665e8a11fccd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "temporary_work_order_third_transfer_station_check_ch010",
+      "field": "first_seen",
+      "value": "第三中转站旧系统核验临时工单",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:temporary_work_order_third_transfer_station_check_ch010:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-9b0ef01e1bb6708d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system_sample_ch009",
+      "field": "first_seen",
+      "value": "第三中转站旧系统样本隔离盒",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:third_transfer_station_old_system_sample_ch009:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-character_state-1f60dbc7b654fbdd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "first_seen",
+      "value": "拾荒手",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "entity_new:shihuangshou:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
     }
   ],
   "story_facts": [],
@@ -3551,6 +3919,42 @@
         "memory_facts:world_rule:9"
       ],
       "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-world_rule-f3936ea49b207798",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "废弃系统残留权限",
+      "field": "world_rule_revealed",
+      "value": "第三中转站旧系统虽被标记为废弃七年，仍能对现行异常报告生成旧格式回执，并把当前语音追加归档。",
+      "payload": {
+        "scope": "旧转运系统、夜间环卫处异常工单系统、档案室语音记录",
+        "rule_text": "第三中转站旧系统虽被标记为废弃七年，仍能对现行异常报告生成旧格式回执，并把当前语音追加归档。"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "memory_facts:world_rule:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-world_rule-3ded0dd9df137e24",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "夜间工单安全流程",
+      "field": "world_rule_revealed",
+      "value": "夜间环卫处断线处理流程要求不追线、不补派，执行人员超过四小时会转入待复核。",
+      "payload": {
+        "scope": "单人执行工单、调度断线、待复核状态",
+        "rule_text": "夜间环卫处断线处理流程要求不追线、不补派，执行人员超过四小时会转入待复核。"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "memory_facts:world_rule:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
     }
   ],
   "timeline": [],
@@ -4094,6 +4498,66 @@
         "memory_facts:open_loop:9"
       ],
       "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-open_loop-8b51834ea2c09aa8",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第三中转站旧系统废弃七年却在七年前23:27接收待转运物YH-0713，并对现时报告回执‘路线正确，暂缓归还’。",
+      "field": "status",
+      "value": "第三中转站旧系统废弃七年却在七年前23:27接收待转运物YH-0713，并对现时报告回执‘路线正确，暂缓归还’。",
+      "payload": {
+        "urgency": 95.0,
+        "planted_chapter": 10,
+        "expected_payoff": "后续进入第三中转站核验旧系统与七年前0713回执的真实来源。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "memory_facts:open_loop:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-open_loop-7fb8e69961b6d974",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "罗闻几乎立刻阅报并批复周拣明日单人核验第三中转站，切断许灯随行和现场权限，备注仅写‘按流程处理’。",
+      "field": "status",
+      "value": "罗闻几乎立刻阅报并批复周拣明日单人核验第三中转站，切断许灯随行和现场权限，备注仅写‘按流程处理’。",
+      "payload": {
+        "urgency": 90.0,
+        "planted_chapter": 10,
+        "expected_payoff": "后续通过第三中转站任务观察罗闻权限与旧系统废弃签名之间的关联。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "memory_facts:open_loop:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
+    },
+    {
+      "id": "mem-open_loop-8cd82bd4fa8f83a3",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第三中转站旧系统章末显示‘等待接收：YH-0713’，临时工单要求周拣单人前往且不要带调度员，而断线超过四小时会转入待复核。",
+      "field": "status",
+      "value": "第三中转站旧系统章末显示‘等待接收：YH-0713’，临时工单要求周拣单人前往且不要带调度员，而断线超过四小时会转入待复核。",
+      "payload": {
+        "urgency": 100.0,
+        "planted_chapter": 10,
+        "expected_payoff": "第11章第三中转站现场执行时兑现。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "memory_facts:open_loop:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
     }
   ],
   "reader_promises": [
@@ -4132,12 +4596,30 @@
         "memory_facts:reader_promise:8"
       ],
       "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-reader_promise-0f7788f8cd0e250d",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "周拣接受第三中转站旧系统核验临时工单，承诺明日九点前单人抵达第三中转站，且没有许灯调度支持。",
+      "field": "promise",
+      "value": "周拣接受第三中转站旧系统核验临时工单，承诺明日九点前单人抵达第三中转站，且没有许灯调度支持。",
+      "payload": {
+        "promise_type": "promise_created",
+        "target": "zhoujian"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "memory_facts:reader_promise:10"
+      ],
+      "updated_at": "2026-06-05T17:11:39"
     }
   ],
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-06-05T15:55:58",
-    "total_items": 231
+    "last_updated": "2026-06-05T17:11:39",
+    "total_items": 258
   }
 }

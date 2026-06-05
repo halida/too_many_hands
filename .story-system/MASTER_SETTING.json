@@ -3,7 +3,7 @@
     "schema_version": "story-system/v1",
     "contract_type": "MASTER_SETTING",
     "generator_version": "phase1",
-    "query": "周拣验证袋爷给出的规则真假。"
+    "query": "周拣把前两案线索汇总到第三中转站。"
   },
   "route": {
     "primary_genre": "规则动物园",

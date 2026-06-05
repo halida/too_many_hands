@@ -32,9 +32,9 @@
     "cultivation_subtiers": "每级按污染扩散范围、规则强度、可回收性划分低/中/高危"
   },
   "progress": {
-    "current_chapter": 9,
-    "total_words": 36548,
-    "last_updated": "2026-06-05 15:55:57",
+    "current_chapter": 10,
+    "total_words": 39755,
+    "last_updated": "2026-06-05 17:11:39",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -53,7 +53,8 @@
       "6": "chapter_committed",
       "7": "chapter_committed",
       "8": "chapter_committed",
-      "9": "chapter_committed"
+      "9": "chapter_committed",
+      "10": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -64,7 +65,7 @@
       "bottleneck": ""
     },
     "location": {
-      "current": "夜间环卫处封存间",
+      "current": "夜间环卫处三楼档案室",
       "last_chapter": 0
     },
     "golden_finger": {
@@ -85,21 +86,23 @@
       "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
     },
     "task": {
-      "current": "已验证袋爷给出的临时降污建议半真半假：能降读数但会把封存物商品化；下一步锁定第三中转站旧系统源头"
+      "current": "已提交YH-0713-EX-010异常报告并接受第三中转站旧系统核验临时工单；明日09:00前需单人抵达第三中转站，调度支持为无"
     },
     "ability_usage": {
       "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
     },
     "physical_condition": {
       "left_eye": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住",
-      "right_hand": "右手袋口黑斑持续疼痛，可协助绕过封存间正常门禁权限，并对第三中转站旧系统回执产生感应般的静止聆听反应"
+      "right_hand": "右手袋口黑斑在提交报告进度条卡住时被从手套内拽动；旧系统显示等待接收YH-0713后袋口张开一点，并正对屏幕，像认得临时工单"
     },
     "inventory": {
       "evidence": {
         "black_bag_night_market_ticket": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手",
         "yh0713_right_hand_estimate": "YH-0713右手货品预估单：类别错误分类物，附带拾手来源未明、官方处置人员身份冲突、回收完成记录残留，建议收购价三十污点券，原持有人待复核",
         "temporary_decontamination_advice": "错误分类物临时降污建议：黑袋市场袋爷提供，适用于已封存但归属未明低危残留；可短期降低污染读数但会生成错误分类价值",
-        "third_transfer_station_old_system_sample": "第三中转站旧系统样本隔离盒：由错误门牌油墨纤维测试伪规则后锁入铅灰色隔离盒，封条重新标注第三中转站旧系统样本"
+        "third_transfer_station_old_system_sample": "第三中转站旧系统样本隔离盒：由错误门牌油墨纤维测试伪规则后锁入铅灰色隔离盒，封条重新标注第三中转站旧系统样本",
+        "abnormal_report_yh0713_ex010": "YH-0713-EX-010异常报告：周拣以自己名义提交，报告对象为第三中转站旧系统，处置结论待核验，建议核验地点第三中转站",
+        "old_transfer_receipt_tr_old_0713_000": "旧转运系统回执TR-OLD-0713-000：接收时间七年前23:27，接收单位第三中转站，对象待转运物YH-0713，处理意见路线正确、暂缓归还"
       }
     }
   },
@@ -118,11 +121,11 @@
   "review_checkpoints": [],
   "chapter_meta": {},
   "strand_tracker": {
-    "last_quest_chapter": 9,
+    "last_quest_chapter": 10,
     "last_fire_chapter": 0,
     "last_constellation_chapter": 0,
     "current_dominant": "quest",
-    "chapters_since_switch": 8,
+    "chapters_since_switch": 9,
     "history": [
       {
         "chapter": 2,
@@ -155,6 +158,10 @@
       {
         "chapter": 9,
         "dominant": "quest"
+      },
+      {
+        "chapter": 10,
+        "dominant": "quest"
       }
     ]
   },
@@ -167,17 +174,17 @@
         "day_shift_risk": "周拣意识到若向白班窗口出示手机夜间记录，白班流程不会查真相，而会把他本人也送入复核；许灯明确白班系统会把他认成一件流程异常的东西"
       },
       "location": {
-        "current": "夜间环卫处封存间"
+        "current": "夜间环卫处三楼档案室"
       },
       "task": {
-        "current": "已验证袋爷给出的临时降污建议半真半假：能降读数但会把封存物商品化；下一步锁定第三中转站旧系统源头"
+        "current": "已提交YH-0713-EX-010异常报告并接受第三中转站旧系统核验临时工单；明日09:00前需单人抵达第三中转站，调度支持为无"
       },
       "ability_usage": {
         "low_tier_quota": "再次使用拾荒手复核，代价自担/记账"
       },
       "physical_condition": {
         "left_eye": "遮眼手撤回后左眼疼痛更深，处理垃圾桶时又因门牌油墨字与规则牵引加剧，像眼皮被内部撑住",
-        "right_hand": "右手袋口黑斑持续疼痛，可协助绕过封存间正常门禁权限，并对第三中转站旧系统回执产生感应般的静止聆听反应"
+        "right_hand": "右手袋口黑斑在提交报告进度条卡住时被从手套内拽动；旧系统显示等待接收YH-0713后袋口张开一点，并正对屏幕，像认得临时工单"
       },
       "golden_finger": {
         "skills": [
@@ -191,7 +198,9 @@
           "black_bag_night_market_ticket": "黑袋夜市临时入场券；凭券可携带一件错误分类物入场；推荐入场物为YH-0713右手",
           "yh0713_right_hand_estimate": "YH-0713右手货品预估单：类别错误分类物，附带拾手来源未明、官方处置人员身份冲突、回收完成记录残留，建议收购价三十污点券，原持有人待复核",
           "temporary_decontamination_advice": "错误分类物临时降污建议：黑袋市场袋爷提供，适用于已封存但归属未明低危残留；可短期降低污染读数但会生成错误分类价值",
-          "third_transfer_station_old_system_sample": "第三中转站旧系统样本隔离盒：由错误门牌油墨纤维测试伪规则后锁入铅灰色隔离盒，封条重新标注第三中转站旧系统样本"
+          "third_transfer_station_old_system_sample": "第三中转站旧系统样本隔离盒：由错误门牌油墨纤维测试伪规则后锁入铅灰色隔离盒，封条重新标注第三中转站旧系统样本",
+          "abnormal_report_yh0713_ex010": "YH-0713-EX-010异常报告：周拣以自己名义提交，报告对象为第三中转站旧系统，处置结论待核验，建议核验地点第三中转站",
+          "old_transfer_receipt_tr_old_0713_000": "旧转运系统回执TR-OLD-0713-000：接收时间七年前23:27，接收单位第三中转站，对象待转运物YH-0713，处理意见路线正确、暂缓归还"
         }
       }
     },
@@ -297,7 +306,23 @@
       "status": "经临时降污建议测试后污染读数降至5，但错误分类价值生成，污点券评级升至四污点；已锁入铅灰色隔离盒并标注第三中转站旧系统样本"
     },
     "third_transfer_station_old_system": {
-      "known_clues": "错误分类物临时降污建议模板来自旧转运系统，旧系统格式校验通过；回执源为第三中转站旧系统，回执时间七年前，编号中含0713"
+      "known_clues": "旧系统废弃七年却能接收YH-0713-EX-010报告并返回TR-OLD-0713-000回执；回执显示七年前已接收待转运物YH-0713，处理意见为路线正确、暂缓归还，并要求现行系统查询时维持废弃状态；章末状态为等待接收YH-0713且路线分配完成",
+      "status": "系统权限栏显示废弃七年且无废弃签名；现仍可归档语音、发出回执、分配第三中转站路线并等待接收YH-0713"
+    },
+    "xudeng": {
+      "work_order_access": {
+        "third_transfer_station_check": "被罗闻批复切出第三中转站旧系统核验工单：不得随行，不得调用本次工单现场权限，查看详情显示权限不足"
+      }
+    },
+    "luowen": {
+      "intervention": {
+        "ch010": "以副主任权限阅报并批复第三中转站旧系统核验：执行人员周拣，明日09:00，单人执行，许灯不得随行或调用现场权限，禁止携带未登记封存物离处"
+      }
+    },
+    "night_work_order_system": {
+      "temporary_work_order": {
+        "third_transfer_station_check": "临时工单已生成并被周拣接受：工单名称第三中转站旧系统核验，执行人员周拣，调度支持无，旧窗口补充路线分配完成并提示不要带调度员"
+      }
     }
   }
 }

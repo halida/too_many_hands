@@ -1,93 +1,66 @@
 {
   "planned_nodes": [
     {
-      "node_id": "ch009-node-01",
-      "description": "承接袋爷报价YH-0713右手，周拣不卖右手，向袋爷索要预估单/处置建议并取得错误分类物临时降污建议。",
+      "node_id": "ch010-node-01",
+      "description": "承接第9章锁定第三中转站旧系统，周拣与许灯在夜间环卫处档案室汇总旧封存条、黑袋夜市入场券、右手预估单、临时降污建议、停表和隔离盒等证据。",
       "status": "covered",
-      "evidence_lines": [
-        3,
-        64
-      ]
+      "evidence_lines": [3, 45]
     },
     {
-      "node_id": "ch009-node-02",
-      "description": "周拣离开黑袋市场并确认时间错位：外界下午两点、许灯称断线四小时，腕表停在十三点五十八。",
+      "node_id": "ch010-node-02",
+      "description": "周拣决定提交异常报告，并将报告对象写为第三中转站旧系统，承担封存间违规和自身被查风险。",
       "status": "covered",
-      "evidence_lines": [
-        65,
-        116
-      ]
+      "evidence_lines": [47, 107]
     },
     {
-      "node_id": "ch009-node-03",
-      "description": "傍晚六点周拣绕开白班巡查，进入夜间环卫处封存间，选取临潮社区楼道残留中的错误门牌油墨纤维作为低阶封存物测试。",
+      "node_id": "ch010-node-03",
+      "description": "异常报告提交后，旧转运系统返回七年前的回执，显示接收单位为第三中转站、对象为待转运物YH-0713、处理意见为路线正确暂缓归还。",
       "status": "covered",
-      "evidence_lines": [
-        117,
-        205
-      ]
+      "evidence_lines": [189, 253]
     },
     {
-      "node_id": "ch009-node-04",
-      "description": "周拣按小票步骤折封条、补写待复核并静置十三分钟，污染读数从13降到5，证明伪规则短期有效。",
+      "node_id": "ch010-node-04",
+      "description": "周拣和许灯查询旧系统状态，发现系统废弃七年且废弃签名需副主任及以上权限，周拣将权限指向罗闻。",
       "status": "covered",
-      "evidence_lines": [
-        207,
-        335
-      ]
+      "evidence_lines": [271, 299]
     },
     {
-      "node_id": "ch009-node-05",
-      "description": "测试揭示伪规则的真实代价：低危残留被降污同时生成错误分类价值，交易评级由二污点升至三污点、四污点。",
+      "node_id": "ch010-node-05",
+      "description": "罗闻批复将第三中转站旧系统核验纳入夜间临时工单，指定周拣明日九点单人执行，许灯不得随行或调用现场权限。",
       "status": "covered",
-      "evidence_lines": [
-        337,
-        453
-      ]
+      "evidence_lines": [321, 345]
     },
     {
-      "node_id": "ch009-node-06",
-      "description": "许灯查到建议单旧格式校验通过且源头指向旧转运系统；周拣锁定第三中转站旧系统，章末系统建议路线为第三中转站。",
+      "node_id": "ch010-node-06",
+      "description": "周拣接受第三中转站旧系统核验临时工单，旧窗口随即分配路线，并明确要求不要带调度员。",
       "status": "covered",
-      "evidence_lines": [
-        455,
-        538
-      ]
+      "evidence_lines": [427, 461]
     }
   ],
   "covered_nodes": [
-    "ch009-node-01",
-    "ch009-node-02",
-    "ch009-node-03",
-    "ch009-node-04",
-    "ch009-node-05",
-    "ch009-node-06"
+    "ch010-node-01",
+    "ch010-node-02",
+    "ch010-node-03",
+    "ch010-node-04",
+    "ch010-node-05",
+    "ch010-node-06"
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "node_id": "ch009-extra-01",
-      "description": "封存间门禁被周拣右手黑斑以非正常权限打开，显示拾荒手/袋口污染已经能干涉市政管理局设备权限。",
-      "evidence_lines": [
-        121,
-        149
-      ]
+      "node_id": "ch010-extra-01",
+      "description": "旧系统不仅回执七年前数据，还能实时归档档案室语音，证明废弃系统仍具备监听与记录能力。",
+      "evidence_lines": [255, 266]
     },
     {
-      "node_id": "ch009-extra-02",
-      "description": "黑袋市场的场内规则‘请勿当场归还’出现在夜间环卫处封存间，证明黑市规则可侵入官方封存流程。",
-      "evidence_lines": [
-        411,
-        419
-      ]
+      "node_id": "ch010-extra-02",
+      "description": "许灯说明断线处理流程：不追线、不补派，超过四小时执行人员转入待复核，强化周拣单人执行的风险。",
+      "evidence_lines": [383, 404]
     },
     {
-      "node_id": "ch009-extra-03",
-      "description": "回执时间显示七年前且编号中含0713，第三中转站旧系统与周拣工号/右手异常形成更深关联。",
-      "evidence_lines": [
-        487,
-        499
-      ]
+      "node_id": "ch010-extra-03",
+      "description": "周拣右手袋口黑斑在旧系统等待接收YH-0713时张开并对准屏幕，像认得旧系统工单。",
+      "evidence_lines": [405, 449]
     }
   ]
 }
