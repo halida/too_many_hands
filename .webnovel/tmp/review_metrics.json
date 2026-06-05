@@ -1,7 +1,7 @@
 {
-  "chapter": 8,
-  "start_chapter": 8,
-  "end_chapter": 8,
+  "chapter": 9,
+  "start_chapter": 9,
+  "end_chapter": 9,
   "overall_score": 100.0,
   "dimension_scores": {
     "continuity": 100.0,
@@ -20,10 +20,10 @@
     "low": 0
   },
   "critical_issues": [],
-  "report_file": "审查报告/第8章审查报告.md",
+  "report_file": "审查报告/第9章审查报告.md",
   "notes": "0个问题：0个阻断，0个高优 | issues=0 | blocking=0",
   "issues_count": 0,
   "blocking_count": 0,
   "categories": [],
-  "timestamp": "2026-06-04T15:19:39"
+  "timestamp": "2026-06-05T15:50:19"
 }

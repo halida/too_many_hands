@@ -2426,12 +2426,12 @@
       "payload": {
         "old_value": "临潮社区7栋2单元一楼走廊"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 8,
       "evidence": [
         "state_change:zhoujian:location.current:8"
       ],
-      "updated_at": "2026-06-04T15:23:58"
+      "updated_at": "2026-06-05T15:55:58"
     },
     {
       "id": "mem-character_state-1b21542a790db8eb",
@@ -2443,12 +2443,12 @@
       "payload": {
         "old_value": "已完成临潮社区7栋2单元一楼夜间楼道清洁延伸工单；取得黑袋夜市临时入场券，待追查其推荐YH-0713右手的目的"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 8,
       "evidence": [
         "state_change:zhoujian:task.current:8"
       ],
-      "updated_at": "2026-06-04T15:23:58"
+      "updated_at": "2026-06-05T15:55:58"
     },
     {
       "id": "mem-character_state-90d87e857f7dbcfb",
@@ -2477,12 +2477,12 @@
       "payload": {
         "old_value": "右掌承受拾荒手处理黑油和抠除袋底黑标的反噬，拾荒手缺指旁新增约半个指节的袋口状黑斑，疼痛明显但暂可使用"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 8,
       "evidence": [
         "state_change:zhoujian:physical_condition.right_hand:8"
       ],
-      "updated_at": "2026-06-04T15:23:58"
+      "updated_at": "2026-06-05T15:55:58"
     },
     {
       "id": "mem-character_state-28c6331d1f45e012",
@@ -2580,12 +2580,12 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 8,
       "evidence": [
         "entity_new:zhoujian:8"
       ],
-      "updated_at": "2026-06-04T15:23:58"
+      "updated_at": "2026-06-05T15:55:58"
     },
     {
       "id": "mem-character_state-62cd6243e325326f",
@@ -2598,12 +2598,12 @@
         "tier": "重要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 8,
       "evidence": [
         "entity_new:xudeng:8"
       ],
-      "updated_at": "2026-06-04T15:23:58"
+      "updated_at": "2026-06-05T15:55:58"
     },
     {
       "id": "mem-character_state-b56f7f2b03a150a2",
@@ -2634,12 +2634,12 @@
         "tier": "重要",
         "type": "地点"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 8,
       "evidence": [
         "entity_new:nanqiao_old_sorting_station_market:8"
       ],
-      "updated_at": "2026-06-04T15:23:58"
+      "updated_at": "2026-06-05T15:55:58"
     },
     {
       "id": "mem-character_state-9229833fe44bb2f9",
@@ -2688,12 +2688,12 @@
         "tier": "重要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 8,
       "evidence": [
         "entity_new:daiye:8"
       ],
-      "updated_at": "2026-06-04T15:23:58"
+      "updated_at": "2026-06-05T15:55:58"
     },
     {
       "id": "mem-character_state-c8537a026e28fd40",
@@ -2748,6 +2748,338 @@
         "entity_new:yh0713_right_hand_estimate_ch008:8"
       ],
       "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-character_state-f3e3dbf7f0ad9ff1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "location.current",
+      "value": "夜间环卫处封存间",
+      "payload": {
+        "old_value": "南桥路旧分类宣传站地下黑袋市场"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:zhoujian:location.current:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-a9c05874d7c3d3e4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "task.current",
+      "value": "已验证袋爷给出的临时降污建议半真半假：能降读数但会把封存物商品化；下一步锁定第三中转站旧系统源头",
+      "payload": {
+        "old_value": "已进入南桥路旧分类宣传站地下黑袋市场；确认入场券来自临潮社区，袋爷将YH-0713右手估价为三十污点券并提示原持有人待复核"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:zhoujian:task.current:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-8693cef7d5c666aa",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "physical_condition.right_hand",
+      "value": "右手袋口黑斑持续疼痛，可协助绕过封存间正常门禁权限，并对第三中转站旧系统回执产生感应般的静止聆听反应",
+      "payload": {
+        "old_value": "右掌袋口状黑斑在黑袋市场中被袋口与污点券吸引，疼痛加重并在章末张开一点；被袋爷列为错误分类物YH-0713右手"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:zhoujian:physical_condition.right_hand:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-af0c8c5f967e6abf",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "inventory.evidence.temporary_decontamination_advice",
+      "value": "错误分类物临时降污建议：黑袋市场袋爷提供，适用于已封存但归属未明低危残留；可短期降低污染读数但会生成错误分类价值",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:zhoujian:inventory.evidence.temporary_decontamination_advice:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-e89130efe796e940",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "inventory.evidence.third_transfer_station_old_system_sample",
+      "value": "第三中转站旧系统样本隔离盒：由错误门牌油墨纤维测试伪规则后锁入铅灰色隔离盒，封条重新标注第三中转站旧系统样本",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:zhoujian:inventory.evidence.third_transfer_station_old_system_sample:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-12c804e1e3afc862",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_market",
+      "field": "known_rules.temporary_decontamination",
+      "value": "伪规则能按官方旧格式执行：折封条、补写待复核、静置十三分钟可降低读数，但会把危险改成商品状态并提高污点券评级",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:black_bag_market:known_rules.temporary_decontamination:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-b4f0bebd49fb9191",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "black_bag_market",
+      "field": "boundary_infiltration",
+      "value": "黑袋市场场内规则‘请勿当场归还’可出现在夜间环卫处封存间，疑似能侵入官方封存流程",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:black_bag_market:boundary_infiltration:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-e0f61e83dbad2586",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "wrong_doorplate_ink_fiber_ch009",
+      "field": "status",
+      "value": "经临时降污建议测试后污染读数降至5，但错误分类价值生成，污点券评级升至四污点；已锁入铅灰色隔离盒并标注第三中转站旧系统样本",
+      "payload": {
+        "old_value": "临潮社区楼道残留，错误门牌油墨纤维；等级灰尘级，封存完成，待统一转运；污染读数13，交易评级无"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:wrong_doorplate_ink_fiber_ch009:status:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-8b99f445796383c5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system",
+      "field": "known_clues",
+      "value": "错误分类物临时降污建议模板来自旧转运系统，旧系统格式校验通过；回执源为第三中转站旧系统，回执时间七年前，编号中含0713",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:third_transfer_station_old_system:known_clues:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-301b05bf8e38cdcc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shihuangshou",
+      "field": "condition.behavior",
+      "value": "面对错误门牌油墨纤维测试时表现出抗拒；接触封存袋价签会促使交易评级升值，被隔离盒震回后缩入袖口",
+      "payload": {
+        "old_value": "在黑袋市场中被识别为拾手污染新鲜、半个指节袋口斑；右手黑斑受污点券和袋口牵引，疼痛加重并有张开趋势"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:shihuangshou:condition.behavior:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-802db6dd67efeed0",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhoujian",
+      "field": "first_seen",
+      "value": "周拣",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "entity_new:zhoujian:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-92b57aac420d0429",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "xudeng",
+      "field": "first_seen",
+      "value": "许灯",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "entity_new:xudeng:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-9b629d17f6c58101",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "daiye",
+      "field": "first_seen",
+      "value": "袋爷",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "entity_new:daiye:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-bf806392860cd4b6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "temporary_decontamination_advice_ch009",
+      "field": "first_seen",
+      "value": "错误分类物临时降污建议",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "entity_new:temporary_decontamination_advice_ch009:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-e722d4e27f948b49",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "night_sanitation_storage_room",
+      "field": "first_seen",
+      "value": "夜间环卫处封存间",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "entity_new:night_sanitation_storage_room:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-a221f8bc11608e5f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "wrong_doorplate_ink_fiber_ch009",
+      "field": "first_seen",
+      "value": "错误门牌油墨纤维",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "entity_new:wrong_doorplate_ink_fiber_ch009:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-2d42c25d15b2c462",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system",
+      "field": "first_seen",
+      "value": "第三中转站旧系统",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "entity_new:third_transfer_station_old_system:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-334874acc857512e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "third_transfer_station_old_system_sample_ch009",
+      "field": "first_seen",
+      "value": "第三中转站旧系统样本隔离盒",
+      "payload": {
+        "tier": "重要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "entity_new:third_transfer_station_old_system_sample_ch009:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-character_state-746e2aae622bc3ed",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "nanqiao_old_sorting_station_market",
+      "field": "first_seen",
+      "value": "南桥路旧分类宣传站地下通道",
+      "payload": {
+        "tier": "重要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "entity_new:nanqiao_old_sorting_station_market:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
     }
   ],
   "story_facts": [],
@@ -3183,6 +3515,42 @@
         "memory_facts:world_rule:8"
       ],
       "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-world_rule-dada89c3f1c26168",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "伪规则/交易化降污",
+      "field": "world_rule_revealed",
+      "value": "黑袋市场给出的伪规则可以套用官方工单格式和旧系统校验，使低危封存物的污染读数短期下降，但同时把归属漏洞转化为可交易的污点券价值。",
+      "payload": {
+        "scope": "错误分类物临时降污建议、夜间环卫处封存流程",
+        "rule_text": "黑袋市场给出的伪规则可以套用官方工单格式和旧系统校验，使低危封存物的污染读数短期下降，但同时把归属漏洞转化为可交易的污点券价值。"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "memory_facts:world_rule:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-world_rule-1feb8ec56df3adc0",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "黑市估值规则",
+      "field": "world_rule_revealed",
+      "value": "黑袋市场所谓降污并非真正消除危险，而是把危险改成商品状态；污染读数下降时，错误分类价值与污点券评级会生成并可因接触继续升值。",
+      "payload": {
+        "scope": "低危封存物、污点券评级、错误分类价值",
+        "rule_text": "黑袋市场所谓降污并非真正消除危险，而是把危险改成商品状态；污染读数下降时，错误分类价值与污点券评级会生成并可因接触继续升值。"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "memory_facts:world_rule:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
     }
   ],
   "timeline": [],
@@ -3666,6 +4034,66 @@
         "memory_facts:open_loop:8"
       ],
       "updated_at": "2026-06-04T15:23:58"
+    },
+    {
+      "id": "mem-open_loop-1260b71bda31ee86",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "错误分类物临时降污建议通过旧系统格式校验，App回执源显示第三中转站旧系统，回执时间为七年前，编号中清楚出现0713。",
+      "field": "status",
+      "value": "错误分类物临时降污建议通过旧系统格式校验，App回执源显示第三中转站旧系统，回执时间为七年前，编号中清楚出现0713。",
+      "payload": {
+        "urgency": 90.0,
+        "planted_chapter": 9,
+        "expected_payoff": "后续需追查第三中转站旧系统与YH-0713、拾荒手来源和黑袋市场规则的关系。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "memory_facts:open_loop:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-open_loop-e09a5a1ce59c5af3",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "黑袋市场场内规则‘请勿当场归还’出现在夜间环卫处封存间的封存袋上，说明黑市规则能越过场域边界侵入官方封存流程。",
+      "field": "status",
+      "value": "黑袋市场场内规则‘请勿当场归还’出现在夜间环卫处封存间的封存袋上，说明黑市规则能越过场域边界侵入官方封存流程。",
+      "payload": {
+        "urgency": 85.0,
+        "planted_chapter": 9,
+        "expected_payoff": "后续需确认黑袋市场与夜间环卫系统之间的接口或污染通道。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "memory_facts:open_loop:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
+    },
+    {
+      "id": "mem-open_loop-dc42c69a23083ce9",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "周拣右手袋口黑斑能以非正常权限打开封存间门锁，并在章末贴住第三中转站旧系统样本隔离盒，像在听旧回执。",
+      "field": "status",
+      "value": "周拣右手袋口黑斑能以非正常权限打开封存间门锁，并在章末贴住第三中转站旧系统样本隔离盒，像在听旧回执。",
+      "payload": {
+        "urgency": 80.0,
+        "planted_chapter": 9,
+        "expected_payoff": "后续需解释拾荒手/右手与旧转运系统权限、编号0713的联系。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "memory_facts:open_loop:9"
+      ],
+      "updated_at": "2026-06-05T15:55:58"
     }
   ],
   "reader_promises": [
@@ -3709,7 +4137,7 @@
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-06-04T15:23:58",
-    "total_items": 207
+    "last_updated": "2026-06-05T15:55:58",
+    "total_items": 231
   }
 }

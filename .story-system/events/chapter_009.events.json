@@ -1,0 +1,161 @@
+[
+  {
+    "event_id": "evt-ch009-001",
+    "chapter": 9,
+    "event_type": "open_loop_closed",
+    "subject": "black_bag_market",
+    "payload": {
+      "content": "上章黑袋市场13:57临近两点收摊的离场危机兑现为周拣在第十四阶离开，外界显示下午两点整，但许灯称他已断线四小时。",
+      "closed_loop": "黑袋市场13:57临近两点收摊",
+      "payoff": "周拣成功离场，但付出时间错位与腕表异常的代价，黑袋市场时间规则仍未完全解释。"
+    }
+  },
+  {
+    "event_id": "evt-ch009-002",
+    "chapter": 9,
+    "event_type": "artifact_obtained",
+    "subject": "zhoujian",
+    "payload": {
+      "artifact_id": "temporary_decontamination_advice_ch009",
+      "name": "错误分类物临时降污建议",
+      "owner": "zhoujian",
+      "description": "袋爷给出的灰黑小票，适用于已封存但归属未明的低危残留，要求折叠封条三分之一、补写待复核、不擦旧编号、静置十三分钟。"
+    }
+  },
+  {
+    "event_id": "evt-ch009-003",
+    "chapter": 9,
+    "event_type": "world_rule_revealed",
+    "subject": "black_bag_market",
+    "payload": {
+      "rule_content": "黑袋市场给出的伪规则可以套用官方工单格式和旧系统校验，使低危封存物的污染读数短期下降，但同时把归属漏洞转化为可交易的污点券价值。",
+      "rule_category": "伪规则/交易化降污",
+      "scope": "错误分类物临时降污建议、夜间环卫处封存流程"
+    }
+  },
+  {
+    "event_id": "evt-ch009-004",
+    "chapter": 9,
+    "event_type": "world_rule_revealed",
+    "subject": "black_bag_market",
+    "payload": {
+      "rule_content": "黑袋市场所谓降污并非真正消除危险，而是把危险改成商品状态；污染读数下降时，错误分类价值与污点券评级会生成并可因接触继续升值。",
+      "rule_category": "黑市估值规则",
+      "scope": "低危封存物、污点券评级、错误分类价值"
+    }
+  },
+  {
+    "event_id": "evt-ch009-005",
+    "chapter": 9,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "location.current",
+      "old": "南桥路旧分类宣传站地下黑袋市场",
+      "new": "夜间环卫处封存间",
+      "evidence": "周拣从第十四阶离开黑袋市场，换车避开巡查后于傍晚六点进入夜间环卫处封存间测试建议单。"
+    }
+  },
+  {
+    "event_id": "evt-ch009-006",
+    "chapter": 9,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "task.current",
+      "old": "已进入南桥路旧分类宣传站地下黑袋市场；确认入场券来自临潮社区，袋爷将YH-0713右手估价为三十污点券并提示原持有人待复核",
+      "new": "已验证袋爷给出的临时降污建议半真半假：能降读数但会把封存物商品化；下一步锁定第三中转站旧系统源头",
+      "evidence": "错误门牌油墨纤维污染读数13降至5，交易评级升至四污点，回执源显示第三中转站旧系统。"
+    }
+  },
+  {
+    "event_id": "evt-ch009-007",
+    "chapter": 9,
+    "event_type": "character_state_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "field": "physical_condition.right_hand",
+      "old": "右掌袋口状黑斑在黑袋市场中被袋口与污点券吸引，疼痛加重并在章末张开一点；被袋爷列为错误分类物YH-0713右手",
+      "new": "右手袋口黑斑持续疼痛，可协助绕过封存间正常门禁权限，并对第三中转站旧系统回执产生感应般的静止聆听反应",
+      "evidence": "周拣换右手压读卡区后门锁打开；章末黑斑贴住隔离盒角，没有再张开，像在听盒子里的旧回执。"
+    }
+  },
+  {
+    "event_id": "evt-ch009-008",
+    "chapter": 9,
+    "event_type": "character_state_changed",
+    "subject": "wrong_doorplate_ink_fiber_ch009",
+    "payload": {
+      "field": "status",
+      "old": "临潮社区楼道残留，错误门牌油墨纤维；等级灰尘级，封存完成，待统一转运；污染读数13，交易评级无",
+      "new": "被临时降污建议测试后污染读数降至5，但错误分类价值生成，污点券评级从二污点升至四污点，最终被周拣锁入铅灰色隔离盒并重新标注为第三中转站旧系统样本",
+      "evidence": "App显示临时降污建议执行完成、污染读数13→5、错误分类价值已生成；接触后交易评级跳至四污点。"
+    }
+  },
+  {
+    "event_id": "evt-ch009-009",
+    "chapter": 9,
+    "event_type": "relationship_changed",
+    "subject": "zhoujian",
+    "payload": {
+      "to_entity": "xudeng",
+      "relationship_type": "现场测试者与远程校验支援",
+      "old": "许灯通过耳机提醒周拣黑市风险并提供调度支援",
+      "new": "许灯无法全知判断纸面内容，只能依据周拣朗读的条款做格式校验，最终查到建议单通过旧格式校验且源头指向第三中转站旧系统"
+    }
+  },
+  {
+    "event_id": "evt-ch009-010",
+    "chapter": 9,
+    "event_type": "artifact_obtained",
+    "subject": "zhoujian",
+    "payload": {
+      "artifact_id": "third_transfer_station_old_system_sample_ch009",
+      "name": "第三中转站旧系统样本隔离盒",
+      "owner": "zhoujian",
+      "description": "由错误门牌油墨纤维经伪规则测试后形成的隔离样本，封条分类栏改写为第三中转站旧系统样本。"
+    }
+  },
+  {
+    "event_id": "evt-ch009-011",
+    "chapter": 9,
+    "event_type": "open_loop_created",
+    "subject": "third_transfer_station_old_system",
+    "payload": {
+      "content": "错误分类物临时降污建议通过旧系统格式校验，App回执源显示第三中转站旧系统，回执时间为七年前，编号中清楚出现0713。",
+      "loop_type": "旧系统源头追查",
+      "unanswered_question": "第三中转站旧系统七年前为何能向现时封存间回执伪规则，0713与周拣工号/右手异常是否同源？",
+      "urgency": 90,
+      "planted_chapter": 9,
+      "expected_payoff": "后续需追查第三中转站旧系统与YH-0713、拾荒手来源和黑袋市场规则的关系。"
+    }
+  },
+  {
+    "event_id": "evt-ch009-012",
+    "chapter": 9,
+    "event_type": "open_loop_created",
+    "subject": "black_bag_market",
+    "payload": {
+      "content": "黑袋市场场内规则‘请勿当场归还’出现在夜间环卫处封存间的封存袋上，说明黑市规则能越过场域边界侵入官方封存流程。",
+      "loop_type": "规则污染扩散",
+      "unanswered_question": "黑袋市场规则为何能在夜间环卫处封存间生效，官方系统是否已被黑市规则污染？",
+      "urgency": 85,
+      "planted_chapter": 9,
+      "expected_payoff": "后续需确认黑袋市场与夜间环卫系统之间的接口或污染通道。"
+    }
+  },
+  {
+    "event_id": "evt-ch009-013",
+    "chapter": 9,
+    "event_type": "open_loop_created",
+    "subject": "zhoujian",
+    "payload": {
+      "content": "周拣右手袋口黑斑能以非正常权限打开封存间门锁，并在章末贴住第三中转站旧系统样本隔离盒，像在听旧回执。",
+      "loop_type": "身体权限异常",
+      "unanswered_question": "YH-0713右手为何能绕过市政异常管理局门禁，又为何会对第三中转站旧系统回执产生反应？",
+      "urgency": 80,
+      "planted_chapter": 9,
+      "expected_payoff": "后续需解释拾荒手/右手与旧转运系统权限、编号0713的联系。"
+    }
+  }
+]

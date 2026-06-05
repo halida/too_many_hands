@@ -1,73 +1,93 @@
 {
   "planned_nodes": [
     {
-      "node_id": "ch008-node-01",
-      "description": "承接黑袋夜市入场券推荐YH-0713右手的钩子，周拣在许灯提醒下确认白班系统查不到黑袋市场，只能从南桥路旧分类宣传站地下通道入口追查。",
+      "node_id": "ch009-node-01",
+      "description": "承接袋爷报价YH-0713右手，周拣不卖右手，向袋爷索要预估单/处置建议并取得错误分类物临时降污建议。",
       "status": "covered",
-      "evidence_lines": [3, 99]
+      "evidence_lines": [
+        3,
+        64
+      ]
     },
     {
-      "node_id": "ch008-node-02",
-      "description": "周拣抵达旧分类宣传站，志愿者登记本自动显字并验券通过，揭示黑袋市场入场规则：入场物不得为空、错误分类物优先交易、离场前确认自己仍归自己所有。",
+      "node_id": "ch009-node-02",
+      "description": "周拣离开黑袋市场并确认时间错位：外界下午两点、许灯称断线四小时，腕表停在十三点五十八。",
       "status": "covered",
-      "evidence_lines": [101, 189]
+      "evidence_lines": [
+        65,
+        116
+      ]
     },
     {
-      "node_id": "ch008-node-03",
-      "description": "进入地下通道后发生时间断线，两小时四十七分被压缩成刚下楼，场内摊位公开交易污染残留、污点券、错误标签与未完成归属。",
+      "node_id": "ch009-node-03",
+      "description": "傍晚六点周拣绕开白班巡查，进入夜间环卫处封存间，选取临潮社区楼道残留中的错误门牌油墨纤维作为低阶封存物测试。",
       "status": "covered",
-      "evidence_lines": [191, 275]
+      "evidence_lines": [
+        117,
+        205
+      ]
     },
     {
-      "node_id": "ch008-node-04",
-      "description": "卖灰卡女人展示错贴低危标签的灰卡，说明白班低危与夜间未改之间的缺口可被买卖，错误分类比正确封存更值钱。",
+      "node_id": "ch009-node-04",
+      "description": "周拣按小票步骤折封条、补写待复核并静置十三分钟，污染读数从13降到5，证明伪规则短期有效。",
       "status": "covered",
-      "evidence_lines": [277, 307]
+      "evidence_lines": [
+        207,
+        335
+      ]
     },
     {
-      "node_id": "ch008-node-05",
-      "description": "袋爷出场接待周拣，确认黑色入场券来自临潮社区，三户待回收一户藏标，并用污点券解释正确分类、错标低危的不同价格逻辑。",
+      "node_id": "ch009-node-05",
+      "description": "测试揭示伪规则的真实代价：低危残留被降污同时生成错误分类价值，交易评级由二污点升至三污点、四污点。",
       "status": "covered",
-      "evidence_lines": [313, 421]
+      "evidence_lines": [
+        337,
+        453
+      ]
     },
     {
-      "node_id": "ch008-node-06",
-      "description": "袋爷诱导周拣给右手估价，明确券不值钱，券带来的被推荐右手值钱，暴露市场能把官方工号绑定且回收记录冲突的拾手污染身体部位作为货品。",
+      "node_id": "ch009-node-06",
+      "description": "许灯查到建议单旧格式校验通过且源头指向旧转运系统；周拣锁定第三中转站旧系统，章末系统建议路线为第三中转站。",
       "status": "covered",
-      "evidence_lines": [423, 505]
-    },
-    {
-      "node_id": "ch008-node-07",
-      "description": "袋爷开出三十污点券并指出周拣成为待复核后右手不一定归他所有，旧电子钟显示13:57，形成归属危机钩子。",
-      "status": "covered",
-      "evidence_lines": [507, 571]
+      "evidence_lines": [
+        455,
+        538
+      ]
     }
   ],
   "covered_nodes": [
-    "ch008-node-01",
-    "ch008-node-02",
-    "ch008-node-03",
-    "ch008-node-04",
-    "ch008-node-05",
-    "ch008-node-06",
-    "ch008-node-07"
+    "ch009-node-01",
+    "ch009-node-02",
+    "ch009-node-03",
+    "ch009-node-04",
+    "ch009-node-05",
+    "ch009-node-06"
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "node_id": "ch008-extra-01",
-      "description": "旧分类宣传站白天是合法早市、夜间系统却无记录，暗示黑袋市场伪装在白班合法公告下并绕开夜间兜底。",
-      "evidence_lines": [41, 69]
+      "node_id": "ch009-extra-01",
+      "description": "封存间门禁被周拣右手黑斑以非正常权限打开，显示拾荒手/袋口污染已经能干涉市政管理局设备权限。",
+      "evidence_lines": [
+        121,
+        149
+      ]
     },
     {
-      "node_id": "ch008-extra-02",
-      "description": "场内禁止未经估价留影，周拣手机自动黑屏并弹出提示，说明黑袋市场有反取证规则。",
-      "evidence_lines": [259, 271]
+      "node_id": "ch009-extra-02",
+      "description": "黑袋市场的场内规则‘请勿当场归还’出现在夜间环卫处封存间，证明黑市规则可侵入官方封存流程。",
+      "evidence_lines": [
+        411,
+        419
+      ]
     },
     {
-      "node_id": "ch008-extra-03",
-      "description": "袋爷能感知耳机调度并表示通讯不值钱、能让调度听不见的东西才值钱，强化市场对信息隔绝物的定价体系。",
-      "evidence_lines": [437, 447]
+      "node_id": "ch009-extra-03",
+      "description": "回执时间显示七年前且编号中含0713，第三中转站旧系统与周拣工号/右手异常形成更深关联。",
+      "evidence_lines": [
+        487,
+        499
+      ]
     }
   ]
 }
